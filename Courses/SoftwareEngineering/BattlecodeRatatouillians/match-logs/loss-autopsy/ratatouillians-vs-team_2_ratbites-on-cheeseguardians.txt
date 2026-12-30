@@ -1,0 +1,107 @@
+Teams: ratatouillians(A) vs team_2_ratbites(B)
+
+===== Map cheeseguardians 60x60 maxRounds=2000 =====
+  start: CAT #24 team=neutral at [27,27]
+  start: CAT #23 team=neutral at [27,31]
+  start: CAT #22 team=neutral at [27,15]
+  start: CAT #21 team=neutral at [27,43]
+  start: CAT #20 team=neutral at [27,2]
+  start: CAT #19 team=neutral at [27,56]
+  start: CAT #18 team=neutral at [28,37]
+  start: CAT #17 team=neutral at [28,21]
+  start: CAT #16 team=neutral at [28,49]
+  start: CAT #15 team=neutral at [28,9]
+  start: RAT_KING #2 team=team_2_ratbites(B) at [4,4]
+  start: RAT_KING #1 team=ratatouillians(A) at [4,55]
+RESULT: winner=team_2_ratbites(B) rounds=1035 winType=RATKING_DESTROYED
+
+-- Timeline (every 20 rounds) --
+r1     | A kings=24881 rats=1 cheeseXfer=0 catDmg=0 ratTraps=0 catTraps=0 dirt=0 kingCheese=0(hp600) | B kings=24881 rats=1 cheeseXfer=0 catDmg=0 ratTraps=0 catTraps=0 dirt=0 kingCheese=0(hp600)
+r20    | A kings=20601 rats=16 cheeseXfer=0 catDmg=0 ratTraps=0 catTraps=0 dirt=0 kingCheese=0(hp600) | B kings=17901 rats=20 cheeseXfer=0 catDmg=0 ratTraps=0 catTraps=0 dirt=14 kingCheese=0(hp600)
+r40    | A kings=20201 rats=16 cheeseXfer=0 catDmg=0 ratTraps=0 catTraps=0 dirt=0 kingCheese=0(hp600) | B kings=7251 rats=32 cheeseXfer=0 catDmg=400 ratTraps=0 catTraps=9 dirt=25 kingCheese=0(hp600)
+r60    | A kings=19801 rats=16 cheeseXfer=0 catDmg=0 ratTraps=0 catTraps=0 dirt=0 kingCheese=0(hp600) | B kings=6351 rats=32 cheeseXfer=0 catDmg=800 ratTraps=0 catTraps=10 dirt=25 kingCheese=0(hp600)
+r80    | A kings=19351 rats=16 cheeseXfer=0 catDmg=0 ratTraps=0 catTraps=0 dirt=1 kingCheese=0(hp600) | B kings=6351 rats=32 cheeseXfer=60 catDmg=1200 ratTraps=0 catTraps=9 dirt=24 kingCheese=0(hp600)
+r100   | A kings=18451 rats=16 cheeseXfer=0 catDmg=0 ratTraps=1 catTraps=0 dirt=3 kingCheese=0(hp600) | B kings=5551 rats=32 cheeseXfer=120 catDmg=1300 ratTraps=0 catTraps=10 dirt=21 kingCheese=0(hp600)
+r120   | A kings=18351 rats=16 cheeseXfer=40 catDmg=70 ratTraps=1 catTraps=0 dirt=1 kingCheese=0(hp600) | B kings=5751 rats=32 cheeseXfer=180 catDmg=1400 ratTraps=0 catTraps=10 dirt=20 kingCheese=0(hp600)
+r140   | A kings=17651 rats=16 cheeseXfer=40 catDmg=100 ratTraps=1 catTraps=0 dirt=6 kingCheese=0(hp600) | B kings=6551 rats=32 cheeseXfer=300 catDmg=1400 ratTraps=0 catTraps=10 dirt=20 kingCheese=0(hp600)
+r160   | A kings=17151 rats=16 cheeseXfer=40 catDmg=100 ratTraps=1 catTraps=0 dirt=8 kingCheese=0(hp600) | B kings=6151 rats=32 cheeseXfer=300 catDmg=1400 ratTraps=0 catTraps=10 dirt=16 kingCheese=0(hp600)
+r180   | A kings=16551 rats=16 cheeseXfer=40 catDmg=100 ratTraps=1 catTraps=0 dirt=12 kingCheese=0(hp600) | B kings=6851 rats=32 cheeseXfer=410 catDmg=1400 ratTraps=0 catTraps=10 dirt=5 kingCheese=0(hp600)
+r200   | A kings=15351 rats=16 cheeseXfer=40 catDmg=100 ratTraps=1 catTraps=0 dirt=16 kingCheese=0(hp600) | B kings=4851 rats=32 cheeseXfer=410 catDmg=1400 ratTraps=0 catTraps=10 dirt=0 kingCheese=0(hp600)
+r220   | A kings=14801 rats=16 cheeseXfer=40 catDmg=100 ratTraps=1 catTraps=0 dirt=19 kingCheese=0(hp600) | B kings=5051 rats=32 cheeseXfer=470 catDmg=1400 ratTraps=0 catTraps=10 dirt=0 kingCheese=0(hp600)
+r240   | A kings=13891 rats=16 cheeseXfer=40 catDmg=100 ratTraps=4 catTraps=0 dirt=21 kingCheese=0(hp600) | B kings=5051 rats=32 cheeseXfer=590 catDmg=1412 ratTraps=0 catTraps=10 dirt=0 kingCheese=0(hp600)
+r260   | A kings=14391 rats=16 cheeseXfer=140 catDmg=100 ratTraps=4 catTraps=0 dirt=27 kingCheese=0(hp600) | B kings=6251 rats=32 cheeseXfer=830 catDmg=1412 ratTraps=0 catTraps=10 dirt=0 kingCheese=0(hp600)
+r280   | A kings=14191 rats=16 cheeseXfer=160 catDmg=100 ratTraps=4 catTraps=0 dirt=27 kingCheese=0(hp600) | B kings=7651 rats=32 cheeseXfer=1010 catDmg=1412 ratTraps=0 catTraps=10 dirt=0 kingCheese=0(hp600)
+r300   | A kings=13741 rats=16 cheeseXfer=160 catDmg=100 ratTraps=4 catTraps=0 dirt=28 kingCheese=0(hp600) | B kings=7251 rats=32 cheeseXfer=1010 catDmg=1712 ratTraps=0 catTraps=7 dirt=0 kingCheese=0(hp600)
+r320   | A kings=11252 rats=16 cheeseXfer=260 catDmg=100 ratTraps=4 catTraps=0 dirt=30 kingCheese=0(hp600)/0(hp600) | B kings=6851 rats=32 cheeseXfer=1010 catDmg=1712 ratTraps=0 catTraps=7 dirt=0 kingCheese=0(hp600)
+r340   | A kings=12252 rats=16 cheeseXfer=480 catDmg=100 ratTraps=4 catTraps=0 dirt=30 kingCheese=0(hp600)/0(hp600) | B kings=7651 rats=32 cheeseXfer=1130 catDmg=1712 ratTraps=0 catTraps=7 dirt=0 kingCheese=0(hp600)
+r360   | A kings=12052 rats=16 cheeseXfer=540 catDmg=100 ratTraps=4 catTraps=0 dirt=30 kingCheese=0(hp600)/0(hp600) | B kings=7751 rats=32 cheeseXfer=1190 catDmg=1712 ratTraps=0 catTraps=7 dirt=0 kingCheese=0(hp600)
+r380   | A kings=11852 rats=16 cheeseXfer=600 catDmg=100 ratTraps=4 catTraps=0 dirt=30 kingCheese=0(hp600)/0(hp600) | B kings=7051 rats=32 cheeseXfer=1250 catDmg=1724 ratTraps=0 catTraps=7 dirt=0 kingCheese=0(hp600)
+r400   | A kings=12052 rats=16 cheeseXfer=700 catDmg=100 ratTraps=4 catTraps=0 dirt=30 kingCheese=0(hp600)/0(hp600) | B kings=7251 rats=32 cheeseXfer=1310 catDmg=1724 ratTraps=0 catTraps=7 dirt=0 kingCheese=0(hp600)
+r420   | A kings=11852 rats=16 cheeseXfer=760 catDmg=100 ratTraps=4 catTraps=0 dirt=30 kingCheese=0(hp600)/0(hp600) | B kings=7951 rats=32 cheeseXfer=1480 catDmg=1724 ratTraps=0 catTraps=7 dirt=10 kingCheese=0(hp600)
+r440   | A kings=11452 rats=16 cheeseXfer=800 catDmg=100 ratTraps=4 catTraps=0 dirt=28 kingCheese=0(hp600)/0(hp600) | B kings=7051 rats=32 cheeseXfer=1540 catDmg=1724 ratTraps=0 catTraps=7 dirt=10 kingCheese=0(hp600)
+r460   | A kings=11052 rats=16 cheeseXfer=840 catDmg=100 ratTraps=4 catTraps=0 dirt=28 kingCheese=0(hp600)/0(hp600) | B kings=6821 rats=32 cheeseXfer=1717 catDmg=1724 ratTraps=0 catTraps=7 dirt=6 kingCheese=0(hp600)
+r480   | A kings=11052 rats=16 cheeseXfer=920 catDmg=100 ratTraps=4 catTraps=0 dirt=26 kingCheese=0(hp600)/0(hp600) | B kings=6421 rats=32 cheeseXfer=1717 catDmg=1724 ratTraps=0 catTraps=7 dirt=0 kingCheese=0(hp600)
+r500   | A kings=10652 rats=16 cheeseXfer=960 catDmg=100 ratTraps=4 catTraps=0 dirt=25 kingCheese=0(hp600)/0(hp600) | B kings=6621 rats=32 cheeseXfer=1777 catDmg=1724 ratTraps=0 catTraps=7 dirt=0 kingCheese=0(hp600)
+r520   | A kings=9852 rats=16 cheeseXfer=1000 catDmg=100 ratTraps=4 catTraps=0 dirt=24 kingCheese=0(hp600)/0(hp600) | B kings=5771 rats=32 cheeseXfer=1892 catDmg=1896 ratTraps=0 catTraps=6 dirt=0 kingCheese=0(hp600)
+r540   | A kings=9052 rats=16 cheeseXfer=1000 catDmg=100 ratTraps=4 catTraps=0 dirt=22 kingCheese=0(hp600)/0(hp600) | B kings=5171 rats=32 cheeseXfer=1952 catDmg=1996 ratTraps=0 catTraps=5 dirt=0 kingCheese=0(hp600)
+r560   | A kings=8652 rats=16 cheeseXfer=1040 catDmg=100 ratTraps=4 catTraps=0 dirt=21 kingCheese=0(hp600)/0(hp600) | B kings=5841 rats=32 cheeseXfer=2059 catDmg=1996 ratTraps=0 catTraps=5 dirt=0 kingCheese=0(hp600)
+r580   | A kings=8252 rats=16 cheeseXfer=1080 catDmg=100 ratTraps=4 catTraps=0 dirt=21 kingCheese=0(hp600)/0(hp600) | B kings=6581 rats=32 cheeseXfer=2179 catDmg=2020 ratTraps=0 catTraps=5 dirt=0 kingCheese=0(hp600)
+r600   | A kings=8252 rats=16 cheeseXfer=1160 catDmg=100 ratTraps=4 catTraps=0 dirt=20 kingCheese=0(hp600)/0(hp600) | B kings=6181 rats=32 cheeseXfer=2179 catDmg=2020 ratTraps=0 catTraps=5 dirt=0 kingCheese=0(hp600)
+r620   | A kings=7652 rats=16 cheeseXfer=1180 catDmg=180 ratTraps=4 catTraps=0 dirt=17 kingCheese=0(hp600)/0(hp600) | B kings=6381 rats=31 cheeseXfer=2239 catDmg=2020 ratTraps=0 catTraps=5 dirt=0 kingCheese=0(hp600)
+r640   | A kings=6852 rats=16 cheeseXfer=1180 catDmg=200 ratTraps=4 catTraps=0 dirt=15 kingCheese=0(hp600)/0(hp600) | B kings=6131 rats=32 cheeseXfer=2334 catDmg=2020 ratTraps=0 catTraps=5 dirt=0 kingCheese=0(hp600)
+r660   | A kings=6652 rats=16 cheeseXfer=1240 catDmg=260 ratTraps=4 catTraps=0 dirt=13 kingCheese=0(hp600)/0(hp600) | B kings=5531 rats=32 cheeseXfer=2394 catDmg=2020 ratTraps=0 catTraps=5 dirt=0 kingCheese=0(hp600)
+r680   | A kings=6252 rats=16 cheeseXfer=1280 catDmg=260 ratTraps=4 catTraps=0 dirt=13 kingCheese=0(hp600)/0(hp600) | B kings=5531 rats=32 cheeseXfer=2514 catDmg=2020 ratTraps=0 catTraps=5 dirt=0 kingCheese=0(hp600)
+r700   | A kings=5852 rats=16 cheeseXfer=1320 catDmg=260 ratTraps=4 catTraps=0 dirt=13 kingCheese=0(hp600)/0(hp600) | B kings=4331 rats=32 cheeseXfer=2514 catDmg=2020 ratTraps=0 catTraps=5 dirt=0 kingCheese=0(hp600)
+r720   | A kings=5252 rats=16 cheeseXfer=1340 catDmg=260 ratTraps=4 catTraps=0 dirt=11 kingCheese=0(hp600)/0(hp600) | B kings=4731 rats=32 cheeseXfer=2594 catDmg=2020 ratTraps=0 catTraps=5 dirt=0 kingCheese=0(hp600)
+r740   | A kings=4652 rats=15 cheeseXfer=1360 catDmg=260 ratTraps=4 catTraps=0 dirt=10 kingCheese=0(hp600)/0(hp600) | B kings=5931 rats=32 cheeseXfer=2834 catDmg=2032 ratTraps=0 catTraps=5 dirt=0 kingCheese=0(hp600)
+r760   | A kings=4252 rats=15 cheeseXfer=1400 catDmg=260 ratTraps=4 catTraps=0 dirt=10 kingCheese=0(hp600)/0(hp600) | B kings=6681 rats=32 cheeseXfer=2949 catDmg=2032 ratTraps=0 catTraps=5 dirt=0 kingCheese=0(hp600)
+r780   | A kings=4052 rats=15 cheeseXfer=1460 catDmg=270 ratTraps=4 catTraps=0 dirt=9 kingCheese=0(hp600)/0(hp600) | B kings=8051 rats=32 cheeseXfer=3146 catDmg=2032 ratTraps=0 catTraps=5 dirt=6 kingCheese=0(hp600)
+r800   | A kings=3652 rats=15 cheeseXfer=1500 catDmg=270 ratTraps=4 catTraps=0 dirt=9 kingCheese=0(hp600)/0(hp600) | B kings=8121 rats=32 cheeseXfer=3288 catDmg=2032 ratTraps=0 catTraps=5 dirt=4 kingCheese=0(hp600)
+r820   | A kings=3002 rats=15 cheeseXfer=1520 catDmg=270 ratTraps=4 catTraps=0 dirt=10 kingCheese=0(hp600)/0(hp600) | B kings=8071 rats=32 cheeseXfer=3348 catDmg=2032 ratTraps=0 catTraps=5 dirt=11 kingCheese=0(hp600)
+r840   | A kings=2202 rats=15 cheeseXfer=1520 catDmg=270 ratTraps=4 catTraps=0 dirt=10 kingCheese=0(hp600)/0(hp600) | B kings=8171 rats=32 cheeseXfer=3428 catDmg=2032 ratTraps=0 catTraps=5 dirt=4 kingCheese=0(hp600)
+r860   | A kings=2002 rats=15 cheeseXfer=1580 catDmg=270 ratTraps=4 catTraps=0 dirt=10 kingCheese=0(hp600)/0(hp600) | B kings=6921 rats=32 cheeseXfer=3428 catDmg=2032 ratTraps=0 catTraps=5 dirt=5 kingCheese=0(hp600)
+r880   | A kings=1402 rats=14 cheeseXfer=1600 catDmg=270 ratTraps=4 catTraps=0 dirt=10 kingCheese=0(hp600)/0(hp600) | B kings=5721 rats=32 cheeseXfer=3428 catDmg=2032 ratTraps=0 catTraps=5 dirt=5 kingCheese=0(hp600)
+r900   | A kings=1602 rats=14 cheeseXfer=1700 catDmg=270 ratTraps=4 catTraps=0 dirt=10 kingCheese=0(hp600)/0(hp600) | B kings=5921 rats=32 cheeseXfer=3488 catDmg=2032 ratTraps=0 catTraps=5 dirt=1 kingCheese=0(hp600)
+r920   | A kings=1202 rats=14 cheeseXfer=1740 catDmg=270 ratTraps=4 catTraps=0 dirt=10 kingCheese=0(hp600)/0(hp600) | B kings=6821 rats=32 cheeseXfer=3618 catDmg=2032 ratTraps=0 catTraps=5 dirt=0 kingCheese=0(hp600)
+r940   | A kings=402 rats=14 cheeseXfer=1740 catDmg=270 ratTraps=4 catTraps=0 dirt=9 kingCheese=0(hp600)/0(hp600) | B kings=7121 rats=32 cheeseXfer=3688 catDmg=2032 ratTraps=0 catTraps=5 dirt=0 kingCheese=0(hp600)
+r960   | A kings=2 rats=13 cheeseXfer=1760 catDmg=270 ratTraps=4 catTraps=0 dirt=8 kingCheese=0(hp550)/0(hp550) | B kings=7821 rats=32 cheeseXfer=3803 catDmg=2032 ratTraps=0 catTraps=5 dirt=0 kingCheese=0(hp600)
+r980   | A kings=122 rats=13 cheeseXfer=1800 catDmg=270 ratTraps=4 catTraps=0 dirt=8 kingCheese=0(hp420)/0(hp420) | B kings=7621 rats=32 cheeseXfer=3823 catDmg=2032 ratTraps=0 catTraps=5 dirt=0 kingCheese=0(hp600)
+r1000  | A kings=2 rats=13 cheeseXfer=1820 catDmg=270 ratTraps=4 catTraps=0 dirt=6 kingCheese=0(hp300)/0(hp300) | B kings=8121 rats=32 cheeseXfer=4003 catDmg=2044 ratTraps=0 catTraps=5 dirt=3 kingCheese=0(hp600)
+r1020  | A kings=2 rats=13 cheeseXfer=1820 catDmg=270 ratTraps=4 catTraps=0 dirt=6 kingCheese=0(hp100)/0(hp100) | B kings=6021 rats=32 cheeseXfer=4003 catDmg=2044 ratTraps=0 catTraps=5 dirt=2 kingCheese=0(hp600)
+last: r1035  | A kings=0 rats=12 cheeseXfer=1840 catDmg=270 ratTraps=4 catTraps=0 dirt=6 kingCheese=0(hp0)/0(hp0) | B kings=6321 rats=32 cheeseXfer=4063 catDmg=2044 ratTraps=0 catTraps=5 dirt=1 kingCheese=0(hp600)
+
+-- King and cat events --
+r309: ratatouillians(A) formed a NEW KING #10752 at [18,42]
+first enemy-rat damage on a king of A: r-1, of B: r-1; first rat-vs-rat damage: r-1
+
+-- Totals: [neutral/cat, ratatouillians(A), team_2_ratbites(B)] --
+BreakDirt                                cat=70     A=37     B=101   
+CatScratch                               cat=41     A=0      B=0     
+CheesePickup                             cat=0      A=87     B=267   
+CheeseSpawn                              cat=12     A=2085   B=4     
+PlaceDirt                                cat=0      A=31     B=100   
+RatNap                                   cat=0      A=15     B=15    
+ThrowRat                                 cat=0      A=15     B=0     
+bites on cat                             cat=0      A=27     B=12    
+bites on enemy rat                       cat=0      A=27     B=4     
+cat traps placed                         cat=0      A=0      B=24    
+cheese transfers (amount)                cat=0      A=1840   B=4063  
+cheese transfers (count)                 cat=0      A=77     B=75    
+damage dealt to itself rat               cat=0      A=0      B=462   
+own traps triggered by cat               cat=19     A=0      B=0     
+own traps triggered by rat               cat=0      A=6      B=5     
+rat traps placed                         cat=0      A=9      B=6     
+spawned RAT                              cat=0      A=24     B=55    
+max bytecode, baby rat                   A=16029  B=3514  
+max bytecode, king                       A=11774  B=9396  
+
+-- Kings --
+ratatouillians(A) king #10752 kingSince=r309 died=alive at [17,39] damageTaken={}
+   hp: r320=600 r340=600 r360=600 r380=600 r400=600 r420=600 r440=600 r460=600 r480=600 r500=600 r520=600 r540=600 r560=600 r580=600 r600=600 r620=600 r640=600 r660=600 r680=600 r700=600 r720=600 r740=600 r760=600 r780=600 r800=600 r820=600 r840=600 r860=600 r880=600 r900=600 r920=600 r940=600 r960=550 r980=420 r1000=300 r1020=100 r1021=90 r1022=80 r1023=70 r1024=60 r1025=60 r1026=60 r1027=60 r1028=60 r1029=60 r1030=50 r1031=40 r1032=30 r1033=20 r1034=10 r1035=0
+   hits taken: 0 (last 0 shown)
+ratatouillians(A) king #1 kingSince=r0 died=alive at [22,38] damageTaken={}
+   hp: r20=600 r40=600 r60=600 r80=600 r100=600 r120=600 r140=600 r160=600 r180=600 r200=600 r220=600 r240=600 r260=600 r280=600 r300=600 r320=600 r340=600 r360=600 r380=600 r400=600 r420=600 r440=600 r460=600 r480=600 r500=600 r520=600 r540=600 r560=600 r580=600 r600=600 r620=600 r640=600 r660=600 r680=600 r700=600 r720=600 r740=600 r760=600 r780=600 r800=600 r820=600 r840=600 r860=600 r880=600 r900=600 r920=600 r940=600 r960=550 r980=420 r1000=300 r1020=100 r1021=90 r1022=80 r1023=70 r1024=60 r1025=60 r1026=60 r1027=60 r1028=60 r1029=60 r1030=50 r1031=40 r1032=30 r1033=20 r1034=10 r1035=0
+   hits taken: 0 (last 0 shown)
+team_2_ratbites(B) king #2 kingSince=r0 died=alive at [17,6] damageTaken={}
+   hp: r20=600 r40=600 r60=600 r80=600 r100=600 r120=600 r140=600 r160=600 r180=600 r200=600 r220=600 r240=600 r260=600 r280=600 r300=600 r320=600 r340=600 r360=600 r380=600 r400=600 r420=600 r440=600 r460=600 r480=600 r500=600 r520=600 r540=600 r560=600 r580=600 r600=600 r620=600 r640=600 r660=600 r680=600 r700=600 r720=600 r740=600 r760=600 r780=600 r800=600 r820=600 r840=600 r860=600 r880=600 r900=600 r920=600 r940=600 r960=600 r980=600 r1000=600 r1020=600 r1021=600 r1022=600 r1023=600 r1024=600 r1025=600 r1026=600 r1027=600 r1028=600 r1029=600 r1030=600 r1031=600 r1032=600 r1033=600 r1034=600 r1035=600
+   hits taken: 0 (last 0 shown)

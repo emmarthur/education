@@ -1,0 +1,33 @@
+Started 11/30/2026 04:15:14
+
+===== DefaultMedium =====
+[server]                     uravt (B) wins (round 150)
+BUILD SUCCESSFUL in 40s
+
+===== DefaultLarge =====
+[A: #5@74] Round 74 | King peak bytecodes: 8044/20000
+[A: #5@77] Round 77 | King peak bytecodes: 8680/20000
+[A: #5@82] Round 82 | King peak bytecodes: 9988/20000
+[A: #5@111] Round 111 | King peak bytecodes: 10612/20000
+[server]                     uravt (B) wins (round 140)
+BUILD SUCCESSFUL in 1m 4s
+
+===== thunderdome =====
+[A: #1@12] Round 12 | King peak bytecodes: 8121/20000
+[A: #1@13] Round 13 | King peak bytecodes: 9159/20000
+[A: #1@21] Round 21 | King peak bytecodes: 9566/20000
+[server]                     uravt (B) wins (round 27)
+BUILD SUCCESSFUL in 24s
+
+===== tiny =====
+[A: #5@13] Round 13 | King peak bytecodes: 9087/20000
+[A: #5@24] Round 24 | King peak bytecodes: 9956/20000
+[server]                     uravt (B) wins (round 34)
+BUILD SUCCESSFUL in 21s
+
+===== knifefight =====
+[A: #1@17] Round 17 | King peak bytecodes: 8299/20000
+[A: #1@21] Round 21 | King peak bytecodes: 8991/20000
+[server]                     uravt (B) wins (round 28)
+BUILD SUCCESSFUL in 23s
+Finished 11/30/2026 04:18:11

@@ -1,0 +1,63 @@
+head	1.2;
+access;
+symbols;
+locks
+	emmanart:1.2; strict;
+comment	@ * @;
+
+
+1.2
+date	2025.11.01.04.42.42;	author emmanart;	state Exp;
+branches;
+next	1.1;
+
+1.1
+date	2025.11.01.02.56.17;	author emmanart;	state Exp;
+branches;
+next	;
+
+
+desc
+@none
+@
+
+
+1.2
+log
+@lazy-checkin
+@
+text
+@// I implemented the rand() and srand() functions for Part 4
+// I'm using a linear congruential generator algorithm
+#include "rand.h"
+
+static unsigned long next = 1;  // I keep the seed state static so it persists between calls
+
+int rand(void) {
+    // I use the linear congruential generator formula for Part 4
+    // This generates a pseudo-random sequence
+    next = next * 1103515245 + 12345;
+    // I return the result modulo RAND_MAX
+    return((unsigned)(next/65536) % RAND_MAX);
+}
+
+void srand(unsigned int seed) {
+    // I set the seed for the random number generator
+    // Same seed = same sequence (pseudo-random!)
+    next = seed;
+}@
+
+
+1.1
+log
+@lazy-checkin
+@
+text
+@d1 2
+d5 1
+a5 1
+static unsigned long next = 1;
+d8 2
+d11 1
+d16 2
+@

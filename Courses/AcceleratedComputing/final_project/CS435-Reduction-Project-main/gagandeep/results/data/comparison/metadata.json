@@ -1,0 +1,50 @@
+{
+  "started_utc": "2026-12-05T03:14:16.879844+00:00",
+  "finished_utc": "2026-12-05T03:14:31.581939+00:00",
+  "timed_runs_per_configuration": 200,
+  "warmup_runs_per_configuration": 5,
+  "input": "Identical float arrays of ones; each sum checked outside timing.",
+  "timing": "CUDA events around complete GPU reduction; CPU CLOCK_MONOTONIC.",
+  "excluded": "All allocations, H2D/D2H copies, input/output resets, Henry scratch setup.",
+  "precision": "CPU accumulates in double; Henry GPU uses float block sums then double; others float.",
+  "order": "Configuration order rotated each repetition.",
+  "single_block_launches": "N/2 threads, N input elements, no zero padding; N=1024 or 2048.",
+  "coarsening": "1024 threads/block; factors 1,2,4,8,16 mean 2,4,8,16,32 inputs/thread.",
+  "gpu": "NVIDIA RTX A2000, 620.70.06, 6138 MiB, 8.6",
+  "cpu": "Architecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           46 bits physical, 48 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  20\nOn-line CPU(s) list:                     0-19\nVendor ID:                               GenuineIntel\nModel name:                              12th Gen Intel(R) Core(TM) i7-12700K\nCPU family:                              6\nModel:                                   151\nThread(s) per core:                      2\nCore(s) per socket:                      12\nSocket(s):                               1\nStepping:                                2\nCPU(s) scaling MHz:                      41%\nCPU max MHz:                             5000.0000\nCPU min MHz:                             800.0000\nBogoMIPS:                                7219.20\nFlags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect user_shstk avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize pconfig arch_lbr ibt flush_l1d arch_capabilities\nVirtualization:                          VT-x\nL1d cache:                               512 KiB (12 instances)\nL1i cache:                               512 KiB (12 instances)\nL2 cache:                                12 MiB (9 instances)\nL3 cache:                                25 MiB (1 instance)\nNUMA node(s):                            1\nNUMA node0 CPU(s):                       0-19\nVulnerability Gather data sampling:      Not affected\nVulnerability Ghostwrite:                Not affected\nVulnerability Indirect target selection: Not affected\nVulnerability Itlb multihit:             Not affected\nVulnerability L1tf:                      Not affected\nVulnerability Mds:                       Not affected\nVulnerability Meltdown:                  Not affected\nVulnerability Mmio stale data:           Not affected\nVulnerability Old microcode:             Not affected\nVulnerability Reg file data sampling:    Mitigation; Clear Register File\nVulnerability Retbleed:                  Not affected\nVulnerability Spec rstack overflow:      Not affected\nVulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl\nVulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; IBPB conditional; PBRSB-eIBRS SW sequence; BHI BHI_DIS_S\nVulnerability Srbds:                     Not affected\nVulnerability Tsa:                       Not affected\nVulnerability Tsx async abort:           Not affected\nVulnerability Vmscape:                   Mitigation; IBPB before exit to userspace",
+  "host": "perudyptes.cs.pdx.edu",
+  "compiler": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2024 NVIDIA Corporation\nBuilt on Thu_Mar_28_02:18:24_PDT_2024\nCuda compilation tools, release 12.4, V12.4.131\nBuild cuda_12.4.r12.4/compiler.34097967_0",
+  "cuda_flags": [
+    "-arch=sm_86",
+    "-lineinfo",
+    "-rdc=true"
+  ],
+  "cpu_flags": [
+    "-O2"
+  ],
+  "git_head": "f15a7a7f5e8529d23a3447e424a44f7ec7d4ee6b",
+  "source_sha256": {
+    "gagandeep/kernels/reduction_utils.cu": "6d746fd5b113b51c18fadb36ad14c6f6f8b0a0f438bf1c4c386b81191b4cc9ba",
+    "gagandeep/kernels/warp_level_primitives.cu": "7c7ac1159940e867f0294920b7c088d5c228803a3ab3c4dd6942a23bb05ff127",
+    "gagandeep/kernels/two_stage_warp_primitive.cu": "3cc1eb7e392047ee502847fa890c3bed607e9eb148c72c634648e11533dfc635",
+    "gagandeep/kernels/arbitary_sized_reduction.cu": "1cee47af40a5e5477dcd402cce2a9c29dfdbdb1de0959a7e0d650e7b8d2ad32b",
+    "gagandeep/kernels/thread_coarsened.cu": "3750f6c4b1aeccfffbe92cd2f5e871c3b79a4e3ea6691021eb2bd2aa903b2686",
+    "gagandeep/kernels/compare_kernels.cu": "57d34d2d56f89ac2368931618b4b31706a4768f895c30ee1660fbb03bdb04480",
+    "gagandeep/kernels/reduction_utils.cuh": "855224e8f67beb1b2e7851b3c09227836f02a5811c0dfde884b105357abce2f0",
+    "emmanuel/control_divergence/reduction_simple_cuda.cu": "4e8319f41327bc6b15d456f05a23165e04eba27ba0db69b1e6272f21317f668d",
+    "emmanuel/control_divergence/reduction_sa.cu": "df61462d247cd37becf919dd5d97ff577b3e1b879f64ad9159af71538519c2f7",
+    "emmanuel/global_memory_access/reduction_shared.cu": "274105651328e58622b5bf26d78b08b4e432cce1555b12571de35c2dd8ac738b",
+    "henry/parallel.cu": "c8cc98dd6f8e1f8c332280d98de861feb5d6e53e376626e6a36400a27d4f44e3",
+    "henry/sequential.cpp": "1636cd95d4152bdd17e7d1b62ad257c48bd5b21fc6b62fb1385e9dd8b658d4e3",
+    "henry/lib.cpp": "a32aedd04a77b0072401fdb425c56239f1138f02735e3299cd4a0ef68d0682f8",
+    "henry/lib.h": "7bba70e5c6b471713741e4649e53dee384e4ed4c3fff5f29963f9fe8e4ced925",
+    "gagandeep/visualizations/collect_comparison.py": "fbbeb7163efc03c63d1d0dfac11fdade578e8422df0a2ddca3100a195b317f49",
+    "gagandeep/visualizations/comparison_plots.py": "b7c62606a33c30fa5dfb58b40d118b2d4e01f20be4ca83bc9b5f557716aa25a4",
+    "gagandeep/visualizations/plot_common.py": "d9b494d91c6b31a215a4300b43a5f229e0d448f16f13d8b2200afc2a43d7a717",
+    "gagandeep/kernels/Makefile": "b71fb413ff7511cfe3f3e3527728902ea2d5b4f0859095da7bba3a431f0bbbd2"
+  },
+  "data_sha256": {
+    "kernel_timings.csv": "63fb3dae0c1e30876e37388175c472ac8d5da91e6331928d3488eb9173f0c0f8",
+    "coarsening.csv": "e4ed9be858e03c5aeab184ddd9ec585e5cead9613461a323c2cff7819981b01f"
+  }
+}

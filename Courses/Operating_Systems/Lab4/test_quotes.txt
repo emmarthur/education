@@ -1,0 +1,2 @@
+cat /etc/passwd | cut -d ':' -f 1 | sort -r | head -n4
+bye

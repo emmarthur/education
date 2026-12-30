@@ -1,0 +1,479 @@
+\documentclass[11pt,conference,onecolumn]{IEEEtran}
+\IEEEoverridecommandlockouts
+% The preceding line is only needed to identify funding in the first footnote. If that is unneeded, please comment it out.
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{algorithmic}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{subcaption}
+\usepackage{url}
+% Added for code blocks
+\usepackage{listings}
+\usepackage{xcolor}
+\definecolor{codgreen}{rgb}{0,0.6,0}
+\definecolor{codegray}{rgb}{0.5,0.5,0.5}
+\definecolor{codepurple}{rgb}{0.58,0,0.82}
+\definecolor{backcolour}{rgb}{0.95,0.95,0.92}
+
+\lstdefinestyle{mystyle}{
+    backgroundcolor=\color{backcolour},   
+    commentstyle=\color{codegreen},
+    keywordstyle=\color{magenta},
+    numberstyle=\tiny\color{codegray},
+    stringstyle=\color{codepurple},
+    basicstyle=\ttfamily\linespread{1.0}\footnotesize\selectfont,
+    breakatwhitespace=false,         
+    breaklines=true,                 
+    captionpos=b,                    
+    keepspaces=true,                 
+    numbers=left,                    
+    numbersep=5pt,                  
+    showspaces=false,                
+    showstringspaces=false,
+    showtabs=false,                  
+    tabsize=2
+}
+
+\lstset{style=mystyle}
+\usepackage{xcolor}
+\def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em
+    T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
+\begin{document}
+
+\title{Reduction Algorithm Performance Analysis}
+
+\author{
+\IEEEauthorblockN{Henry Oberholtzer}
+\IEEEauthorblockA{\textit{Portland State University}}
+\textit{hwo@pdx.edu}
+\and
+\IEEEauthorblockN{Emmanuel Arthur}
+\IEEEauthorblockA{\textit{Portland State University}}
+\textit{emmanuart@pdx.edu}
+\and
+\IEEEauthorblockN{Gagandeep Bhatia}
+\IEEEauthorblockA{\textit{Portland State University}}
+\textit{gbhatia@pdx.edu}
+}
+
+\maketitle
+
+\begin{abstract}
+This report analyzes the performance of several forms of the reduction algorithm. It specifically focuses on performance on CUDA, variations to optimize warp and control flow divergence, and compares performance to similar algorithms running on a CPU.
+\end{abstract}
+
+\section{Introduction}
+The reduction algorithm is a computational task that quite simple at the outset, though as more optimizations are added, the logic behind it becomes more complex and elusive. A reduction algorithm takes items and boils them down to a single summary value. The operations are carried out with some form of binary operator, often addition or multiplication. As long as the operation performed is mathematically associative, the door to parallelism is opened.\cite{hkh} A reduction operation can be useful for normalizing vectors and arrays, when both the length of the vector needs to be computed and sum of the square of all values taken. When used in a reduction tree, it can also surface maximum and minimum values faster than any linear search algorithm.
+
+We outline the experimental design for the measurements, hardware used, and general insights to the algorithm in section \ref{sect:experimental_design}. After setting the foundation, we inspect the characteristics of multiple reduction variations beginning in section \ref{sect:results}. Starting at a basic linear reduction, we then compare then evaluate from a simple CUDA algorithm to a variety of optimizations applied to that kernel, to extract insights into minutiae of algorithmic improvements. We look at reducing control divergence against the basic parallel reduction in section \ref{sect:ctrl_flow}. Our primary insights include kernel and wall clock timing, algorithmic complexity and memory addressing times, thread coarsening, and overall algorithm efficiency.
+
+\section{Experimental Design} \label{sect:experimental_design}
+
+Multiple variations of a reduction algorithm were tested, both on CPU and CUDA. This
+range of algorithms tested allows us to see where the CUDA performance lines up with 
+similar code running on the machine's CPU and investigate where the performance benefits of an accelerated device overlap.
+
+Measurements were carried out on the LinuxLab machines at Portland State University running Ubuntu 26.04.1 LTS. These lab machines report a 12th Gen (Alder Lake) Intel Core i7-12700K CPU with 12 cores, and 32GB of RAM. The graphics card installed is an NVIDIA RTX A2000. It features $6GB$ of GDDR6 VRAM, $3,328$ CUDA cores and a memory bandwith of $288GB/sec$ across a 192-bit interface.\cite{specs:a2000} The reported maximum single precision performance is $8.0$ TFLOPS, but this is taken with Boost Clock enabled, which we are not using for our measurements.\cite{specs:a2000} The LinuxLab machines will, on occasion, be shared by multiple users, so some measurements may not be conducted in total system isolation. Measurements collected should be taken to be a general reference of performance trends, and not precise evaluations of machine specifications.
+
+\subsection{Baseline Algorithms}
+To collect a baseline for comparison, a basic for-loop reduction algorithm was implemented, detailed in Listing \ref{lst:sequential}.
+To accommodate reduction on large arrays while retaining numeral accuracy, the array is accumulated in a double that is returned.
+Two C++11 standard library algorithms were also tested for a baseline: \verb|std::reduce| and \verb|std::accumulate| to compare performance of the basic reduction algorithm against provided libraries.
+
+\subsection{CUDA Algorithms}
+With the CUDA implementation, we implemented several versions, each refining on an aspect of performance available in a CUDA kernel. The most basic is a parallel CUDA kernel, based on an algorithm in \emph{Programming Massively Parallel Processors} Chapter 10.\cite{hkh} It runs the operation in parallel, supporting arrays up to a length of 2048, with each block of 1024 threads processing half of the array on the first iteration. The next iteration runs on only 512 threads, the next 256. For this paper, that basic implementation was adapted to handle arrays with over 2048 elements, by first reducing to a smaller array of the blocks, and then reducing that block array down in a subsequent kernel. The code for this adapted version is detailed in Listing \ref{lst:parallel_cuda}.
+
+% OTHER ALGORITHMS NEEDED HERE
+
+\subsection{Measurement Techniques}
+
+Timing measurements for the sequential, \verb|std::reduce|, \verb|std::accumulate| and basic CUDA version were collected by a wrapper application. Any necessary arrays and data were initialized before invoking the function in order to remove setup from the measured times. Several timing measurements were recorded. \verb|time.h::clock| was used to collect a measurement of the CPU time elapsed. The standard library \verb|steady_time| method was used to collect a guaranteed monotonic measurement of time.\cite{steady_clock}. For the CUDA Kernel, an additional clock was available, \verb|cudaEvent|, which allowed precise time measurements of the kernel to be collected. The algorithms were run 32 times in succession with the given data size and data, and an average was taken of those timings. Values in the array were generated randomly. Computational accuracy was by filling an array with integer values ranging from $1$ $n+1$, and this was compared against the sum of natural numbers $n(n+1)/2$ which is the expected result for an array of $n$ length.
+
+% OTHER MEASUREMENT TECHNIQUES NEEDED HERE
+
+\section{Results} \label{sect:results}
+
+\subsection{CPU Performance}
+
+The sequential reduction algorithm is a perfect example of linear performance, calculating the result in $O(n)$ time. In the measurements collected, the lowest recorded timing reported by the steady clock for sequential $0.66\mu s$ with 300 elements. At $13100$ elements, it reports $110.40\mu s$. The standard library accumulation function works similarly, closely following the performance curve, seen in Figure \ref{fig:steady_ms_all}. The timings report a range from $1.5\mu s$ to $120 \mu s$ - which falls within $10\mu s$ of the basic implementation. The reduction algorithm shows an improvement in the timings collected, ranging $0.73$ to $77\mu s$, while still operating in $O(n)$ time.\cite{reduce}
+
+\begin{figure}[h]
+ 
+\begin{subfigure}{0.5\textwidth}
+\includegraphics[width=0.9\linewidth, height=6cm]{graphs/steady_ms_all.png} 
+\caption{Smoothed (window=25)}
+\label{fig:all_smoothed}
+\end{subfigure}
+\begin{subfigure}{0.5\textwidth}
+\includegraphics[width=0.9\linewidth, height=6cm]{graphs/steady_ms_unsmoothed.png} 
+\caption{Unsmoothed}
+\label{fig:all_unsmoothed}
+\end{subfigure}
+\caption{Basic reduction algorithm timings.}
+\label{fig:steady_ms_all}
+\end{figure}
+
+\subsection{Parallel CUDA Performance}
+
+The simple parallel CUDA code's algorithm detailed in Listing \ref{lst:parallel_cuda} runs in $O(log(n))$ time, which is a substantial improvement over the linear CPU approach. In \verb|input[i]| the value is accumulated for each value the thread strides over. A call to \verb|__synchtreads()| is necessary to add to prevent non-deterministic results, as the threads cannot be assumed to be computing in a definite order.\cite{hkh} It also allows the loop to boil down to the final reduction values. In the first iteration, each thread sums its index $+1$. On the 2nd iteration, only half the threads previously used run. On the final iteration, only one thread is needed, $threadIdx.x == 0$, to report the result collected in the first index. The logarithmic nature of the algorithm can be seen in Figure \ref{fig:steady_ms_all}, and the time it takes to complete barely rises over the course of a ten-fold increase in elements to reduce. At the maximum number of input elements tested, $13400$, the speedup between the CUDA algorithm and the sequential algorithm is $1.5$ when measured with the steady clock, or $49.358\mu s / 32.587 \mu s$. If the kernel timing is compared with steady clock, the speedup is $2.36$, or $49.358\mu s / 20.853 \mu s$. At this scale as it forgoes the actual setup time required for the kernel, but reflects the reduction of setup time to an insignificant fraction of the overall compute time at larger values. The speed-up also widens with the number of elements - the difference between $O(log(n))$ and $O(n)$ is on display.
+
+\subsection{thrust::reduce Performance}
+
+The performance of the NVIDIA \emph{thrust} library follows closely to the simple parallel model. Documentation mentions the algorithm is comparable to the \verb|std::accumulate| algorithm.\cite{thrust_reduce} Compared to the parallel implementation, it has a mean difference across all measurements of $22.07 \mu s$, showing that setup headroom is required. Invoking this function requires no choice on the part of the user of how many threads or blocks are to be used, so a likely root cause is the computation required to decide how to launch the kernel efficiently.
+
+\subsection{CUDA Optimized for Control Flow Divergence} \label{sect:ctrl_flow}
+
+We compared two Chapter~10 reduction kernels from the textbook, both with one block
+(\texttt{<<<1, 1024>>>}) and $N \le 2048$.\cite{hkh} That setup keeps the focus on
+control divergence in the tree itself, not on multi-block code like
+Listing~\ref{lst:parallel_cuda}.
+
+In a warp, 32 threads normally run the same instruction together. If an
+\texttt{if} sends different threads down different paths, the GPU runs those paths
+one after another while the other threads wait. That waste is what we call control
+divergence.
+
+Both test programs use the same input: the first $N$ slots are 1.0 (sum should be
+$N$), the rest are zero. We time only the kernel with \texttt{cudaEvent} and
+average 20 runs per program.
+
+\texttt{reduction\_simple\_cuda.cu} is Fig.~10.5. Each thread uses index
+\texttt{2*threadIdx.x} and only some threads do work each round:
+\begin{verbatim}
+if (threadIdx.x % stride == 0)
+    input[i] += input[i + stride];
+\end{verbatim}
+At \texttt{stride = 1} the active threads are $0, 2, 4, \ldots$; at
+\texttt{stride = 2} they are $0, 4, 8, \ldots$. Threads are spread out inside the
+warp, which is the pattern the book warns about.\cite{hkh}
+
+\texttt{reduction\_sa.cu} is Fig.~10.8 (sequential addressing). Here
+\texttt{i = threadIdx.x}, \texttt{stride} halves each step, and
+\begin{verbatim}
+if (threadIdx.x < stride)
+    input[i] += input[i + stride];
+\end{verbatim}
+the active threads are always $0, 1, \ldots, stride-1$. Same math, but warps tend
+to take the branch all together or skip it all together. Every $N$ we tried gave the
+correct sum.
+
+Running two binaries back to back made the first look about $13ms$ and the second about 1~ms mostly because of CUDA
+startup, not the kernels. We split one kernel per file, reset the buffer before each
+timed run, and averaged many launches. Even then, at these sizes the kernel often
+finishes in under $0.1ms$, so launch and sync noise matters. We still report times,
+but the main lesson is which threads stay active in the code.\cite{hkh}
+
+% \noindent\textbf{Fig.~10.5 vs Fig.~10.8 timings.}
+
+Table~\ref{tab:cd-timing} is from cosmotron (\texttt{nvcc -O2}, 20-run means). The
+sum column checks that we still get $N$. Times are close at every size; nothing
+always wins. The clearest gap is $N=256$, where Fig.~10.8 is about 0.046~ms versus
+0.084~ms for Fig.~10.5 (roughly 1.8$\times$). At $N=2048$ the two rows swap order
+but stay near 0.05--0.08~ms.
+
+\begin{center}
+  \caption{Average kernel time (ms); expected sum $= N$.}
+  \label{tab:cd-timing}
+  \vspace{0.4em}
+  \begin{tabular}{rccccc}
+    \hline
+    $N$ &
+    \multicolumn{2}{c}{Fig.~10.5} &
+    \multicolumn{2}{c}{Fig.~10.8} \\
+    \cline{2-3}\cline{4-5}
+    & Time (ms) & Sum & Time (ms) & Sum \\
+    \hline
+    100  & 0.065 & 100  & 0.068 & 100  \\
+    256  & 0.084 & 256  & 0.046 & 256  \\
+    512  & 0.037 & 512  & 0.049 & 512  \\
+    1024 & 0.069 & 1024 & 0.062 & 1024 \\
+    2048 & 0.075 & 2048 & 0.053 & 2048 \\
+    \hline
+  \end{tabular}
+\end{center}
+
+Figure~\ref{fig:cd-bars} shows the same data as the table, but as paired bars at
+each $N$. Red is Fig.~10.5 (more divergence in the branch pattern); blue is
+Fig.~10.8 (sequential addressing). Reading left to right: at $N=256$ the blue bar
+is clearly shorter, which matches the 1.8$\times$ gap in the table. At $N=512$
+red is slightly shorter even though the kernels swap back and forth elsewhere.
+Neither kernel wins on the clock at every $N$. The gray dashed line near 0.08~ms is a reminder that many of our cosmotron runs for all three Chapter~10 variants fell into that narrow band once
+the harness was fixed.
+
+\begin{figure}
+\begin{minipage}{.5\textwidth}
+\centering
+\includegraphics[width=1.0\linewidth]{graphs/cd_grouped_bars.png}
+\caption{Grouped kernel times}
+\label{fig:cd-bars}
+\end{minipage}
+\begin{minipage}{.5\textwidth}
+\centering
+\includegraphics[width=1.0\linewidth]{graphs/cd_line_comparison.png}
+\caption{Fig.~10.5 versus Fig.~10.8 versus $N$.}
+\label{fig:cd-lines}
+\end{minipage}
+\end{figure}
+
+Figure~\ref{fig:cd-lines} plots average time on the vertical axis and $N$ on the
+horizontal axis. The same red and blue series make it easier to see trends than
+the table alone. Both lines wiggle in a tight range (about 0.04--0.08~ms) instead
+of climbing as $N$ doubles from 100 to 2048. That is different from the CPU
+curves in Figure~\ref{fig:steady_ms_all}, where cost grows with array length. Here
+the tree only needs $\lceil \log_2 N \rceil$ stride steps, but the stopwatch still
+sees mostly fixed launch and synchronization overhead for one small block. Where
+the lines cross (for example near $N=512$ and $N=1024$) is another sign that
+neither kernel leads on timing at every size.
+
+Figure~\ref{fig:cd-ratio} removes the raw milliseconds and asks a simpler question:
+how many times longer was Fig.~10.5 than Fig.~10.8? Each bar is
+$T_{\text{10.5}} / T_{\text{10.8}}$. The horizontal line at 1.0 means the two
+kernels tied. A bar above 1.0 means Fig.~10.8 was faster on that $N$; below 1.0
+means Fig.~10.5 was faster. Green bars are above 1.0 and red bars are below in
+the plot script. Only $N=256$ stands well above 1.0 (about 1.8), which is the one
+case where timing and the textbook divergence story line up. The other $N$ values
+sit near 1.0, so we treat timing as supporting evidence for Fig.~10.8, not proof
+at every size.\cite{hkh}
+
+\begin{figure}
+\begin{minipage}{0.5\textwidth}
+\centering
+  \includegraphics[width=1.0\linewidth]{graphs/cd_speedup_ratio.png}
+  \captionof{figure}{Time ratio (Fig.~10.5 / Fig.~10.8) per $N$.}
+  \label{fig:cd-ratio}
+\end{minipage}
+\begin{minipage}{0.5\textwidth}
+  \includegraphics[width=1.0\linewidth]{graphs/cd_parallel_sa.png}
+  \caption{Main parallel listing (\texttt{cudaEvent}) vs Fig.~10.8 (this harness).}
+  \label{fig:cd-parallel-sa}
+\end{minipage}
+\end{figure}
+
+Figure~\ref{fig:cd-parallel-sa} compares our Fig.~10.8 bars (blue, same harness as
+the table) to the team's baseline parallel reduction from
+Section~Parallel CUDA Performance (orange, \texttt{cudaEvent} from the main
+wrapper and Figure~\ref{fig:steady_ms_all}). Those orange numbers are not copied
+into Table~\ref{tab:cd-timing}. The parallel listing uses the usual divergent-style
+tree with \texttt{\_\_syncthreads()}; Fig.~10.8 is the textbook tweak for warps.
+At these $N$ all the bars sit in the same tiny time range, so this is not about one
+kernel being ten times faster. It shows that sequential addressing is a refinement
+on top of the parallel version we already measure in the paper. For big arrays the
+multi-block code in Listing~\ref{lst:parallel_cuda} is what follows the flat CUDA
+curve in Figure~\ref{fig:steady_ms_all}.
+
+To sum up, Fig.~10.8 is the right pattern when warps disagree on branches.\cite{hkh}
+We saw the biggest timing edge at $N=256$; elsewhere the numbers are noisy. This
+section adds to the main parallel results; it does not replace them. Next steps
+could be Nsight warp/branch stats or a few warm-up launches before averaging
+
+\subsection{CUDA Optimized for Global Memory Traffic}
+\label{sec:cuda-shared-memory}
+
+After the control-divergence kernels, we looked at a different bottleneck: how often
+the reduction touches global memory. We compare shared memory (Fig.~10.10) with
+sequential addressing (Fig.~10.8, \texttt{reduction\_sa.cu}). Sequential addressing
+still keeps the running sums in the input array, so every stride reads and writes
+global memory. Fig.~10.10 (\texttt{reduction\_shared.cu}) does the tree in shared
+memory instead.\cite{hkh}
+Both programs use one block (\texttt{<<<1, 1024>>>}) and $N \le 2048$, the same
+limit as section on sequential addressing.
+
+Shared memory is a small on-chip buffer for the threads in one block. It is much
+closer than global memory, but every thread has to finish the load before anyone
+reads those values, so the kernel calls \texttt{\_\_syncthreads()} after the copy
+and after each stride.
+
+Fig.~10.10 loads two global elements per thread, adds them once, and stores the
+partial sum in shared memory:
+\begin{verbatim}
+input_s[threadIdx.x] = input[i] + input[i + blockDim.x];
+__syncthreads();
+\end{verbatim}
+The tree then uses the same contiguous test as Fig.~10.8, but it adds shared
+entries instead of the global array:
+\begin{verbatim}
+if (threadIdx.x < stride)
+    input_s[threadIdx.x] += input_s[threadIdx.x + stride];
+\end{verbatim}
+Thread 0 writes \texttt{input\_s[0]} back to \texttt{input[0]}, the same place
+the other kernels leave the sum. The global array is read once per element. The
+later strides stay on chip.\cite{hkh}
+
+The input is the same ones buffer as the control-divergence tests (expected sum
+$N$). We time only the kernel with \texttt{cudaEvent} and average 20 runs. We
+re-ran Fig.~10.8 in the same sitting so the bars below are not mixed with the
+older table in Section~\ref{sect:ctrl_flow}. Sums matched $N$
+for every size.
+
+\noindent\textbf{Sequential addressing vs shared memory.}
+
+Table~\ref{tab:sm-timing} is that sweep on cosmotron (\texttt{nvcc -O2}). Times
+sit around 0.012--0.017~ms. Shared memory is not the faster kernel at these
+sizes. At $N=256$ Fig.~10.8 is 0.012~ms and Fig.~10.10 is 0.017~ms. At $N=512$
+they swap (0.015~ms versus 0.013~ms). At $N=2048$ they are 0.013~ms and 0.014~ms.
+A 2048-float buffer is tiny, so it already stays hot in cache. The extra shared
+copy and the extra \texttt{\_\_syncthreads()} calls are not paid back by fewer
+global round trips.\cite{hkh}
+
+\begin{center}
+  \captionof{table}{Average kernel time (ms); expected sum $= N$.}
+  \label{tab:sm-timing}
+  \vspace{0.4em}
+  \begin{tabular}{rcc}
+    \hline
+    $N$ & Fig.~10.8 (ms) & Fig.~10.10 (ms) \\
+    \hline
+    100  & 0.013 & 0.014 \\
+    256  & 0.012 & 0.017 \\
+    512  & 0.015 & 0.013 \\
+    1024 & 0.012 & 0.016 \\
+    2048 & 0.013 & 0.014 \\
+    \hline
+  \end{tabular}
+\end{center}
+
+Figure~\ref{fig:sm-bars} shows the same means as paired bars. Blue is sequential
+addressing (Fig.~10.8). Green is shared memory (Fig.~10.10). The green bar is a bit
+taller at $N=256$ and $N=1024$, and a bit shorter only at $N=512$. No size shows
+a large drop from moving the tree into shared memory. That matches the table: both
+kernels are in the same launch-and-sync noise band we saw for one block.
+
+Figure~\ref{fig:sm-lines} plots those means against $N$. Both lines stay flat
+between about 0.012~ms and 0.017~ms while $N$ grows from 100 to 2048. They cross
+near $N=512$. CPU reduction in Figure~\ref{fig:steady_ms_all} grows with length.
+Here the whole working set fits in one block, so adding shared memory does not
+change the shape of the curve. The textbook win (fewer global loads during the
+tree) is in the code. It does not show up as a clear time gap at this $N$.
+
+
+Figure~\ref{fig:sm-ratio} is Fig.~10.8 time divided by Fig.~10.10 time. Above 1.0
+means the shared-memory kernel was faster. The line at 1.0 is a tie. Only $N=512$
+is above 1.0, and only slightly. The other bars are below 1.0, so the global tree
+was a little quicker on those runs. We read this the same way as the control
+divergence ratios: the shared-memory change is the right next step in the book,
+but one block of 2048 floats is too small for the timer to reward it.\cite{hkh}
+
+\begin{figure}
+\begin{minipage}{.5\textwidth}
+\centering
+\includegraphics[width=1.0\linewidth]{graphs/sm_line_comparison.png}
+\caption{Fig.~10.8 versus Fig.~10.10 versus $N$.}
+\label{fig:sm-lines}
+\end{minipage}
+\begin{minipage}{.5\textwidth}
+\centering
+\includegraphics[width=1.0\linewidth]{graphs/sm_grouped_bars.png}
+\captionof{figure}{Global tree vs shared memory}
+\label{fig:sm-bars}
+\end{minipage}
+\end{figure}
+
+Figure~\ref{fig:sm-parallel} puts Fig.~10.10 (green, ones input, 20-run mean) next
+to the team's baseline parallel reduction (orange). The orange bars are
+\texttt{cudaEvent} times for Listing~\ref{lst:parallel_cuda} at these $N$, from
+the same style of kernel timing used in Section~Parallel CUDA Performance. They
+are not copied into Table~\ref{tab:sm-timing}. The listing kernel is still a
+global-memory tree. Fig.~10.10 is the shared-memory step on top of a convergent
+tree. At these $N$ both sets of bars stay under 0.02~ms, so shared memory is a
+code change aimed at memory traffic, not a large speedup on one small block. For
+long arrays the multi-block path in Listing~\ref{lst:parallel_cuda} is what lines
+up with the flat CUDA curve in Figure~\ref{fig:steady_ms_all}.
+
+\begin{figure}
+\begin{minipage}{.5\textwidth}
+\centering
+\includegraphics[width=1.0\linewidth]{graphs/sm_parallel.png}
+\captionof{figure}{Main parallel listing vs Fig.~10.10.}
+\label{fig:sm-parallel}
+\end{minipage}
+\begin{minipage}{.5\textwidth}
+\centering
+\includegraphics[width=1.0\linewidth]{graphs/sm_speedup_ratio.png}
+\caption{Time ratio (Fig.~10.8 / Fig.~10.10) per $N$.}
+\label{fig:sm-ratio}
+\end{minipage}
+\end{figure}
+
+To sum up, Fig.~10.10 cuts repeated global reads and writes out of the reduction
+tree by keeping partial sums in shared memory.\cite{hkh} On this GPU, with one
+block and $N \le 2048$, that change does not beat Fig.~10.8 on the clock. A useful
+follow-up is the same shared tree inside the multi-block listing, where each block
+owns a much larger slice and global traffic is harder to hide in cache.
+
+
+\vspace{0.75em}
+\subsection{Reduction Kernels Optimized via Warp Level Primitives \& Thread Coarsening}
+\label{sect:warp-coarsening}
+\vspace{0.5em}
+
+
+Figure~\ref{fig:all-kernels-2048} shows that at $N=2,048$, where $N$ denotes the number of input elements, the two-stage warp-level primitive kernel recorded the lowest mean GPU execution time of $4.74\,\mu\mathrm{s}$, compared with $5.43\,\mu\mathrm{s}$ for the warp-level primitive kernel. The sequential CPU implementation took $0.837\,\mu\mathrm{s}$. The input occupies 8 KiB, and each of these three GPU kernels uses a single thread block, limiting execution to one streaming multiprocessor. The small workload therefore limits device-wide parallelism. Kernel launch overhead contributes to the longer GPU execution times.
+
+At $N=2,048$ with 1,024 threads per block, the warp-level primitive kernel reduces the block's partial sums to 32 values before completing the reduction with register shuffles~\cite{cuda_warp_shuffle}. This reduces the number of block-wide barriers from eleven to six, while the mean execution time decreases from $6.260\,\mu\mathrm{s}$ for the shared-memory reduction kernel to $5.43\,\mu\mathrm{s}$. The two-stage warp-level primitive kernel reduces each of the 32 warps independently and stores one partial sum per warp in shared memory. This reduces the declared shared-memory allocation per block from 1,024 floats to 32 floats, or from 4,096 bytes to 128 bytes. A single block-wide barrier precedes the final warp reduction~\cite{cuda_block_sync}, compared with six barriers in the warp-level primitive kernel. The two-stage warp-level primitive kernel records a mean execution time of $4.74\,\mu\mathrm{s}$.
+
+At $N=2,048$, the arbitrary-length kernel required $4.92\,\mu\mathrm{s}$, compared with $6.91\,\mu\mathrm{s}$ for the thread-coarsened kernel with a coarsening factor of four. The arbitrary-length kernel uses the same 32-warp reduction hierarchy as the two-stage warp-level primitive kernel, with one block-wide barrier and 128 bytes of shared memory, but adds bounds checks and one atomic update to the output. The thread-coarsened kernel also performs one atomic update, but requires eleven block-wide barriers and 4,096 bytes of shared memory. Each of its 1,024 threads examines eight input indices, resulting in 8,192 positions for an input containing only 2,048 elements. Consequently, only two loading iterations per thread access valid elements, while the remaining six fail the bounds check. At this input size, the thread-coarsened kernel  performs one block reduction and one atomic update, thus coarsening does not reduce either operation count. The thread-coarsened kernel therefore executes ten additional block-wide barriers and checks 6,144 out-of-range indices, which leads to its longer execution time.
+
+\begin{center}
+    \includegraphics[width=0.7\linewidth]
+        {graphs/all_kernels_2048.pdf}
+    \captionof{figure}{Reduction compute times at $N=2{,}048$,
+    averaged over 200 timed repetitions after five warm-ups per
+    configuration. Error bars indicate one standard deviation.}
+    \label{fig:all-kernels-2048}
+\end{center}
+\begin{center}
+    \includegraphics[width=0.7\linewidth]
+        {graphs/multiblock_scaling.pdf}
+    \captionof{figure}{Compute-time scaling of the sequential CPU
+    implementation, two-pass implementation, arbitrary-length
+    kernel, and thread-coarsened kernel with a coarsening factor of four.}
+    \label{fig:multiblock-scaling}
+\end{center}
+
+Figure~\ref{fig:multiblock-scaling} shows that the arbitrary-length kernel remains near $4.90\,\mu\mathrm{s}$ as the input increases from 1,024 to 16,384 elemesnts and the grid expands from one to eight blocks. At $N=1,048,576$, the arbitrary-length and thread-coarsened kernels take $30.17\,\mu\mathrm{s}$ and $29.90\,\mu\mathrm{s}$, respectively, compared with $99.21\,\mu\mathrm{s}$ for the two-pass reduction kernel. The two-pass reduction kernel writes 512 intermediate block sums and launches a second kernel to combine them. The arbitrary-length kernel instead performs 512 atomic updates within one kernel launch. With a coarsening factor of four, the thread-coarsened kernel processes eight elements per thread rather than two, and this reduces the grid to 128 blocks and eliminates 384 block reductions and atomic updates. However, it requires eleven block-wide barriers per block, compared with one in the arbitrary-length kernel. Their similar execution times are consistent with the tradeoff between fewer block reductions and greater synchronization within each block.
+
+Figure~\ref{fig:coarsening-factors} shows that the best measured coarsening factor for the thread-coarsened kernel depends on the input size. For $N=65,536$, factor two gives the lowest mean execution time, and reduces execution time from 6.13 to $4.70\,\mu\mathrm{s}$ relative to factor one. Increasing the factor to sixteen raises the time to $7.04\,\mu\mathrm{s}$. With 1,024 threads per block, the grid contracts from 32 blocks at factor one to sixteen at factor two and only two blocks at factor sixteen. Each block processes more inputs, while fewer blocks remain available for concurrent execution. Coarsening therefore reduces coordination overhead at the cost of grid-level parallelism.
+Larger inputs retain more independent work. At $N=1,048,576$, factor sixteen still launches 32 blocks and reduces the execution time from 46.22 at factor one to $19.52\,\mu\mathrm{s}$, a 2.37-fold speedup. At $N=16,777,216$, it launches 512 blocks and gives a 2.26-fold speedup over factor one. Each loading iteration preserves contiguous accesses across lanes. The time savings arise from performing fewer block reductions and atomic updates per input element, rather than reading fewer input bytes.
+
+\begin{figure}
+\centering
+    \includegraphics[width=0.7\linewidth]
+        {graphs/Coarsening.png}
+    \caption{Effect of coarsening in the thread-coarsened
+    kernel at 1,024 threads per block. Values are mean execution
+    times normalized to $c=1$ separately for each input size.}
+    \label{fig:coarsening-factors}
+\end{figure}
+
+\section{Conclusions}
+
+The experiments show that reduction performance depends on input size and how computation is organized. The CPU implementations scaled with input length, and \texttt{std::reduce} generally outperforming the sequential loop and \texttt{std::accumulate}. Parallel CUDA implementations performed better as  workloads increased, while \texttt{thrust::reduce} exhibited higher latency than the custom parallel implementation under our tested conditions. Sequential addressing grouped active threads more effectively, and moving the reduction tree into shared memory reduced repeated global-memory accesses. However, neither change produced a consistent timing advantage in the small, single-block experiments. This shows that an improved access pattern does not necessarily translate into reduced execution time for every input size.
+
+Warp-level primitives reduced block-wide synchronization and shared-memory communication. The two-stage warp-level primitive kernel achieving the lowest mean GPU latency in the single-block comparison. The arbitrary-length and thread-coarsened kernels extended the experiments to larger inputs, where distributing work across blocks provided substantial performance gains over sequential CPU execution. Thread coarsening reduced block reductions and atomic updates, but excessive coarsening limited parallelism on smaller inputs. Efficient reduction requires balancing the work assigned to each thread against the number of blocks available for concurrent execution. The results support selecting the implementation according to workload size and evaluating optimizations.
+
+\section{Future Work}
+
+Many of the algorithms are only measured up to 2048 elements, expanding this measurement beyond $2048$ will alllow us to see benefits of the timing beyond the initial kernel launch cost.
+
+\texttt{thrust::reduce} is usually implemented on top of \texttt{cub::DeviceReduce} which selects a launch algorithm. The \verb|thrust| timings in this paper include the time spent choosing a launch. Timing \texttt{cub::DeviceReduce} directly, next to \verb|thrust| and next to Listing~\ref{lst:parallel_cuda}, would show how close the kernels get to NVIDIA's tuned reduction.
+
+Using NVIDIA's \emph{Nsight Systems} and \emph{Nsight Compute} could reveal more information. \emph{Nsight Compute} reveals bytes moved from global memory, achieved bandwidth against the GPU peak, shared-memory bank conflicts, and how often a warp takes a side of a branch. This would reveal bottlenecks where the clock cannot. \emph{Nsight Systems} reads the timeline around the kernel, including the host-to-device copy and the time before kernel launch. A library like Thrust often shows has extra kernel launch time there. These two tools separate memory traffic, branch disagreement, and launch overhead, which \texttt{cudaEvent} cannot capture the detail of.
+Timing different binary operations could help normalize the recordings of time taken, since multiplication and addition are different machine instructions.
+Future measurements could also run a few untimed warm-up launches before the averaged loop, and more effort could be made to standardize the testing code used for each algorithm.
+
+\bibliographystyle{plain}
+\bibliography{refs}
+
+
+% Code Examples
+
+\newpage
+\section*{Code}
+\lstlistoflistings
+\lstinputlisting[language=C++, firstline=3, lastline=12, caption=Sequential C++ Code, label={lst:sequential}]{sequential.cpp}
+\lstinputlisting[language=C++, firstline=21, lastline=60, caption=Parallel CUDA Code, label={lst:parallel_cuda}]{parallel.cu}
+\lstinputlisting[language=C++, firstline=30, lastline=37, caption={Sequential addressing kernel (Fig.~10.8).}, label={lst:cd_sa}]{reduction_sa.cu}
+\lstinputlisting[language=C++, firstline=30, lastline=44, caption={Shared-memory reduction kernel (Fig.~10.10).}, label={lst:shared_memory}]{reduction_shared.cu}
+
+\end{document}

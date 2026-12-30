@@ -1,0 +1,188 @@
+% Control divergence section for CS435 reduction project report
+% \input{emmanuel/control_divergence_section.tex}  (adjust path in main paper)
+
+\section{Control Divergence}
+\label{sec:control-divergence}
+
+For this part of the project I focused on the textbook's parallel reduction
+pattern (PMPP Chapter~10) and specifically on how \emph{control divergence}
+shows up in the CUDA code. The basic idea is that threads in a warp (32
+threads on our GPU) are supposed to run in lockstep. When different threads
+in the same warp take different branches---for example, only some of them
+enter an \texttt{if}---the hardware ends up serializing those paths. Some
+threads do useful work while the others sit idle, then it swaps. That wastes
+cycles even when the kernel still produces the right answer.
+
+\subsection{What our two kernels are doing}
+
+I implemented two single-block reductions in
+\texttt{control\_divergence/}, both launched as \texttt{<<<1, 1024>>>} with
+a buffer of length \texttt{2*BLOCK\_DIM} (2048 floats), matching the
+textbook setup. The input is ones in the first $N$ positions and zeros
+after that, so the expected sum is $N$. Timing uses \texttt{cudaEvent}
+around the kernel only (after resetting device memory from host), averaged
+over 20 runs per binary.
+
+\textbf{Baseline (high divergence) --- Fig.~10.5.}
+\texttt{reduction\_simple\_cuda.cu} uses \texttt{SimpleSumReductionKernel}.
+Each thread starts at index \texttt{2 * threadIdx.x} (every other slot in
+the array). Inside the reduction loop,
+\begin{verbatim}
+if (threadIdx.x % stride == 0)
+    input[i] += input[i + stride];
+\end{verbatim}
+So at each stride, the active threads are spread out: $0, stride, 2\cdot stride,
+\ldots$. Threads in the same warp often disagree on whether they are active,
+which is the classic ``interleaved'' pattern from Fig.~10.5/10.6 and is where
+control divergence hurts.
+
+\textbf{Improved (lower divergence) --- Fig.~10.8.}
+\texttt{reduction\_sa.cu} uses \texttt{ReduceSequentialAddressingKernel}.
+Here \texttt{i = threadIdx.x} and the condition is
+\begin{verbatim}
+if (threadIdx.x < stride)
+    input[i] += input[i + stride];
+\end{verbatim}
+Active threads are always the contiguous range $0, 1, \ldots, stride-1$, so
+whole warps tend to all be in or all out of the branch together. That is
+sequential addressing in the book's sense and is the main technique I am
+claiming actually \emph{reduces} control divergence (not just reshuffles
+work).
+
+Both kernels still call \texttt{\_\_syncthreads()} each stride, so
+correctness is fine either way---we verified sums match $N$ for every test.
+
+\subsection{Getting the timing harness right}
+
+The control-divergence story in the code was pretty clear once we switched
+from the Fig.~10.5 kernel body to Fig.~10.8 (the file went from an early
+\texttt{reduction\_cd.cu} to \texttt{reduction\_sa.cu} for
+``sequential addressing''). What took longer was believing the stopwatch.
+Most of what follows is straight from our lab notes
+(\texttt{reduction\_observations.txt})---things we had to learn before the
+numbers in Table~\ref{tab:cd-timing} meant anything.
+
+\paragraph{Cold processes and warm-ups.}
+Running \texttt{./reduction\_cd} and then \texttt{./reduction\_simple\_cuda}
+as \emph{separate} programs was misleading: the first binary often printed
+${\sim}13$~ms while the second was ${\sim}1$~ms. That is not ``10.8 beats
+10.5''---it is the first CUDA context paying driver/GPU setup inside our
+\texttt{cudaEvent} window. When we later used one combined harness \emph{with}
+untimed warm-up launches, both kernels at $N=2048$ landed around
+$0.005$--$0.009$~ms with correct sum 2048, which looked more like what we
+expected once the GPU was already awake.
+
+\paragraph{Order bias inside one program.}
+With warm-up \emph{commented out} and divergent timed before sequential, a
+single run at $N=2048$ gave divergent ${\sim}0.947$~ms vs.\ sequential
+${\sim}0.012$~ms even though both sums were 2048---again the first timed
+launch ate cold-start cost, not an 80$\times$ divergence penalty. A 20-run
+average in that same harness still skewed: divergent ${\sim}0.051$~ms vs.\
+sequential ${\sim}0.006$~ms because divergent was always first in the pair.
+We tried alternating order each repetition (\texttt{rep \% 2}); over three
+full runs at $N=2048$ we still saw divergent ${\sim}0.078$--$0.081$~ms and
+sequential ${\sim}0.005$--$0.006$~ms---sequential stayed faster, but the gap did
+not collapse, so we stopped chasing a perfect A/B order inside one \texttt{main}.
+
+\paragraph{Real bugs, not just noise.}
+Along the way we hit harness mistakes that had nothing to do with warps:
+\begin{itemize}
+  \item In the divergent helper we once recorded start/stop \emph{without}
+    actually launching the kernel---the timer ran on an empty interval.
+  \item \texttt{check\_cuda} is \texttt{void}; assigning its return to
+    \texttt{result.ms} was wrong after a refactor.
+  \item Stale \texttt{printf} labels (\texttt{ms\_10\_5}, etc.) after renames
+    made terminal output harder to trust until we fixed the strings.
+\end{itemize}
+Those are logged fixes in the same notes file; they explain why early terminal
+output sometimes looked broken even when the kernels were fine.
+
+\paragraph{What we settled on.}
+We standardized on a small struct
+\texttt{ReductionRunResult \{ ms, sum \}} and a fixed pipeline per timed
+repetition: \texttt{reset\_device\_input} (H2D) $\rightarrow$
+\texttt{cudaEventRecord(start)} $\rightarrow$ launch $\rightarrow$
+\texttt{Record(stop)} $\rightarrow$ \texttt{Synchronize(stop)} $\rightarrow$
+\texttt{ElapsedTime} $\rightarrow$ \emph{then} D2H read of the sum so
+\texttt{cudaMemcpy} for correctness never sits inside the timed window. Each
+variant got its own binary---
+\texttt{reduction\_simple\_cuda.cu} (Fig.~10.5 only) and
+\texttt{reduction\_sa.cu} (Fig.~10.8 only)---with \texttt{TIMING\_RUNS} default
+20 and CLI \texttt{[N] [timing\_runs]} for $1 \le N \le 2048$. That removed
+cross-kernel order bias inside one average loop; early reps in each process
+can still be warm-up-ish, but the mean dilutes that.
+
+For anything we report, we try to keep the checklist we wrote down:
+same $N$ and host input (ones, zero-pad to \texttt{2*BLOCK\_DIM}), block size
+1024, \texttt{nvcc -O2}, reset before each launch, sync before
+\texttt{ElapsedTime}, multi-run mean, and separate sum paths for in-place vs.\
+shared variants elsewhere in the repo.
+
+\paragraph{Why timing still is not a perfect divergence meter.}
+Even after all that, wall-clock at one block and textbook $N$ often sits in a
+${\sim}0.04$--$0.08$~ms band where launch and sync compete with the kernel.
+Faster milliseconds do not \emph{prove} less divergence; similar milliseconds
+do not \emph{disprove} it---section~\ref{sec:control-divergence} still leans on
+which threads are active each stride, with timing as a sanity check. Optional
+next steps we noted but did not ship: untimed warm-up (or drop first 1--2 reps)
+before averaging, and Nsight branch/warp metrics.
+
+\subsection{Results}
+
+Table~\ref{tab:cd-timing} is from runs on cosmotron with \texttt{nvcc -O2},
+20 timed repetitions per row (fresh build, divergent binary run immediately
+before sequential binary for each $N$). Earlier lab notes at $N=2048$ after
+the split to one-kernel-per-file sometimes had divergent and sequential both
+near $0.07$~ms, which agrees that the wall clock is noisy at this scale.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Average kernel time (ms) and correctness for control divergence
+    variants. Expected sum $= N$.}
+  \label{tab:cd-timing}
+  \begin{tabular}{rccccc}
+    \hline
+    $N$ &
+    \multicolumn{2}{c}{Fig.~10.5 (divergent)} &
+    \multicolumn{2}{c}{Fig.~10.8 (sequential addr.)} \\
+    \cline{2-3}\cline{4-5}
+    & Time (ms) & Sum & Time (ms) & Sum \\
+    \hline
+    100  & 0.070 & 100  & 0.038 & 100  \\
+    512  & 0.043 & 512  & 0.044 & 512  \\
+    2048 & 0.035 & 2048 & 0.051 & 2048 \\
+    \hline
+  \end{tabular}
+\end{table}
+
+For reference, other harness iterations from the project log (same machine,
+$N=2048$, 20-run average) included:
+divergent ${\sim}0.067$~ms vs.\ sequential ${\sim}0.071$~ms in one back-to-back
+session (essentially a tie), and in an older combined harness with fixed
+order divergent-then-sequential, divergent ${\sim}0.051$~ms vs.\
+sequential ${\sim}0.006$~ms when the first kernel in the pair was still
+picking up extra overhead. Those swings are exactly why I moved to separate
+files plus averaging.
+
+At $N=100$, sequential addressing was clearly faster in our latest table
+($0.038$~ms vs.\ $0.070$~ms), which is the direction you would hope for
+when reducing wasted warp slots on smaller active thread counts. At
+$N=2048$ the times crossed ($0.035$ vs.\ $0.051$~ms) even though the sum
+is still correct---so I am not going to over-claim from milliseconds alone.
+
+\subsection{What I am actually claiming}
+
+The main result for this section is not ``one kernel always wins by X\%'' but
+that \textbf{control divergence is visible in the code structure} of
+Fig.~10.5 (\texttt{threadIdx.x \% stride}) vs.\ Fig.~10.8
+(\texttt{threadIdx.x < stride}), and the sequential-addressing version is
+the standard fix from the book. Our tests confirm both implementations
+reduce the array to the right sum for $N \in \{100, 512, 2048\}$.
+
+For the paper / presentation I would argue divergence reduction the same way
+the lecture slides do: walk through one or two strides and point out which
+thread indices are active in each warp. Optional follow-up (not done here)
+would be Nsight Compute metrics like branch efficiency. If we ever scale to
+many blocks, wall-clock differences should show the pattern more clearly;
+at the assigned textbook size the story is mostly code + warp behavior, with
+timing as a sanity check rather than a perfect divergence meter.

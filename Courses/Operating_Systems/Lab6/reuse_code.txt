@@ -1,0 +1,44 @@
+char *fn = "passwords10.txt";
+char *fn_str = NULL;
+ int fn_fd = -1;
+ int fn_wc = 0;
+ char **fn_ar = NULL;
+ struct stat st;
+ stat(fn, &st);
+ fn_str = malloc(st.st_size + 1);
+ memset(fs_str, 0, st.st_size + 1);
+ fn_fd = open(fn, O_RDONLY);
+ read(fn_fd, fn_str, st.st_size);
+ fn_wc = count_words(fn_str);
+ fn_ar = word_array(fn_str, fn_wc);
+ close(fn_fd)
+
+
+int
+ count_words(char *string)
+ {
+    int wc = 0;
+    char *s = string;
+    for (int i = 0; *s ; ++i, s++) {
+        if (*s == '\n') {
+            wc++;
+        }
+    }
+    return wc;
+ }
+
+
+
+char **
+ word_array(char *str, int wc)
+ {
+    char **wa = malloc(wc * sizeof(char *));
+    char *word = NULL;
+    int index = 0;
+    word = strtok(str, "\n");
+    while(word != NULL) {
+        wa[index++] = word;
+        word = strtok(NULL, "\n");
+    }
+    return wa;
+ }

@@ -1,0 +1,53 @@
+head	1.2;
+access;
+symbols;
+locks
+	emmanart:1.2; strict;
+comment	@ * @;
+
+
+1.2
+date	2025.11.01.04.42.42;	author emmanart;	state Exp;
+branches;
+next	1.1;
+
+1.1
+date	2025.10.31.21.55.38;	author emmanart;	state Exp;
+branches;
+next	;
+
+
+desc
+@none
+@
+
+
+1.2
+log
+@lazy-checkin
+@
+text
+@// I added this include to fix compilation errors - stat.h uses uint type
+#include "types.h"
+
+#define T_DIR  1   // Directory
+#define T_FILE 2   // File
+#define T_DEV  3   // Device
+
+struct stat {
+  short type;  // Type of file
+  int dev;     // File system's disk device
+  uint ino;    // Inode number
+  short nlink; // Number of links to file
+  uint size;   // Size of file in bytes
+};
+@
+
+
+1.1
+log
+@lazy-checkin
+@
+text
+@d1 3
+@

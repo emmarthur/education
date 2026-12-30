@@ -1,0 +1,632 @@
+head	1.6;
+access;
+symbols;
+locks
+	emmanart:1.6; strict;
+comment	@ * @;
+
+
+1.6
+date	2025.12.05.00.14.00;	author emmanart;	state Exp;
+branches;
+next	1.5;
+
+1.5
+date	2025.12.04.22.10.52;	author emmanart;	state Exp;
+branches;
+next	1.4;
+
+1.4
+date	2025.12.03.19.44.22;	author emmanart;	state Exp;
+branches;
+next	1.3;
+
+1.3
+date	2025.12.03.03.02.44;	author emmanart;	state Exp;
+branches;
+next	1.2;
+
+1.2
+date	2025.12.03.02.25.54;	author emmanart;	state Exp;
+branches;
+next	1.1;
+
+1.1
+date	2025.12.03.02.19.06;	author emmanart;	state Exp;
+branches;
+next	;
+
+
+desc
+@none
+@
+
+
+1.6
+log
+@vargon
+@
+text
+@#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <pthread.h>
+#include <unistd.h>
+#include <getopt.h>
+#include <argon2.h>
+#include "vargon.h"
+#include <unistd.h>
+#include <time.h>
+#include <sys/stat.h>
+#include <fcntl.h>
+
+static void print_help(void) {
+    fprintf(stderr, "Usage: vargon [OPTIONS]\n");
+    fprintf(stderr, "Required options:\n");
+    fprintf(stderr, "  -H filename    Specify the name of the input file containing hashed passwords\n");
+    fprintf(stderr,"  -P filename    Specify the name of the dictionary file with plain-text words\n");
+    fprintf(stderr, "\nOptional options:\n");
+    fprintf(stderr,"  -o filename    Specify the name of the output file (default: stdout)\n");
+    fprintf(stderr, "  -t #          Specify the number of threads to use (default: 1)\n");
+    fprintf(stderr,"  -v            Enable verbose processing\n");
+    fprintf(stderr, "  -h            Print this help message\n");
+    fprintf(stderr,"  -n            Apply nice() function to lower process priority\n");
+}
+
+
+static int count_words(char *string)
+{
+    int wc = 0;
+    char *s = NULL;
+    
+    for (s = string; *s; s++) {
+        if (*s == '\n') {
+            wc++;
+        }
+    }
+    return wc;
+}
+
+static char **word_array(char *str, int wc)
+{
+    char **wa = NULL;
+    char *word = NULL;
+    int index = 0;
+    
+    wa = malloc(wc * sizeof(char *));
+    if (wa == NULL) {
+        return NULL;
+    }
+    
+    word = strtok(str, "\n");
+    while (word != NULL) {
+        wa[index++] = word;
+        word = strtok(NULL, "\n");
+    }
+    return wa;
+}
+
+static char *load_file_fread(const char *filename, size_t *file_size)
+{
+    FILE *fp = NULL;
+    struct stat st;
+    char *str = NULL;
+    size_t bytes_read = 0;
+    
+    if (stat(filename, &st) != 0) {
+        return NULL;
+    }
+    
+    *file_size = st.st_size;
+    str = malloc(*file_size + 1);
+    if (str == NULL) {
+        return NULL;
+    }
+    
+    fp = fopen(filename, "r");
+    if (fp == NULL) {
+        free(str);
+        return NULL;
+    }
+    
+    bytes_read = fread(str, 1, *file_size, fp);
+    fclose(fp);
+    
+    if (bytes_read != *file_size) {
+        free(str);
+        return NULL;
+    }
+    
+    str[*file_size] = '\0';
+    return str;
+}
+
+static char *load_file_read(const char *filename, size_t *file_size)
+{
+    struct stat st;
+    char *str = NULL;
+    int fd = -1;
+    ssize_t bytes_read = 0;
+    
+    if (stat(filename, &st) != 0) {
+        return NULL;
+    }
+    
+    *file_size = st.st_size;
+    str = malloc(*file_size + 1);
+    if (str == NULL) {
+        return NULL;
+    }
+    
+    memset(str, 0, *file_size + 1);
+    
+    fd = open(filename, O_RDONLY);
+    if (fd == -1) {
+        free(str);
+        return NULL;
+    }
+    
+    bytes_read = read(fd, str, *file_size);
+    close(fd);
+    
+    if (bytes_read != (ssize_t)*file_size) {
+        free(str);
+        return NULL;
+    }
+    
+    return str;
+}
+
+static void *thread_worker(void *arg)
+{
+    thread_data_t *shared = (thread_data_t *)arg;
+    int hash_idx = 0;
+    int password_idx = 0;
+    int result = 0;
+    const argon2_type argon2_algo = Argon2_id;
+    thread_stats_t *stats = NULL;
+    time_t start_time = 0;
+    time_t end_time = 0;
+    int cracked = 0;
+    int failed = 0;
+    int total = 0;
+
+    stats = malloc(sizeof(thread_stats_t));
+    if (stats == NULL) {
+        return NULL;
+    }
+    stats->cracked_count = 0;
+    stats->failed_count = 0;
+    stats->total_hashes = 0;
+    start_time = time(NULL);
+    
+    
+    while (1) {
+        pthread_mutex_lock(&shared->mutex);
+        if (shared->next_hash_idx >= shared->hash_count) {
+            pthread_mutex_unlock(&shared->mutex);
+            break;
+        }
+        hash_idx = shared->next_hash_idx;
+        password_idx = shared->next_password_idx;
+        shared->next_password_idx++;
+        if (shared->next_password_idx >= shared->password_count) {
+            shared->next_password_idx = 0;
+            shared->next_hash_idx++;
+        }
+        pthread_mutex_unlock(&shared->mutex);
+        if (shared->cracked[hash_idx]) {
+            total++;
+            continue;
+        }
+        
+        result = argon2_verify(shared->hashes[hash_idx], 
+                               shared->passwords[password_idx],
+                               strlen(shared->passwords[password_idx]),
+                               argon2_algo);
+        
+        if (result == ARGON2_OK) {
+            pthread_mutex_lock(&shared->mutex);
+            if (!shared->cracked[hash_idx]) {
+                shared->cracked[hash_idx] = 1;
+                cracked++;
+                fprintf(shared->out_fp, "CRACKED: %s %s\n", 
+                        shared->passwords[password_idx],
+                        shared->hashes[hash_idx]);
+            }
+            pthread_mutex_unlock(&shared->mutex);
+        }
+    }
+    
+    end_time = time(NULL);
+    stats->elapsed_time = (double)(end_time - start_time);
+    stats->cracked_count = cracked;
+    stats->failed_count = failed;
+    stats->total_hashes = total;
+    return stats;
+
+
+}
+
+int main(int argc, char *argv[]) {
+    options_t opts = {0};
+    int opt = 0;
+    int num_hashes;
+    int num_passwords;
+    char *hash_str = NULL;
+    char *password_str = NULL;
+    char **hash_array = NULL;
+    char **password_array = NULL;
+    size_t hash_file_size = 0;
+    size_t password_file_size = 0;
+    FILE *out_fp = NULL;
+    int j = 0;
+    int *cracked = NULL;
+    thread_data_t shared_data = {0};
+    pthread_t *threads = NULL;
+    int t = 0;
+    thread_stats_t **thread_stats = NULL;
+
+    
+    opts.num_threads = 1;
+    
+    while ((opt = getopt(argc, argv, "H:P:o:t:vhn")) != -1) {
+        switch (opt) {
+            case 'H':
+                opts.hash_file = optarg;
+                break;
+            case 'P':
+                opts.password_file = optarg;
+                break;
+            case 'o':
+                opts.output_file = optarg;
+                break;
+            case 't':
+                opts.num_threads = atoi(optarg);
+                break;
+            case 'v':
+                opts.verbose = 1;
+                break;
+            case 'h':
+                print_help();
+                return 0;
+            case 'n':
+                opts.nice_flag = 1;
+                break;
+        }
+    }
+    
+    
+    if (opts.hash_file == NULL) {
+        fprintf(stderr, "Error: -H option is required\n");
+        return 1;
+    }
+    if (opts.password_file == NULL) {
+        fprintf(stderr, "Error: -P option is required\n");
+        return 1;
+    }
+    hash_str = load_file_fread(opts.hash_file, &hash_file_size);
+    if (hash_str == NULL) {
+        fprintf(stderr, "Error: Could not load hash file\n");
+        return 1;
+    }
+
+    num_hashes = count_words(hash_str);
+
+    password_str = load_file_read(opts.password_file, &password_file_size);
+    if (password_str == NULL) {
+        fprintf(stderr, "Error: Could not load password file\n");
+        free(hash_str);
+        return 1;
+    }
+
+    num_passwords = count_words(password_str);
+
+    hash_array = word_array(hash_str, num_hashes);
+    if (hash_array == NULL) {
+        fprintf(stderr, "Error: Could not parse hash file\n");
+        free(hash_str);
+        free(password_str);
+        return 1;
+    }
+
+    password_array = word_array(password_str, num_passwords);
+    if (password_array == NULL) {
+        fprintf(stderr, "Error: Could not parse password file\n");
+        free(hash_str);
+        free(password_str);
+        free(hash_array);
+        return 1;
+    }
+
+    out_fp = stdout;
+    if (opts.output_file != NULL) {
+        out_fp = fopen(opts.output_file, "w");
+        if (out_fp == NULL) {
+            fprintf(stderr, "Error: Could not open output file\n");
+            free(hash_str);
+            free(password_str);
+            free(hash_array);
+            free(password_array);
+            return 1;
+        }
+    }
+    shared_data.hashes = hash_array;
+    shared_data.hash_count = num_hashes;
+    shared_data.passwords = password_array;
+    shared_data.password_count = num_passwords;
+    shared_data.out_fp = out_fp;
+    if (pthread_mutex_init(&shared_data.mutex, NULL) != 0) {
+        fprintf(stderr, "Error: Could not initialize mutex\n");
+        if (out_fp != stdout) {
+            fclose(out_fp);
+        }
+        free(hash_str);
+        free(password_str);
+        free(hash_array);
+        free(password_array);
+        return 1;
+    }
+    shared_data.next_hash_idx = 0;
+    shared_data.next_password_idx = 0;
+    
+    if (opts.nice_flag){
+        nice(10);
+        fprintf(stderr, "Nice value set to 10\n");
+    }
+    
+    if (opts.verbose) {
+        fprintf(stderr, "Verbose mode enabled\n");
+    }
+    
+    cracked = calloc(num_hashes, sizeof(int));
+    if (cracked == NULL) {
+        fprintf(stderr, "Error: Could not allocate memory for cracked array\n");
+        if (out_fp != stdout) {
+            fclose(out_fp);
+        }
+        free(hash_str);
+        free(password_str);
+        free(hash_array);
+        free(password_array);
+        return 1;
+    }
+    shared_data.cracked = cracked;
+    
+    if (opts.num_threads > 1) {
+        threads = malloc(opts.num_threads * sizeof(pthread_t));
+        if (threads == NULL) {
+            fprintf(stderr, "Error: Could not allocate memory for threads\n");
+            if (out_fp != stdout) {
+                fclose(out_fp);
+            }
+            free(hash_str);
+            free(password_str);
+            free(hash_array);
+            free(password_array);
+            free(cracked);
+            return 1;
+        }
+        
+        thread_stats = malloc(opts.num_threads * sizeof(thread_stats_t *));
+        if (thread_stats == NULL) {
+            fprintf(stderr, "Error: Could not allocate memory for thread stats\n");
+            if (out_fp != stdout) {
+                fclose(out_fp);
+            }
+            free(hash_str);
+            free(password_str);
+            free(hash_array);
+            free(password_array);
+            free(cracked);
+            free(threads);
+            return 1;
+        }
+        
+        for (t = 0; t < opts.num_threads; t++) {
+            if (pthread_create(&threads[t], NULL, thread_worker, &shared_data) != 0) {
+                fprintf(stderr, "Error: Could not create thread %d\n", t);
+                if (out_fp != stdout) {
+                    fclose(out_fp);
+                }
+                free(hash_str);
+                free(password_str);
+                free(hash_array);
+                free(password_array);
+                free(cracked);
+                free(threads);
+                return 1;
+            }
+        }
+        
+        for (t = 0; t < opts.num_threads; t++) {
+            pthread_join(threads[t], (void **)&thread_stats[t]);
+        }
+        free(threads);
+    } else {
+        thread_stats_t *single_stats = NULL;
+        single_stats = thread_worker(&shared_data);
+        if (single_stats != NULL) {
+            fprintf(stderr, "thread:  %2d %8.2f sec  cracked: %6d    failed: %6d   total: %6d\n",0, 
+                    single_stats->elapsed_time,
+                    single_stats->cracked_count,
+                    single_stats->failed_count,
+                    single_stats->total_hashes);
+            free(single_stats);
+        }
+    }
+    if (opts.num_threads > 1) {
+        for (t = 0; t < opts.num_threads; t++) {
+            if (thread_stats[t] != NULL) {
+                fprintf(stderr, "thread:  %2d %8.2f sec  cracked: %6d    failed: %6d   total: %6d\n",
+                        t, thread_stats[t]->elapsed_time,
+                        thread_stats[t]->cracked_count,
+                        thread_stats[t]->failed_count,
+                        thread_stats[t]->total_hashes);
+            }
+        }
+    }
+
+    if (opts.num_threads > 1 && thread_stats != NULL) {
+        double total_time = 0.0;
+        int total_cracked = 0;
+        int total_failed = 0;
+        int total_hashes = 0;
+        
+        for (t = 0; t < opts.num_threads; t++) {
+            if (thread_stats[t] != NULL) {
+                if (thread_stats[t]->elapsed_time > total_time) {
+                    total_time = thread_stats[t]->elapsed_time;
+                }
+                total_cracked += thread_stats[t]->cracked_count;
+                total_hashes += thread_stats[t]->total_hashes;
+            }
+        }
+        
+        total_failed = 0;
+        for (j = 0; j < num_hashes; j++) {
+            if (!cracked[j]) {
+                total_failed++;
+            }
+        }
+        
+        fprintf(stderr, "total:   %2d %8.2f sec  cracked: %6d    failed: %6d   total: %6d\n",
+                opts.num_threads, total_time, total_cracked, total_failed, total_hashes);
+    }
+
+    if (opts.num_threads > 1 && thread_stats != NULL) {
+        for (t = 0; t < opts.num_threads; t++) {
+            free(thread_stats[t]);
+        }
+        free(thread_stats);
+    }
+
+    for (j = 0; j < num_hashes; j++) {
+        if (!cracked[j]) {
+            fprintf(out_fp, "*** FAILED ***:  %s\n", hash_array[j]);
+        }
+    }
+    
+    if (out_fp != stdout) {
+        fclose(out_fp);
+    }
+    
+    free(hash_str);
+    free(password_str);
+    free(hash_array);
+    free(password_array);
+    free(cracked);
+    
+    pthread_mutex_destroy(&shared_data.mutex);
+    
+    return 0;
+}
+
+@
+
+
+1.5
+log
+@vargon
+@
+text
+@d329 4
+d460 10
+@
+
+
+1.4
+log
+@vargon
+@
+text
+@a26 16
+static int count_lines(const char *filename){
+    FILE *file = fopen(filename, "r");
+    int count = 0;
+    char ch;
+    if (file == NULL){
+        return -1;
+    }
+    
+    while ((ch = fgetc(file)) != EOF){
+        if (ch == '\n'){
+            count++;
+        }
+    }
+    fclose(file);
+    return count;
+}
+d131 71
+a213 3
+    const argon2_type argon2_algo = Argon2_id;
+    int result = 0;
+    int i = 0;
+d216 5
+d305 18
+d341 93
+a433 1
+    for (i = 0; i < num_passwords; i++) {
+d435 2
+a436 8
+            if (cracked[j]) {
+                continue;
+            }
+            result = argon2_verify(hash_array[j], password_array[i], strlen(password_array[i]), argon2_algo);
+            if (result == ARGON2_OK) {
+                cracked[j] = 1;
+                fprintf(out_fp, "CRACKED: %s %s\n", password_array[i], hash_array[j]);
+                break;
+d439 10
+d456 3
+@
+
+
+1.3
+log
+@vargon
+@
+text
+@d11 2
+d27 120
+d150 14
+d202 47
+d254 31
+@
+
+
+1.2
+log
+@vargon
+@
+text
+@d5 1
+d9 2
+d13 10
+a22 10
+    printf("Usage: vargon [OPTIONS]\n");
+    printf("Required options:\n");
+    printf("  -H filename    Specify the name of the input file containing hashed passwords\n");
+    printf("  -P filename    Specify the name of the dictionary file with plain-text words\n");
+    printf("\nOptional options:\n");
+    printf("  -o filename    Specify the name of the output file (default: stdout)\n");
+    printf("  -t #          Specify the number of threads to use (default: 1)\n");
+    printf("  -v            Enable verbose processing\n");
+    printf("  -h            Print this help message\n");
+    printf("  -n            Apply nice() function to lower process priority\n");
+d57 1
+d65 4
+@
+
+
+1.1
+log
+@vargon
+@
+text
+@d9 13
+d23 40
+a62 2
+    (void)argc;
+    (void)argv;
+@

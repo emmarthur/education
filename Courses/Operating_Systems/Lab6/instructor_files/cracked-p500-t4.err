@@ -1,0 +1,5 @@
+thread:  2    90.68 sec  cracked:     104    failed:      24   total:     128
+thread:  3    90.83 sec  cracked:     115    failed:      23   total:     138
+thread:  0    90.85 sec  cracked:     103    failed:      22   total:     125
+thread:  1    91.43 sec  cracked:      89    failed:      20   total:     109
+total:   4    91.43 sec  cracked:     411    failed:      89   total:     500

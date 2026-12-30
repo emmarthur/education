@@ -1,0 +1,11 @@
+#!/bin/bash
+echo "=== Revision History for All Files ==="
+echo ""
+echo "--- vargon-threads.c ---"
+rlog vargon-threads.c | grep -A 1 "^revision"
+echo ""
+echo "--- vargon.h ---"
+rlog vargon.h | grep -A 1 "^revision"
+echo ""
+echo "--- Makefile ---"
+rlog Makefile | grep -A 1 "^revision"

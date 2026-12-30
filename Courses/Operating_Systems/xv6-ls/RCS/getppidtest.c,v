@@ -1,0 +1,53 @@
+head	1.1;
+access;
+symbols;
+locks
+	emmanart:1.1; strict;
+comment	@ * @;
+
+
+1.1
+date	2025.10.05.05.00.05;	author emmanart;	state Exp;
+branches;
+next	;
+
+
+desc
+@none
+@
+
+
+1.1
+log
+@lazy-checkin
+@
+text
+@#include "types.h"
+#include "user.h"
+
+int 
+main(int argc, char *argv[])
+{
+#ifdef GETPPID
+	int pid = -1;
+	int ppid = getpid();
+	pid = fork();
+	if (pid == 0){
+		int cppid = getppid();
+   		//child process
+		if (ppid == cppid){
+			printf(1, "test success: %d %d\n", ppid, cppid);
+		}
+		else{
+			printf(1, "*** test FAILED: %d %d\n", ppid, cppid);
+		}
+		exit();
+	}
+	//parent process
+	wait();
+#else //GETPPID
+	printf(1, "getppid test not implemented\n")
+#endif //GETPPID
+	exit();
+}
+@

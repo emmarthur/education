@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Professional portfolio of Emmanuel Arthur, software engineer and MS Computer Science student."
+    />
+    <title>Emmanuel Arthur | Personal Website</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script defer src="js/main.js"></script>
+    <script defer src="js/jquery-interactions.js"></script>
+  </head>
+  <body class="site-body">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header>
+      <nav
+        class="navbar navbar-expand-lg navbar-dark site-navbar sticky-top"
+        aria-label="Primary"
+      >
+        <div class="container">
+          <a class="navbar-brand fw-semibold" href="#home">Emmanuel Arthur</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#siteNav"
+            aria-controls="siteNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="siteNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#home"
+                  >Home</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#about">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#previous-work">Previous Work</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#projects">Projects</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#contact">Contact</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content" class="site-main">
+      <section id="home" class="hero-section" aria-labelledby="home-heading">
+        <div class="container text-center py-5">
+          <h1 id="home-heading">Emmanuel Arthur</h1>
+          <p class="lead">
+            Software engineer and MS Computer Science student building web
+            applications, cloud systems, and data tools.
+          </p>
+          <a class="btn btn-light btn-lg" href="#about">Learn more about me</a>
+        </div>
+      </section>
+
+      <section
+        id="about"
+        class="content-section container"
+        aria-labelledby="about-heading"
+      >
+        <header class="section-header">
+          <h2 id="about-heading">About</h2>
+        </header>
+        <div class="about-layout">
+          <figure class="about-photo">
+            <img
+              src="images/1683647827149.jpg"
+              alt="Portrait of Emmanuel Arthur"
+              width="280"
+              height="280"
+            />
+          </figure>
+          <article class="about-card">
+            <p>
+              I am a software engineer with experience at BlackRock in
+              observability and internal tooling. I build reliable backend
+              systems, data workflows, and full stack applications with a focus
+              on clear design and maintainable code.
+            </p>
+            <p>
+              I earned a BA in Computer Science from Reed College and I am
+              completing an MS in Computer Science at Portland State University.
+              I am especially interested in web development, cloud engineering,
+              and applied machine learning.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section
+        id="previous-work"
+        class="content-section bg-section-alt"
+        aria-labelledby="previous-work-heading"
+      >
+        <div class="container">
+          <header class="section-header">
+            <h2 id="previous-work-heading">Previous Work</h2>
+            <p class="section-intro">
+              Professional experience and education. This accordion uses a
+              Bootstrap component we did not cover in the lab notebook.
+            </p>
+          </header>
+
+          <div class="accordion" id="workAccordion">
+            <div class="accordion-item">
+              <h3 class="accordion-header" id="heading-blackrock-obs">
+                <button
+                  class="accordion-button"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapse-blackrock-obs"
+                  aria-expanded="true"
+                  aria-controls="collapse-blackrock-obs"
+                >
+                  BlackRock, Analyst, Aladdin Engineering (Observability)
+                </button>
+              </h3>
+              <div
+                id="collapse-blackrock-obs"
+                class="accordion-collapse collapse show"
+                aria-labelledby="heading-blackrock-obs"
+                data-bs-parent="#workAccordion"
+              >
+                <div class="accordion-body">
+                  May 2024 to July 2025. Built Java and Spring MVC tooling and
+                  JavaScript utilities for observability workflows. Contributed
+                  to ServiceNow inventory automation and mentored junior
+                  engineers.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header" id="heading-blackrock-support">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapse-blackrock-support"
+                  aria-expanded="false"
+                  aria-controls="collapse-blackrock-support"
+                >
+                  BlackRock, Analyst, Technology Support
+                </button>
+              </h3>
+              <div
+                id="collapse-blackrock-support"
+                class="accordion-collapse collapse"
+                aria-labelledby="heading-blackrock-support"
+                data-bs-parent="#workAccordion"
+              >
+                <div class="accordion-body">
+                  May 2023 to April 2024. Resolved production issues, managed
+                  VDI imaging and provisioning, and improved ServiceNow and
+                  Teams support processes.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header" id="heading-education">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapse-education"
+                  aria-expanded="false"
+                  aria-controls="collapse-education"
+                >
+                  Education
+                </button>
+              </h3>
+              <div
+                id="collapse-education"
+                class="accordion-collapse collapse"
+                aria-labelledby="heading-education"
+                data-bs-parent="#workAccordion"
+              >
+                <div class="accordion-body">
+                  <p>
+                    MS, Computer Science, Portland State University (2025 to
+                    2027), GPA 3.8
+                  </p>
+                  <p>BA, Computer Science, Reed College (2018 to 2022)</p>
+                  <p>
+                    BlackRock Kaggle Data Science Competition, Winning Team
+                    (2024)
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="projects"
+        class="content-section container"
+        aria-labelledby="projects-heading"
+      >
+        <header class="section-header text-center">
+          <h2 id="projects-heading">Projects</h2>
+          <p class="section-intro mx-auto">
+            Selected work from outside this course. Each project includes a
+            description and links to the repository and deployed site when
+            available.
+          </p>
+        </header>
+
+        <div
+          id="projectCarousel"
+          class="carousel slide project-carousel mb-4"
+          data-bs-ride="carousel"
+          aria-label="Project highlights carousel"
+        >
+          <div class="carousel-indicators">
+            <button
+              type="button"
+              data-bs-target="#projectCarousel"
+              data-bs-slide-to="0"
+              class="active"
+              aria-current="true"
+              aria-label="Slide 1"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#projectCarousel"
+              data-bs-slide-to="1"
+              aria-label="Slide 2"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#projectCarousel"
+              data-bs-slide-to="2"
+              aria-label="Slide 3"
+            ></button>
+          </div>
+          <div class="carousel-inner" id="carousel-inner"></div>
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#projectCarousel"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#projectCarousel"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+
+        <div
+          id="project-cards"
+          class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4"
+        ></div>
+      </section>
+
+      <section
+        id="contact"
+        class="content-section bg-section-alt"
+        aria-labelledby="contact-heading"
+      >
+        <div class="container">
+          <header class="section-header">
+            <h2 id="contact-heading">Contact</h2>
+            <p class="section-intro">
+              Send a message using the form below. This form follows the same
+              field and label patterns from our HTML and Bootstrap exercises.
+            </p>
+          </header>
+
+          <form
+            id="contact-form"
+            class="contact-form mx-auto"
+            action="#"
+            method="post"
+            novalidate
+          >
+            <div class="mb-3">
+              <label for="contact-name" class="form-label">Full name</label>
+              <input
+                type="text"
+                class="form-control"
+                id="contact-name"
+                name="fullname"
+                required
+              />
+              <div class="invalid-feedback" id="name-error"></div>
+            </div>
+            <div class="mb-3">
+              <label for="contact-email" class="form-label">Email</label>
+              <input
+                type="email"
+                class="form-control"
+                id="contact-email"
+                name="email"
+                required
+              />
+              <div class="invalid-feedback" id="email-error"></div>
+            </div>
+            <fieldset class="mb-3">
+              <legend class="form-label fs-6">Reason for contacting</legend>
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="reason"
+                  id="reason-collab"
+                  value="collaboration"
+                  checked
+                />
+                <label class="form-check-label" for="reason-collab"
+                  >Collaboration</label
+                >
+              </div>
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="reason"
+                  id="reason-jobs"
+                  value="job opportunity"
+                />
+                <label class="form-check-label" for="reason-jobs"
+                  >Job opportunity</label
+                >
+              </div>
+            </fieldset>
+            <div class="mb-3">
+              <label for="contact-message" class="form-label">Message</label>
+              <textarea
+                class="form-control"
+                id="contact-message"
+                name="message"
+                rows="4"
+                required
+              ></textarea>
+              <div class="invalid-feedback" id="message-error"></div>
+            </div>
+            <button type="submit" class="btn btn-primary">Send message</button>
+            <button type="reset" class="btn btn-secondary">Reset</button>
+          </form>
+
+          <aside
+            id="form-feedback"
+            class="form-feedback mt-3"
+            role="status"
+            aria-live="polite"
+            hidden
+          ></aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container text-center">
+        <p>
+          <small
+            >&copy; <time datetime="2026">2026</time> Emmanuel Arthur. CS
+            463/563 Final Project.</small
+          >
+        </p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

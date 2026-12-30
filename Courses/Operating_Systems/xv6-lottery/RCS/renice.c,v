@@ -1,0 +1,66 @@
+head	1.2;
+access;
+symbols;
+locks
+	emmanart:1.2; strict;
+comment	@ * @;
+
+
+1.2
+date	2025.11.01.04.42.42;	author emmanart;	state Exp;
+branches;
+next	1.1;
+
+1.1
+date	2025.11.01.03.41.57;	author emmanart;	state Exp;
+branches;
+next	;
+
+
+desc
+@none
+@
+
+
+1.2
+log
+@lazy-checkin
+@
+text
+@// I created this renice command for Part 8
+// It changes the nice value of one or more processes by their PID
+#include "user.h"
+#include "types.h"
+
+int main(int argc, char *argv[])
+{
+  int pid;
+  int new_nice_value;
+  // I check if user provided enough arguments (nice value + at least one PID)
+  if(argc < 3){
+    printf(2, "Usage: renice <nice_value> <pid>\n");
+    exit();
+  }
+  // I parse the nice value from the first argument
+  new_nice_value = atoi(argv[1]);
+  // I loop through all the PIDs provided (argv[2], argv[3], etc.)
+  for (int i = 2; i < argc; i++){
+    pid = atoi(argv[i]);
+    // I change the nice value for each PID
+    renice(new_nice_value, pid);
+  }
+  exit();
+}@
+
+
+1.1
+log
+@lazy-checkin
+@
+text
+@d1 2
+d10 1
+d15 1
+d17 1
+d20 1
+@

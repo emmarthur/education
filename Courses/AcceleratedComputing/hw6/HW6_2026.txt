@@ -1,0 +1,16 @@
+CS 435/535 Accelerated Computing Fall 2026
+Homework #6
+DUE Friday Dec 4 AOE
+SUBMIT by email to: karavan@pdx.edu with subject ACCEL HW6
+SUBMIT: your source code for problems 1, 2, and 3. Your answers for problem 4 (can put
+that right into your email or as a separate file as you prefer.)
+GRADING: 25 points Each
+1. Implement the (non-batched) sequential forward propagation code sketched in Figure
+19.3. You will need to read the description of the arguments to the function to write your
+main function to call it. Use a power of 2 size for testing.
+2. Add OpenACC directives to your code from #1 to run faster on the CPU.
+3. Implement the CUDA version of the forward path code shown in Figures 19.5 and 19.7.
+4. Time each version of the code using the same feature map and filter sizes for
+comparison, and report the results. It is sufficient to record the total runtime.
+
+

@@ -1,0 +1,297 @@
+Lab 6:  
+Please read this entire assignment. Take some notes. Think about it some. Take some 
+more notes. Look for answers to your questions in this document. Plan the work. Work 
+the plan. -------------------------------------------------------------------------------------------------------------------
+
+Do not place ANY directories in your submitted tar file. I will not change into any sub
+directories to hunt down your source files. When you create your tar.gz file to submit, 
+do it within the directory where you created the source files, NOT from a higher level 
+directory. If I cannot find your source files in the same 
+directory where I extract your submitted tar file, I will 
+simply give you a zero on the assignment. Submit a single 
+tar.gz file to Canvas for this assignment. 
+In this assignment, you will be working with a multi
+threaded application. Specifically,  you’ll be writing a 
+program that uses PThreads and the 
+argon2_verify() function. I urge you to not delay 
+beginning it. You can find some sample code in:
+    ~rchaney/Classes/cs333/src/argon2 
+You should look at both the C code and the Makefile. A non-standard include file and 
+library are used. Proper use of those in the Makefile are shown in the Makefile. 
+You must use babbage for this assignment, not ada. Babbage is the general purpose 
+server for this class, especially when we are doing multi-threaded or multi-process 
+applications. If I find you running this application on ada, I will contact you. If you 
+continue to use (misuse) ada, I’ll take stronger actions.  
+You are going to be making calls to the argon2_verify() function. This is the function 
+you use to validate a plaintext password to am argon2 hash.
+
+The foci for this assignment are: 
+Write a multi-threaded application that demonstrates the performance 
+improvement of using multiple threads and  
+An introduction to the use of hashing salted passwords.
+
+Part 1 – Makefile (50 points) 
+Write a Makefile to build the vargon. 
+You must have a single Makefile for this lab. Your Makefile must contain (at least) 
+the following targets: 
+
+Target                     | Action
+---------------------------|----------------------------------------
+all                        | Builds all dependent C code modules for your applications in the directory. This should be the default target in your Makefile.
+---------------------------|----------------------------------------
+vargon                     | Builds all dependent C code modules for the vargon application in the directory. The dependency of vargon should be vargon.o.
+---------------------------|----------------------------------------
+vargon.o                   | Compiles the vargon.c module for the vargon application in the directory, based off of any changed dependent modules. The dependency for vargon.o should be vargon.c. and vargon.h.
+---------------------------|----------------------------------------
+clean                      | Deletes all executable programs, object files (files ending in .o produced by gcc), and any editor chaff (# files from vi and ~ files from emacs). Make sure you use this before you bundle all your files together for submission.
+
+
+When I build your assignment, I should be able to just type 
+    make clean 
+    make clean all 
+to have it completely clean the directory and build vargon.
+
+I also recommend that you use some form of revision control on your source files. Not 
+only does this reduce the possibility of catastrophic file loss, but it is a LOT better than 
+making .BAK1, .BAK17, .BAK4c copies of your code. Putting this into your 
+Makefile, as described in the notes about make would make your life better.
+
+You must compile your program using the following flags for gcc. Putting these flags into 
+the Makefile with the CFLAGS variable will make your life better. When compiled with 
+the flags, the gcc compiler should emit no errors or warnings. Any warnings from the 
+compiler is an automatic 20% deduction. 
+
+-Wall -Wextra -Wshadow -Wunreachable-code -Wredundant-decls  -Wmissing-declarations -Wold-style-definition  -Wmissing-prototypes -Wdeclaration-after-statement  -Wno-return-local-addr -Wunsafe-loop-optimizations  -Wuninitialized -Werror 
+
+Option                     | Action
+---------------------------|----------------------------------------
+-H filename                | Specify the name of the input file. This file contains the hashed password values that you will crack. This is a required command line option.
+---------------------------|----------------------------------------
+-P filename                | Specify the name of the dictionary file that contains plain-text words that will be used to crack the passwords. This is a required command line option.
+---------------------------|----------------------------------------
+-o filename                | Specify the name of the output file. If this option is not specified for input, stdout is written.
+---------------------------|----------------------------------------
+-t #                       | Specify the number of threads to use. The default is to use a single thread. You'll use up to 24 threads.
+---------------------------|----------------------------------------
+-v                         | Enable some verbose processing. • This is really to help you follow what your code is doing. • You need to accept this switch, have your code emit some diagnostics with this set. If your code simply prints a message that verbose is enabled, it will meet this objective. • All the messages from the verbose output must be sent to stderr, NOT stdout. Do not comingle output and diagnostics. Comingle means Comangle.
+---------------------------|----------------------------------------
+-h                         | Output some helpful text about command line options. Make your output for this option look like mine. This output must go to stderr.
+---------------------------|----------------------------------------
+-n                         | Apply the nice() function to your running process. Pass the value 10 to nice() to lower the probability your process will be scheduled. We want to be good citizens.
+
+---------------------------|----------------------------------------
+                           | 
+---------------------------|----------------------------------------
+                           | 
+---------------------------|----------------------------------------
+                           | 
+
+Output  
+Each thread should output a line when a password is cracked. Not all passwords can be 
+cracked. The output format must match the following. The order of the output lines does 
+NOT need to match and you should expect it to vary each time you run your code. For a 
+cracked password, the first word in the output is just the word “CRACKED”. That is 
+followed by the plaintext password that cracked the hashed password. The last item in 
+the output is the entire hash string. For a password that failed to be cracked, print 3 
+asterisks, “FAILED”, and the hashed password.
+
+CRACKED: 271090n 
+$argon2id$v=19$m=446,t=4,p=1$SWZyY0U1SS5EaGFXR2Rmc3BDTA$ke7LkInXrRvF3niBgRZfGp1ZHcEG
+ JQCx0dqa50nJY8w 
+CRACKED: xahinifio 
+$argon2id$v=19$m=274,t=4,p=1$Q2NLc0NFTnBwTzJMOXdzYw$62iaz1iFsgflMbdFhfzJDAhJyHjCsqBe
+ xkMj2ced 
+*** FAILED 
+$argon2id$v=19$m=505,t=4,p=1$MnJSY2NCVFZ0ZWxEZkxFWTV6Tw$8DyK9940qWlJsqR19ZZ9LN95iD2y
+ dp+NygcrsncLVwkgtw
+
+Each thread must output the total time it was running (in seconds), the number of 
+passwords cracked, the number of passwords that failed to be cracked, and the total 
+number of hashes processed. This must go to stderr.
+
+Lasty, the main thread should output its duration and a sum of the values of cracked, 
+failed, and total. This must go to stderr.
+
+# ./vargon-threads -H hashes-500.txt -P passwords-500.txt -t 4 -o JUNK 
+thread:  2    90.25 sec  cracked:     108    failed:      23   total:     131 
+thread:  0    90.31 sec  cracked:      95    failed:      22   total:     117 
+thread:  3    90.40 sec  cracked:      97    failed:      22   total:     119 
+thread:  1    90.78 sec  cracked:     111    failed:      22   total:     133 
+total:   4    90.78 sec  cracked:     411    failed:      89   total:     500
+
+It is important that you pair your password input file with the correct plaintext password 
+file. The passwords-100.txt must be paired with hashes-100.txt. In a like 
+fashion, the passwords-500.txt must be paired with hashes-500.txt file. You 
+might be tempted to apply your code to a very large number of passwords. You will run 
+out of patience before the file with 
+200k password is complete. 
+
+Steps to success.
+This code is pretty straight forward. My C code solution has about 400 lines (and a 
+bunch of that is #ifdef experiments). This is only a suggested set of steps. It is 
+not required and may not be complete. 
+Your C code module must be named vargon-threads.c. 
+Create a Makfile. Keep it current. Don’t wait until the end to create the 
+Makfile and find you have a bazillion warnings to track down in the last 3 
+minutes before the assignment is due. 
+When you link your code (stage 4 of the 4 stages of compilation of a C program), 
+you will need to link with -largon2. Go ahead, put it in your Makefile on the 
+link target. I have these lines in my Makefile:
+    LOCAL_INCLUDES = -I ~rchaney/argon2/include 
+    LOCAL_LIBS = -L ~rchaney/argon2/lib/x86_64-linux-gnu -largon2 
+
+I recommend you look over the example C code and Makefile in the following 
+directory:
+    ~rchaney/Classes/cs333/src/argon2 
+
+Put all the required targets into your Makefile. 
+Check your Makefile into revision control.
+
+Parse the command line with getopt(). Only after you have completely 
+finished parsing the command line can you begin to consider some default values 
+for variables affecting the process. For instance, the name of the input file, the 
+possible name of the output file, the name of the plaintext password file. 
+Check your code into revision control.
+
+You might start off not worrying about the multi-threaded portion of the 
+assignment and just wrestle with the use of the argon2_verify() function. 
+The output from your code is going to be in a different order than mine. That is 
+okay and expected. The output from my program comes out in a different order 
+each time I run the it (with more than 1 thread).  
+Check your code into revision control. 
+
+You’ll need to start working toward multi-threading. You need to think carefully 
+about what the shared resources in your code may be. If someone asks during 
+class, I’ll describe the approach I took on this. It is … … … interesting.  
+Check your code into revision control. 
+
+Once you step into the multi-threaded portion, the output from your code will 
+differ in the order of the passwords cracked, even with the same command line 
+options. That is okay and even expected. Don’t try and keep the output in the 
+same order as the input file. Once you’ve cracked a hashed password, output it 
+immediately. 
+
+You need to keep track of how hashes were processed by each thread. At the end 
+of the program, output how many words were cracked and failed by each thread. 
+At example result will look as shown below. The exact number of words hashed by 
+each thread will vary each time the program is executed; this is expected. You 
+must use dynamic load balancing with this assignment. You should see each 
+thread does a different number of hashes. This output MUST got to stderr.
+
+Check your code into revision control. 
+Free any memory you allocated from the heap.  
+Check your code into revision control. 
+Clean up any compiler warnings. 
+Check your code into revision control.  
+Submit your code into Canvas. Celebrate
+
+Some requirements 
+Your code must pass through valgrind without any memory leaks (lost memory) or 
+any messages from valgrind about unsafe memory accesses. When running your multi-threaded configuration through valgrind, use a small input file (such as 
+passwords10.txt). It will be very slow through valgrind.  
+Having memory leaks or other warnings messages from valgrind will be an 
+automatic 20% deduction. 
+A table of the runtime numbers for your code should look similar this (they will vary).
+
+--------------------------
+                             | 
+-----------------------------|----------------------------------------
+                             | 
+-----------------------------|----------------------------------------
+                             | 
+-----------------------------|----------------------------------------
+                             | For input of 100 hashes (hashes-100.txt) 
+Threads                    | Time (seconds)
+---------------------------|----------------------------------------
+1                          | 14.59
+---------------------------|----------------------------------------
+2                          | 7.71
+---------------------------|----------------------------------------
+3                          | 3.85
+---------------------------|----------------------------------------
+4                          | 3.91
+
+
+For input of 250 hashes (hashes-250.txt) 
+Threads                    | Time (seconds)
+---------------------------|----------------------------------------
+1                          | 95.16
+---------------------------|----------------------------------------
+2                          | 46.92
+---------------------------|----------------------------------------
+4                          | 24.48
+---------------------------|----------------------------------------
+8                          | 12.70
+---------------------------|----------------------------------------
+16                         | 7.06
+
+
+For input of 500 hashes (hashes-500.txt) 
+Threads                    | Time (seconds)
+---------------------------|----------------------------------------
+2                          | 179.90
+---------------------------|----------------------------------------
+4                          | 91.66
+---------------------------|----------------------------------------
+8                          | 47.66
+---------------------------|----------------------------------------
+16                         | 25.30
+
+
+For input of 1000 hashes (hashes-1000.txt) 
+Threads                    | Time (seconds)
+---------------------------|----------------------------------------
+4                          | 364.85
+---------------------------|----------------------------------------
+8                          | 188.59
+---------------------------|----------------------------------------
+16                         | 97.72
+---------------------------|----------------------------------------
+32                         | 59.16
+
+
+When running your code, you need to be sure to carefully match the name of the input 
+hashed password file with the name of the plaintext words file. The hashes are different 
+for each file.
+
+Passwords file                | Hashes file
+------------------------------|----------------------------------------
+passwords-10.txt              | hashes-10.txt
+------------------------------|----------------------------------------
+passwords-50.txt              | hashes-50.txt
+------------------------------|----------------------------------------
+passwords-100.txt             | hashes-100.txt
+------------------------------|----------------------------------------
+passwords-250.txt             | hashes-250.txt
+------------------------------|----------------------------------------
+passwords-500.txt             | hashes-500.txt
+------------------------------|----------------------------------------
+passwords-1000.txt            | hashes-1000.txt
+------------------------------|----------------------------------------
+passwords-1500.txt            | hashes-1500.txt
+------------------------------|----------------------------------------
+passwords-2000.txt            | hashes-2000.txt
+------------------------------|----------------------------------------
+passwords-5000.txt            | hashes-5000.txt
+
+
+I have hash and plaintext files up to 200,000. You really don’t want to try to use files 
+that large. I actually have a file with over 
+3 million hashes from which the other 
+files were sampled. 
+
+When you want to compare the output from your code to mine, you need to be able to 
+decode how I generated the output file names when I collected data. I used bash scripts 
+to generate the data and then run the program to collect the output.
+
+File name                    | Meaning
+-----------------------------|----------------------------------------
+cracked-p100-t4.out          | This is an output file collected either from the default stdout or from the -o <filename> command line option. • The p100 indicates that the data input files were password-100.txt and hashes-100.txt. • The t4 indicates that it was collected running the program with 10 threads. This file has 100 lines in it, one for each password hash that was attempted to be cracked.
+-----------------------------|----------------------------------------
+cracked-p100-t4.err          | This is the accounting information that was written to stderr while the process was running. • The p100 indicates that the data input files were password-100.txt and hashes-100.txt. • The t4 indicates that it was collected running the program with 4 threads. This file contains the accounting information for each thread and a line for the total.
+-----------------------------|----------------------------------------
+                             | 
+-----------------------------|----------------------------------------
+                             | 
+-----------------------------|--------------
+

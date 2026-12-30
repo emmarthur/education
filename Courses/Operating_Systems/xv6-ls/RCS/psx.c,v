@@ -1,0 +1,40 @@
+head	1.1;
+access;
+symbols;
+locks
+	emmanart:1.1; strict;
+comment	@ * @;
+
+
+1.1
+date	2025.10.05.05.00.05;	author emmanart;	state Exp;
+branches;
+next	;
+
+
+desc
+@none
+@
+
+
+1.1
+log
+@lazy-checkin
+@
+text
+@#include "types.h"
+#include "user.h"
+
+int
+main(int argc, char *argv[])
+{
+#ifdef PSX
+	int psx(void) {
+    		// your implementation
+    		return 0;
+	}
+	psx();
+#endif //PSX
+	exit();
+}
+@

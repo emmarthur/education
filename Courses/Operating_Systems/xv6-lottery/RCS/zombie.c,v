@@ -1,0 +1,39 @@
+head	1.1;
+access;
+symbols;
+locks
+	emmanart:1.1; strict;
+comment	@ * @;
+
+
+1.1
+date	2025.10.31.21.55.38;	author emmanart;	state Exp;
+branches;
+next	;
+
+
+desc
+@none
+@
+
+
+1.1
+log
+@lazy-checkin
+@
+text
+@// Create a zombie process that
+// must be reparented at exit.
+
+#include "types.h"
+#include "stat.h"
+#include "user.h"
+
+int
+main(void)
+{
+  if(fork() > 0)
+    sleep(5);  // Let child exit before parent.
+  exit();
+}
+@

@@ -1,0 +1,45 @@
+Started 12/01/2026 08:23:55
+
+===== DefaultSmall =====
+[A: #13917@4] Round 4 | BYTECODE OVERFLOW (BABY_RAT #13917): started r3 -> ended r4 | turn=1 | phase=mine budget defer | navPhase=not called
+[server]                     uravt (B) wins (round 66)
+BUILD SUCCESSFUL in 22s
+
+===== DefaultMedium =====
+[A: #13184@4] Round 4 | BYTECODE OVERFLOW (BABY_RAT #13184): started r3 -> ended r4 | turn=1 | phase=mine exploration | navPhase=not called
+[A: #10865@7] Round 7 | BYTECODE OVERFLOW (BABY_RAT #10865): started r6 -> ended r7 | turn=5 | phase=mine exploration | navPhase=not called
+[A: #10865@11] Round 11 | BYTECODE OVERFLOW (BABY_RAT #10865): started r10 -> ended r11 | turn=8 | phase=upgrade site scan | navPhase=not called
+[A: #13184@12] Round 12 | BYTECODE OVERFLOW (BABY_RAT #13184): started r11 -> ended r12 | turn=8 | phase=mine exploration | navPhase=not called
+[A: #13184@16] Round 16 | BYTECODE OVERFLOW (BABY_RAT #13184): started r15 -> ended r16 | turn=11 | phase=upgrade site scan | navPhase=not called
+[server]                     uravt (B) wins (round 81)
+BUILD SUCCESSFUL in 27s
+
+===== DefaultLarge =====
+[A: #10708@4] Round 4 | BYTECODE OVERFLOW (BABY_RAT #10708): started r3 -> ended r4 | turn=1 | phase=mine exploration | navPhase=not called
+[A: #13547@7] Round 7 | BYTECODE OVERFLOW (BABY_RAT #13547): started r6 -> ended r7 | turn=5 | phase=upgrade site scan | navPhase=not called
+[A: #10708@8] Round 8 | BYTECODE OVERFLOW (BABY_RAT #10708): started r7 -> ended r8 | turn=4 | phase=mine exploration | navPhase=not called
+[server]                     uravt (B) wins (round 195)
+BUILD SUCCESSFUL in 46s
+
+===== Meow =====
+[A: #13017@3] Round 3 | BYTECODE OVERFLOW (BABY_RAT #13017): started r2 -> ended r3 | turn=1 | phase=mine exploration | navPhase=not called
+[A: #12952@8] Round 8 | BYTECODE OVERFLOW (BABY_RAT #12952): started r7 -> ended r8 | turn=5 | phase=upgrade site scan | navPhase=not called
+[server]                     uravt (B) wins (round 152)
+BUILD SUCCESSFUL in 27s
+
+===== TheHeist =====
+[A: #12301@19] Round 19 | BYTECODE OVERFLOW (BABY_RAT #12301): started r18 -> ended r19 | turn=17 | phase=mine exploration | navPhase=not called
+[A: #12853@20] Round 20 | BYTECODE OVERFLOW (BABY_RAT #12853): started r19 -> ended r20 | turn=17 | phase=upgrade site scan | navPhase=not called
+[A: #12301@282] Round 282 | BYTECODE OVERFLOW (BABY_RAT #12301): started r281 -> ended r282 | turn=279 | phase=upgrade site scan | navPhase=not called
+[A: #10165@282] Round 282 | BYTECODE OVERFLOW (BABY_RAT #10165): started r281 -> ended r282 | turn=151 | phase=upgrade site scan | navPhase=not called
+[A: #12301@465] Round 465 | BYTECODE OVERFLOW (BABY_RAT #12301): started r464 -> ended r465 | turn=461 | phase=upgrade site scan | navPhase=not called
+[A: #12301@471] Round 471 | BYTECODE OVERFLOW (BABY_RAT #12301): started r470 -> ended r471 | turn=466 | phase=upgrade site scan | navPhase=not called
+[A: #12853@471] Round 471 | BYTECODE OVERFLOW (BABY_RAT #12853): started r470 -> ended r471 | turn=467 | phase=upgrade site scan | navPhase=not called
+[A: #12853@638] Round 638 | BYTECODE OVERFLOW (BABY_RAT #12853): started r637 -> ended r638 | turn=633 | phase=mine budget defer | navPhase=not called
+[A: #10165@641] Round 641 | BYTECODE OVERFLOW (BABY_RAT #10165): started r640 -> ended r641 | turn=509 | phase=upgrade site scan | navPhase=not called
+[A: #10165@649] Round 649 | BYTECODE OVERFLOW (BABY_RAT #10165): started r648 -> ended r649 | turn=516 | phase=mine exploration | navPhase=not called
+[A: #12301@650] Round 650 | BYTECODE OVERFLOW (BABY_RAT #12301): started r649 -> ended r650 | turn=644 | phase=upgrade site scan | navPhase=not called
+[A: #12853@656] Round 656 | BYTECODE OVERFLOW (BABY_RAT #12853): started r655 -> ended r656 | turn=650 | phase=upgrade site scan | navPhase=not called
+[server]                     uravt (B) wins (round 990)
+BUILD SUCCESSFUL in 54s
+Finished 12/01/2026 08:26:55

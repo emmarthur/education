@@ -1,0 +1,11 @@
+file.txt
+lab4_instructions.txt
+Lab4_notes.md
+Lab4_test
+Makefile
+POINT_DEDUCTION_CHECKLIST.md
+psush
+psush.c
+psush.o
+psush_pseudo_images
+test.txt

@@ -1,0 +1,824 @@
+Started 12/01/2026 08:32:29
+
+===== DefaultSmall =====
+[A: #3@1] SUCCESS: Rat King spawned a Baby Rat at [4, 26] | Remaining cheese: 2490
+[A: #3@2] SUCCESS: Rat King spawned a Baby Rat at [5, 25] | Remaining cheese: 2478
+[A: #10611@2] Baby rat 10611 is spawn #2 -> explorer
+[A: #3@3] SUCCESS: Rat King spawned a Baby Rat at [7, 23] | Remaining cheese: 2466
+[A: #13917@3] Baby rat 13917 is spawn #3 -> explorer
+[A: #3@4] SUCCESS: Rat King spawned a Baby Rat at [7, 21] | Remaining cheese: 2454
+[A: #13917@4] Round 4 | BYTECODE OVERFLOW (BABY_RAT #13917): started r3 -> ended r4 | turn=1 | phase=mine budget defer | navPhase=not called
+[A: #14046@4] Baby rat 14046 is spawn #4 -> fighter (collects when no cat)
+[A: #3@5] SUCCESS: Rat King spawned a Baby Rat at [7, 23] | Remaining cheese: 2432
+[A: #13304@5] Baby rat 13304 is spawn #5 -> fighter (collects when no cat)
+[A: #3@6] SUCCESS: Rat King spawned a Baby Rat at [5, 24] | Remaining cheese: 2410
+[A: #11907@6] Baby rat 11907 is spawn #6 -> king hunter
+[A: #3@7] SUCCESS: Rat King spawned a Baby Rat at [7, 22] | Remaining cheese: 2388
+[A: #10125@7] Baby rat 10125 is spawn #7 -> king hunter
+[A: #3@8] SUCCESS: Rat King spawned a Baby Rat at [5, 24] | Remaining cheese: 2366
+[A: #13415@8] Baby rat 13415 is spawn #8 -> king hunter
+[A: #3@9] SUCCESS: Rat King spawned a Baby Rat at [7, 22] | Remaining cheese: 2334
+[A: #10169@9] Baby rat 10169 is spawn #9 -> king hunter
+[A: #3@10] SUCCESS: Rat King spawned a Baby Rat at [5, 23] | Remaining cheese: 2302
+[A: #11483@10] Baby rat 11483 is spawn #10 -> king hunter
+[A: #3@11] SUCCESS: Rat King spawned a Baby Rat at [7, 21] | Remaining cheese: 2270
+[A: #13796@11] Baby rat 13796 is spawn #11 -> king hunter
+[A: #3@12] SUCCESS: Rat King spawned a Baby Rat at [5, 23] | Remaining cheese: 2238
+[A: #13332@12] Baby rat 13332 is spawn #12 -> king hunter
+[A: #3@13] SUCCESS: Rat King spawned a Baby Rat at [7, 23] | Remaining cheese: 2196
+[A: #12382@13] Baby rat 12382 is spawn #13 -> king hunter
+[A: #3@14] SUCCESS: Rat King spawned a Baby Rat at [5, 22] | Remaining cheese: 2149
+[A: #10825@14] Baby rat 10825 is spawn #14 -> collector
+[A: #3@15] SUCCESS: Rat King spawned a Baby Rat at [7, 22] | Remaining cheese: 2127
+[A: #10821@15] Baby rat 10821 is spawn #15 -> collector
+[A: #3@16] SUCCESS: Rat King spawned a Baby Rat at [5, 22] | Remaining cheese: 2080
+[A: #10881@16] Baby rat 10881 is spawn #16 -> collector
+[A: #3@17] SUCCESS: Rat King spawned a Baby Rat at [7, 22] | Remaining cheese: 2023
+[A: #11105@17] Baby rat 11105 is spawn #17 -> collector
+[A: #3@18] SUCCESS: Rat King spawned a Baby Rat at [6, 21] | Remaining cheese: 1971
+[A: #13150@18] Baby rat 13150 is spawn #18 -> collector
+[A: #3@19] SUCCESS: Rat King spawned a Baby Rat at [8, 21] | Remaining cheese: 1904
+[A: #13486@19] Baby rat 13486 is spawn #19 -> collector
+[A: #3@20] SUCCESS: Rat King spawned a Baby Rat at [6, 21] | Remaining cheese: 1842
+[A: #12730@20] Baby rat 12730 is spawn #20 -> collector
+[A: #3@21] SUCCESS: Rat King spawned a Baby Rat at [8, 21] | Remaining cheese: 1760
+[A: #13647@21] Baby rat 13647 is spawn #21 -> collector
+[A: #3@22] SUCCESS: Rat King spawned a Baby Rat at [7, 20] | Remaining cheese: 1698
+[A: #11454@22] Baby rat 11454 is spawn #22 -> collector
+[A: #3@23] SUCCESS: Rat King spawned a Baby Rat at [9, 20] | Remaining cheese: 1631
+[A: #13763@23] Baby rat 13763 is spawn #23 -> collector
+[A: #3@24] SUCCESS: Rat King spawned a Baby Rat at [7, 20] | Remaining cheese: 1559
+[A: #11272@24] Baby rat 11272 is spawn #24 -> collector
+[A: #3@25] SUCCESS: Rat King spawned a Baby Rat at [9, 20] | Remaining cheese: 1492
+[A: #10366@25] Baby rat 10366 is spawn #25 -> collector
+[A: #10385@26] Baby rat 10385 is spawn #25 -> collector
+[A: #3@29] SUCCESS: Rat King spawned a Baby Rat at [8, 20] | Remaining cheese: 1419
+[A: #3@30] SUCCESS: Rat King spawned a Baby Rat at [10, 20] | Remaining cheese: 1352
+[A: #12760@30] Baby rat 12760 is spawn #27 -> collector
+[A: #11633@31] Baby rat 11633 is spawn #27 -> collector
+[A: #3@42] SUCCESS: Rat King spawned a Baby Rat at [7, 19] | Remaining cheese: 1278
+[A: #11455@43] Baby rat 11455 is spawn #28 -> collector
+[A: #3@48] SUCCESS: Rat King spawned a Baby Rat at [6, 18] | Remaining cheese: 1216
+[A: #11527@49] Baby rat 11527 is spawn #29 -> collector
+[server]                     uravt (B) wins (round 69)
+
+===== DefaultMedium =====
+[A: #3@1] SUCCESS: Rat King spawned a Baby Rat at [32, 42] | Remaining cheese: 2490
+[A: #3@2] SUCCESS: Rat King spawned a Baby Rat at [31, 41] | Remaining cheese: 2478
+[A: #10865@2] Baby rat 10865 is spawn #2 -> explorer
+[A: #3@3] SUCCESS: Rat King spawned a Baby Rat at [33, 41] | Remaining cheese: 2466
+[A: #13184@3] Baby rat 13184 is spawn #3 -> explorer
+[A: #3@4] SUCCESS: Rat King spawned a Baby Rat at [33, 39] | Remaining cheese: 2454
+[A: #13184@4] Round 4 | BYTECODE OVERFLOW (BABY_RAT #13184): started r3 -> ended r4 | turn=1 | phase=mine exploration | navPhase=not called
+[A: #11550@4] Baby rat 11550 is spawn #4 -> fighter (collects when no cat)
+[A: #3@5] SUCCESS: Rat King spawned a Baby Rat at [31, 41] | Remaining cheese: 2432
+[A: #12593@5] Baby rat 12593 is spawn #5 -> fighter (collects when no cat)
+[A: #3@6] SUCCESS: Rat King spawned a Baby Rat at [30, 40] | Remaining cheese: 2410
+[A: #13895@6] Baby rat 13895 is spawn #6 -> king hunter
+[A: #3@7] SUCCESS: Rat King spawned a Baby Rat at [32, 40] | Remaining cheese: 2388
+[A: #10865@7] Round 7 | BYTECODE OVERFLOW (BABY_RAT #10865): started r6 -> ended r7 | turn=5 | phase=mine exploration | navPhase=not called
+[A: #12861@7] Baby rat 12861 is spawn #7 -> king hunter
+[A: #3@8] SUCCESS: Rat King spawned a Baby Rat at [30, 40] | Remaining cheese: 2366
+[A: #11578@8] Baby rat 11578 is spawn #8 -> king hunter
+[A: #3@9] SUCCESS: Rat King spawned a Baby Rat at [32, 40] | Remaining cheese: 2334
+[A: #11217@9] Baby rat 11217 is spawn #9 -> king hunter
+[A: #3@10] SUCCESS: Rat King spawned a Baby Rat at [29, 39] | Remaining cheese: 2302
+[A: #12050@10] Baby rat 12050 is spawn #10 -> king hunter
+[A: #3@11] SUCCESS: Rat King spawned a Baby Rat at [31, 37] | Remaining cheese: 2270
+[A: #10865@11] Round 11 | BYTECODE OVERFLOW (BABY_RAT #10865): started r10 -> ended r11 | turn=8 | phase=upgrade site scan | navPhase=not called
+[A: #11129@11] Baby rat 11129 is spawn #11 -> king hunter
+[A: #3@12] SUCCESS: Rat King spawned a Baby Rat at [29, 39] | Remaining cheese: 2238
+[A: #13184@12] Round 12 | BYTECODE OVERFLOW (BABY_RAT #13184): started r11 -> ended r12 | turn=8 | phase=mine budget defer | navPhase=not called
+[A: #11336@12] Baby rat 11336 is spawn #12 -> king hunter
+[A: #3@13] SUCCESS: Rat King spawned a Baby Rat at [31, 39] | Remaining cheese: 2196
+[A: #12336@13] Baby rat 12336 is spawn #13 -> king hunter
+[A: #3@14] SUCCESS: Rat King spawned a Baby Rat at [30, 38] | Remaining cheese: 2154
+[A: #10593@14] Baby rat 10593 is spawn #14 -> collector
+[A: #3@15] SUCCESS: Rat King spawned a Baby Rat at [28, 38] | Remaining cheese: 2112
+[A: #13433@15] Baby rat 13433 is spawn #15 -> collector
+[A: #3@16] SUCCESS: Rat King spawned a Baby Rat at [30, 38] | Remaining cheese: 2070
+[A: #13184@16] Round 16 | BYTECODE OVERFLOW (BABY_RAT #13184): started r15 -> ended r16 | turn=11 | phase=mine exploration | navPhase=not called
+[A: #14019@16] Baby rat 14019 is spawn #16 -> collector
+[A: #3@17] SUCCESS: Rat King spawned a Baby Rat at [28, 38] | Remaining cheese: 2018
+[A: #10931@17] Baby rat 10931 is spawn #17 -> collector
+[A: #3@18] SUCCESS: Rat King spawned a Baby Rat at [28, 37] | Remaining cheese: 1961
+[A: #12167@18] Baby rat 12167 is spawn #18 -> collector
+[A: #3@19] SUCCESS: Rat King spawned a Baby Rat at [30, 37] | Remaining cheese: 1909
+[A: #12398@19] Baby rat 12398 is spawn #19 -> collector
+[A: #3@20] SUCCESS: Rat King spawned a Baby Rat at [28, 37] | Remaining cheese: 1852
+[A: #13693@20] Baby rat 13693 is spawn #20 -> collector
+[A: #3@21] SUCCESS: Rat King spawned a Baby Rat at [30, 37] | Remaining cheese: 1790
+[A: #13561@21] Baby rat 13561 is spawn #21 -> collector
+[A: #3@22] SUCCESS: Rat King spawned a Baby Rat at [27, 36] | Remaining cheese: 1728
+[A: #10918@22] Baby rat 10918 is spawn #22 -> collector
+[A: #3@23] SUCCESS: Rat King spawned a Baby Rat at [29, 36] | Remaining cheese: 1656
+[A: #11403@23] Baby rat 11403 is spawn #23 -> collector
+[A: #3@24] SUCCESS: Rat King spawned a Baby Rat at [27, 36] | Remaining cheese: 1594
+[A: #10760@24] Baby rat 10760 is spawn #24 -> collector
+[A: #3@25] SUCCESS: Rat King spawned a Baby Rat at [29, 36] | Remaining cheese: 1527
+[A: #12804@25] Baby rat 12804 is spawn #25 -> collector
+[A: #3@26] SUCCESS: Rat King spawned a Baby Rat at [26, 35] | Remaining cheese: 1450
+[A: #10259@26] Baby rat 10259 is spawn #26 -> collector
+[A: #3@27] SUCCESS: Rat King spawned a Baby Rat at [28, 35] | Remaining cheese: 1373
+[A: #10666@27] Baby rat 10666 is spawn #27 -> collector
+[A: #3@28] SUCCESS: Rat King spawned a Baby Rat at [26, 35] | Remaining cheese: 1301
+[A: #12729@28] Baby rat 12729 is spawn #28 -> collector
+[A: #3@29] SUCCESS: Rat King spawned a Baby Rat at [28, 35] | Remaining cheese: 1224
+[A: #12274@29] Baby rat 12274 is spawn #29 -> collector
+[A: #3@30] SUCCESS: Rat King spawned a Baby Rat at [26, 34] | Remaining cheese: 1142
+[A: #10366@30] Baby rat 10366 is spawn #30 -> collector
+[A: #3@31] SUCCESS: Rat King spawned a Baby Rat at [28, 34] | Remaining cheese: 1050
+[A: #12646@31] Baby rat 12646 is spawn #31 -> collector
+[A: #3@32] SUCCESS: Rat King spawned a Baby Rat at [26, 34] | Remaining cheese: 968
+[A: #10167@32] Baby rat 10167 is spawn #32 -> collector
+[A: #3@33] SUCCESS: Rat King spawned a Baby Rat at [28, 34] | Remaining cheese: 886
+[A: #12866@33] Baby rat 12866 is spawn #33 -> collector
+[A: #3@34] SUCCESS: Rat King spawned a Baby Rat at [26, 33] | Remaining cheese: 794
+[A: #13295@34] Baby rat 13295 is spawn #34 -> collector
+[A: #3@35] SUCCESS: Rat King spawned a Baby Rat at [28, 33] | Remaining cheese: 702
+[A: #10914@35] Baby rat 10914 is spawn #35 -> collector
+[A: #3@36] SUCCESS: Rat King spawned a Baby Rat at [26, 33] | Remaining cheese: 610
+[A: #10229@36] Baby rat 10229 is spawn #36 -> collector
+[A: #3@37] SUCCESS: Rat King spawned a Baby Rat at [28, 33] | Remaining cheese: 518
+[A: #11001@37] Baby rat 11001 is spawn #37 -> collector
+[A: #11666@38] Baby rat 11666 is spawn #37 -> collector
+[A: #3@40] SUCCESS: Rat King spawned a Baby Rat at [26, 32] | Remaining cheese: 442
+[A: #13996@41] Baby rat 13996 is spawn #38 -> collector
+[A: #3@110] SUCCESS: Rat King spawned a Baby Rat at [25, 29] | Remaining cheese: 257
+[A: #12689@111] Baby rat 12689 is spawn #39 -> explorer
+[server]                     uravt (B) wins (round 111)
+
+===== DefaultLarge =====
+[A: #5@1] SUCCESS: Rat King spawned a Baby Rat at [15, 35] | Remaining cheese: 2490
+[A: #5@2] SUCCESS: Rat King spawned a Baby Rat at [16, 35] | Remaining cheese: 2478
+[A: #13547@2] Baby rat 13547 is spawn #2 -> explorer
+[A: #5@3] SUCCESS: Rat King spawned a Baby Rat at [18, 35] | Remaining cheese: 2466
+[A: #10708@3] Baby rat 10708 is spawn #3 -> explorer
+[A: #5@4] SUCCESS: Rat King spawned a Baby Rat at [18, 33] | Remaining cheese: 2454
+[A: #10708@4] Round 4 | BYTECODE OVERFLOW (BABY_RAT #10708): started r3 -> ended r4 | turn=1 | phase=mine exploration | navPhase=not called
+[A: #13127@4] Baby rat 13127 is spawn #4 -> fighter (collects when no cat)
+[A: #5@5] SUCCESS: Rat King spawned a Baby Rat at [16, 35] | Remaining cheese: 2432
+[A: #11472@5] Baby rat 11472 is spawn #5 -> fighter (collects when no cat)
+[A: #5@6] SUCCESS: Rat King spawned a Baby Rat at [16, 34] | Remaining cheese: 2410
+[A: #11566@6] Baby rat 11566 is spawn #6 -> king hunter
+[A: #5@7] SUCCESS: Rat King spawned a Baby Rat at [18, 34] | Remaining cheese: 2388
+[A: #13547@7] Round 7 | BYTECODE OVERFLOW (BABY_RAT #13547): started r6 -> ended r7 | turn=5 | phase=upgrade site scan | navPhase=not called
+[A: #12984@7] Baby rat 12984 is spawn #7 -> king hunter
+[A: #5@8] SUCCESS: Rat King spawned a Baby Rat at [16, 34] | Remaining cheese: 2366
+[A: #10708@8] Round 8 | BYTECODE OVERFLOW (BABY_RAT #10708): started r7 -> ended r8 | turn=4 | phase=mine exploration | navPhase=not called
+[A: #11891@8] Baby rat 11891 is spawn #8 -> king hunter
+[A: #5@9] SUCCESS: Rat King spawned a Baby Rat at [18, 34] | Remaining cheese: 2334
+[A: #11038@9] Baby rat 11038 is spawn #9 -> king hunter
+[A: #5@10] SUCCESS: Rat King spawned a Baby Rat at [17, 33] | Remaining cheese: 2302
+[A: #11389@10] Baby rat 11389 is spawn #10 -> king hunter
+[A: #5@11] SUCCESS: Rat King spawned a Baby Rat at [19, 33] | Remaining cheese: 2270
+[A: #10054@11] Baby rat 10054 is spawn #11 -> king hunter
+[A: #5@12] SUCCESS: Rat King spawned a Baby Rat at [17, 33] | Remaining cheese: 2238
+[A: #10108@12] Baby rat 10108 is spawn #12 -> king hunter
+[A: #5@13] SUCCESS: Rat King spawned a Baby Rat at [19, 33] | Remaining cheese: 2191
+[A: #10028@13] Baby rat 10028 is spawn #13 -> king hunter
+[A: #5@14] SUCCESS: Rat King spawned a Baby Rat at [20, 33] | Remaining cheese: 2149
+[A: #11015@14] Baby rat 11015 is spawn #14 -> collector
+[A: #5@15] SUCCESS: Rat King spawned a Baby Rat at [18, 33] | Remaining cheese: 2102
+[A: #14049@15] Baby rat 14049 is spawn #15 -> collector
+[A: #5@16] SUCCESS: Rat King spawned a Baby Rat at [20, 33] | Remaining cheese: 2060
+[A: #11336@16] Baby rat 11336 is spawn #16 -> collector
+[A: #5@17] SUCCESS: Rat King spawned a Baby Rat at [18, 33] | Remaining cheese: 2003
+[A: #12313@17] Baby rat 12313 is spawn #17 -> collector
+[A: #5@18] SUCCESS: Rat King spawned a Baby Rat at [19, 33] | Remaining cheese: 1941
+[A: #12797@18] Baby rat 12797 is spawn #18 -> collector
+[A: #5@19] SUCCESS: Rat King spawned a Baby Rat at [21, 33] | Remaining cheese: 1884
+[A: #10895@19] Baby rat 10895 is spawn #19 -> collector
+[A: #5@20] SUCCESS: Rat King spawned a Baby Rat at [19, 33] | Remaining cheese: 1822
+[A: #10227@20] Baby rat 10227 is spawn #20 -> collector
+[A: #5@21] SUCCESS: Rat King spawned a Baby Rat at [21, 33] | Remaining cheese: 1760
+[A: #13753@21] Baby rat 13753 is spawn #21 -> collector
+[A: #5@22] SUCCESS: Rat King spawned a Baby Rat at [20, 33] | Remaining cheese: 1698
+[A: #11671@22] Baby rat 11671 is spawn #22 -> collector
+[A: #5@23] SUCCESS: Rat King spawned a Baby Rat at [22, 33] | Remaining cheese: 1631
+[A: #13274@23] Baby rat 13274 is spawn #23 -> collector
+[A: #5@24] SUCCESS: Rat King spawned a Baby Rat at [20, 33] | Remaining cheese: 1554
+[A: #12227@24] Baby rat 12227 is spawn #24 -> collector
+[A: #5@25] SUCCESS: Rat King spawned a Baby Rat at [22, 33] | Remaining cheese: 1482
+[A: #11602@25] Baby rat 11602 is spawn #25 -> collector
+[A: #5@26] SUCCESS: Rat King spawned a Baby Rat at [21, 33] | Remaining cheese: 1400
+[A: #11147@26] Baby rat 11147 is spawn #26 -> collector
+[A: #5@27] SUCCESS: Rat King spawned a Baby Rat at [23, 33] | Remaining cheese: 1328
+[A: #13431@27] Baby rat 13431 is spawn #27 -> collector
+[A: #5@28] SUCCESS: Rat King spawned a Baby Rat at [21, 33] | Remaining cheese: 1251
+[A: #10760@28] Baby rat 10760 is spawn #28 -> collector
+[A: #5@29] SUCCESS: Rat King spawned a Baby Rat at [23, 33] | Remaining cheese: 1169
+[A: #10420@29] Baby rat 10420 is spawn #29 -> collector
+[A: #5@30] SUCCESS: Rat King spawned a Baby Rat at [22, 33] | Remaining cheese: 1087
+[A: #12585@30] Baby rat 12585 is spawn #30 -> collector
+[A: #5@31] SUCCESS: Rat King spawned a Baby Rat at [24, 31] | Remaining cheese: 1000
+[A: #13478@31] Baby rat 13478 is spawn #31 -> collector
+[A: #5@32] SUCCESS: Rat King spawned a Baby Rat at [22, 33] | Remaining cheese: 913
+[A: #13908@32] Baby rat 13908 is spawn #32 -> collector
+[A: #5@33] SUCCESS: Rat King spawned a Baby Rat at [24, 33] | Remaining cheese: 836
+[A: #13251@33] Baby rat 13251 is spawn #33 -> collector
+[A: #5@34] SUCCESS: Rat King spawned a Baby Rat at [22, 32] | Remaining cheese: 739
+[A: #13107@34] Baby rat 13107 is spawn #34 -> collector
+[A: #5@35] SUCCESS: Rat King spawned a Baby Rat at [24, 28] | Remaining cheese: 642
+[A: #10469@35] Baby rat 10469 is spawn #35 -> collector
+[A: #5@36] SUCCESS: Rat King spawned a Baby Rat at [22, 32] | Remaining cheese: 550
+[A: #11988@36] Baby rat 11988 is spawn #36 -> collector
+[A: #5@37] SUCCESS: Rat King spawned a Baby Rat at [24, 32] | Remaining cheese: 448
+[A: #11240@37] Baby rat 11240 is spawn #37 -> collector
+[A: #11578@38] Baby rat 11578 is spawn #37 -> collector
+[A: #5@98] SUCCESS: Rat King spawned a Baby Rat at [20, 33] | Remaining cheese: 291
+[A: #12348@99] Baby rat 12348 is spawn #38 -> explorer
+[server]                     uravt (B) wins (round 187)
+
+===== EscapeTheNight =====
+[A: #1@1] SUCCESS: Rat King spawned a Baby Rat at [13, 21] | Remaining cheese: 2490
+[A: #1@2] SUCCESS: Rat King spawned a Baby Rat at [14, 21] | Remaining cheese: 2478
+[A: #13499@2] Baby rat 13499 is spawn #2 -> explorer
+[A: #1@3] SUCCESS: Rat King spawned a Baby Rat at [14, 17] | Remaining cheese: 2466
+[A: #11727@3] Baby rat 11727 is spawn #3 -> explorer
+[A: #1@4] SUCCESS: Rat King spawned a Baby Rat at [12, 17] | Remaining cheese: 2454
+[A: #11502@4] Baby rat 11502 is spawn #4 -> fighter (collects when no cat)
+[A: #1@5] SUCCESS: Rat King spawned a Baby Rat at [14, 21] | Remaining cheese: 2432
+[A: #11704@5] Baby rat 11704 is spawn #5 -> fighter (collects when no cat)
+[A: #1@6] SUCCESS: Rat King spawned a Baby Rat at [14, 16] | Remaining cheese: 2410
+[A: #11542@6] Baby rat 11542 is spawn #6 -> king hunter
+[A: #1@7] SUCCESS: Rat King spawned a Baby Rat at [12, 16] | Remaining cheese: 2388
+[A: #11378@7] Baby rat 11378 is spawn #7 -> king hunter
+[A: #1@8] SUCCESS: Rat King spawned a Baby Rat at [14, 16] | Remaining cheese: 2366
+[A: #13250@8] Baby rat 13250 is spawn #8 -> king hunter
+[A: #1@9] SUCCESS: Rat King spawned a Baby Rat at [14, 20] | Remaining cheese: 2334
+[A: #10832@9] Baby rat 10832 is spawn #9 -> king hunter
+[A: #1@10] SUCCESS: Rat King spawned a Baby Rat at [14, 16] | Remaining cheese: 2302
+[A: #11175@10] Baby rat 11175 is spawn #10 -> king hunter
+[A: #1@11] SUCCESS: Rat King spawned a Baby Rat at [14, 20] | Remaining cheese: 2270
+[A: #13043@11] Baby rat 13043 is spawn #11 -> king hunter
+[A: #1@12] SUCCESS: Rat King spawned a Baby Rat at [14, 16] | Remaining cheese: 2233
+[A: #14042@12] Baby rat 14042 is spawn #12 -> king hunter
+[A: #1@13] SUCCESS: Rat King spawned a Baby Rat at [14, 20] | Remaining cheese: 2191
+[A: #12785@13] Baby rat 12785 is spawn #13 -> king hunter
+[A: #1@14] SUCCESS: Rat King spawned a Baby Rat at [14, 16] | Remaining cheese: 2144
+[A: #13591@14] Baby rat 13591 is spawn #14 -> collector
+[A: #1@15] SUCCESS: Rat King spawned a Baby Rat at [14, 20] | Remaining cheese: 2102
+[A: #10394@15] Baby rat 10394 is spawn #15 -> collector
+[A: #1@16] SUCCESS: Rat King spawned a Baby Rat at [14, 16] | Remaining cheese: 2060
+[A: #11727@16] Round 16 | BYTECODE OVERFLOW (BABY_RAT #11727): started r15 -> ended r16 | turn=13 | phase=mine exploration | navPhase=not called
+[A: #11605@16] Baby rat 11605 is spawn #16 -> collector
+[A: #1@17] SUCCESS: Rat King spawned a Baby Rat at [14, 20] | Remaining cheese: 2003
+[A: #12198@17] Baby rat 12198 is spawn #17 -> collector
+[A: #1@18] SUCCESS: Rat King spawned a Baby Rat at [14, 16] | Remaining cheese: 1951
+[A: #11458@18] Baby rat 11458 is spawn #18 -> collector
+[A: #1@19] SUCCESS: Rat King spawned a Baby Rat at [15, 18] | Remaining cheese: 1899
+[A: #10826@19] Baby rat 10826 is spawn #19 -> collector
+[A: #1@20] SUCCESS: Rat King spawned a Baby Rat at [13, 16] | Remaining cheese: 1847
+[A: #13393@20] Baby rat 13393 is spawn #20 -> collector
+[A: #1@21] SUCCESS: Rat King spawned a Baby Rat at [13, 20] | Remaining cheese: 1780
+[A: #10264@21] Baby rat 10264 is spawn #21 -> collector
+[A: #1@22] SUCCESS: Rat King spawned a Baby Rat at [15, 20] | Remaining cheese: 1718
+[A: #13925@22] Baby rat 13925 is spawn #22 -> collector
+[A: #1@23] SUCCESS: Rat King spawned a Baby Rat at [13, 19] | Remaining cheese: 1651
+[A: #11834@23] Baby rat 11834 is spawn #23 -> collector
+[A: #1@24] SUCCESS: Rat King spawned a Baby Rat at [15, 15] | Remaining cheese: 1584
+[A: #12363@24] Baby rat 12363 is spawn #24 -> collector
+[A: #1@25] SUCCESS: Rat King spawned a Baby Rat at [13, 19] | Remaining cheese: 1512
+[A: #10142@25] Baby rat 10142 is spawn #25 -> collector
+[A: #1@26] SUCCESS: Rat King spawned a Baby Rat at [15, 17] | Remaining cheese: 1435
+[A: #13604@26] Baby rat 13604 is spawn #26 -> collector
+[A: #1@27] SUCCESS: Rat King spawned a Baby Rat at [13, 15] | Remaining cheese: 1363
+[A: #13103@27] Baby rat 13103 is spawn #27 -> collector
+[A: #1@28] SUCCESS: Rat King spawned a Baby Rat at [15, 15] | Remaining cheese: 1291
+[A: #13439@28] Baby rat 13439 is spawn #28 -> collector
+[A: #1@29] SUCCESS: Rat King spawned a Baby Rat at [13, 19] | Remaining cheese: 1209
+[A: #11777@29] Baby rat 11777 is spawn #29 -> collector
+[A: #1@30] SUCCESS: Rat King spawned a Baby Rat at [15, 15] | Remaining cheese: 1117
+[A: #11575@30] Baby rat 11575 is spawn #30 -> collector
+[A: #1@31] SUCCESS: Rat King spawned a Baby Rat at [13, 19] | Remaining cheese: 1035
+[A: #13499@31] Round 31 | BYTECODE OVERFLOW (BABY_RAT #13499): started r30 -> ended r31 | turn=29 | phase=mine exploration | navPhase=not called
+[A: #11512@31] Baby rat 11512 is spawn #31 -> collector
+[A: #1@32] SUCCESS: Rat King spawned a Baby Rat at [15, 17] | Remaining cheese: 938
+[A: #13324@32] Baby rat 13324 is spawn #32 -> collector
+[A: #1@33] SUCCESS: Rat King spawned a Baby Rat at [13, 19] | Remaining cheese: 846
+[A: #10287@33] Baby rat 10287 is spawn #33 -> collector
+[A: #1@34] SUCCESS: Rat King spawned a Baby Rat at [15, 17] | Remaining cheese: 749
+[A: #10460@34] Baby rat 10460 is spawn #34 -> collector
+[A: #1@35] SUCCESS: Rat King spawned a Baby Rat at [14, 14] | Remaining cheese: 652
+[A: #12673@35] Baby rat 12673 is spawn #35 -> collector
+[A: #1@36] SUCCESS: Rat King spawned a Baby Rat at [12, 18] | Remaining cheese: 560
+[A: #10561@36] Baby rat 10561 is spawn #36 -> collector
+[A: #1@37] SUCCESS: Rat King spawned a Baby Rat at [14, 16] | Remaining cheese: 448
+[A: #11473@37] Baby rat 11473 is spawn #37 -> collector
+[A: #11983@38] Baby rat 11983 is spawn #37 -> collector
+[A: #11727@44] Round 44 | BYTECODE OVERFLOW (BABY_RAT #11727): started r43 -> ended r44 | turn=40 | phase=upgrade site scan | navPhase=not called
+[server]                     uravt (B) wins (round 267)
+
+===== Meow =====
+[A: #1@1] SUCCESS: Rat King spawned a Baby Rat at [3, 6] | Remaining cheese: 2490
+[A: #1@2] SUCCESS: Rat King spawned a Baby Rat at [4, 6] | Remaining cheese: 2478
+[A: #13017@2] Baby rat 13017 is spawn #2 -> explorer
+[A: #1@3] SUCCESS: Rat King spawned a Baby Rat at [6, 6] | Remaining cheese: 2466
+[A: #13017@3] Round 3 | BYTECODE OVERFLOW (BABY_RAT #13017): started r2 -> ended r3 | turn=1 | phase=mine exploration | navPhase=not called
+[A: #12952@3] Baby rat 12952 is spawn #3 -> explorer
+[A: #1@4] SUCCESS: Rat King spawned a Baby Rat at [6, 4] | Remaining cheese: 2454
+[A: #12510@4] Baby rat 12510 is spawn #4 -> fighter (collects when no cat)
+[A: #1@5] SUCCESS: Rat King spawned a Baby Rat at [4, 6] | Remaining cheese: 2432
+[A: #13562@5] Baby rat 13562 is spawn #5 -> fighter (collects when no cat)
+[A: #1@6] SUCCESS: Rat King spawned a Baby Rat at [3, 5] | Remaining cheese: 2410
+[A: #13472@6] Baby rat 13472 is spawn #6 -> king hunter
+[A: #1@7] SUCCESS: Rat King spawned a Baby Rat at [5, 5] | Remaining cheese: 2388
+[A: #10185@7] Baby rat 10185 is spawn #7 -> king hunter
+[A: #1@8] SUCCESS: Rat King spawned a Baby Rat at [3, 5] | Remaining cheese: 2366
+[A: #12952@8] Round 8 | BYTECODE OVERFLOW (BABY_RAT #12952): started r7 -> ended r8 | turn=5 | phase=upgrade site scan | navPhase=not called
+[A: #13859@8] Baby rat 13859 is spawn #8 -> king hunter
+[A: #1@9] SUCCESS: Rat King spawned a Baby Rat at [5, 5] | Remaining cheese: 2334
+[A: #12468@9] Baby rat 12468 is spawn #9 -> king hunter
+[A: #1@10] SUCCESS: Rat King spawned a Baby Rat at [2, 5] | Remaining cheese: 2302
+[A: #12720@10] Baby rat 12720 is spawn #10 -> king hunter
+[A: #1@11] SUCCESS: Rat King spawned a Baby Rat at [4, 5] | Remaining cheese: 2270
+[A: #10486@11] Baby rat 10486 is spawn #11 -> king hunter
+[A: #1@12] SUCCESS: Rat King spawned a Baby Rat at [2, 5] | Remaining cheese: 2238
+[A: #10208@12] Baby rat 10208 is spawn #12 -> king hunter
+[A: #1@13] SUCCESS: Rat King spawned a Baby Rat at [4, 5] | Remaining cheese: 2196
+[A: #13180@13] Baby rat 13180 is spawn #13 -> king hunter
+[A: #1@14] SUCCESS: Rat King spawned a Baby Rat at [3, 4] | Remaining cheese: 2154
+[A: #10978@14] Baby rat 10978 is spawn #14 -> collector
+[A: #1@15] SUCCESS: Rat King spawned a Baby Rat at [5, 4] | Remaining cheese: 2112
+[A: #10415@15] Baby rat 10415 is spawn #15 -> collector
+[A: #1@16] SUCCESS: Rat King spawned a Baby Rat at [3, 4] | Remaining cheese: 2070
+[A: #13313@16] Baby rat 13313 is spawn #16 -> collector
+[A: #1@17] SUCCESS: Rat King spawned a Baby Rat at [5, 4] | Remaining cheese: 2018
+[A: #13795@17] Baby rat 13795 is spawn #17 -> collector
+[A: #1@18] SUCCESS: Rat King spawned a Baby Rat at [4, 4] | Remaining cheese: 1966
+[A: #12339@18] Baby rat 12339 is spawn #18 -> collector
+[A: #1@19] SUCCESS: Rat King spawned a Baby Rat at [6, 4] | Remaining cheese: 1914
+[A: #11487@19] Baby rat 11487 is spawn #19 -> collector
+[A: #1@20] SUCCESS: Rat King spawned a Baby Rat at [4, 4] | Remaining cheese: 1862
+[A: #13971@20] Baby rat 13971 is spawn #20 -> collector
+[A: #1@21] SUCCESS: Rat King spawned a Baby Rat at [6, 4] | Remaining cheese: 1820
+[A: #12220@21] Baby rat 12220 is spawn #21 -> collector
+[A: #1@22] SUCCESS: Rat King spawned a Baby Rat at [5, 4] | Remaining cheese: 1758
+[A: #13282@22] Baby rat 13282 is spawn #22 -> collector
+[A: #1@23] SUCCESS: Rat King spawned a Baby Rat at [7, 4] | Remaining cheese: 1691
+[A: #12519@23] Baby rat 12519 is spawn #23 -> collector
+[A: #1@24] SUCCESS: Rat King spawned a Baby Rat at [5, 4] | Remaining cheese: 1649
+[A: #10832@24] Baby rat 10832 is spawn #24 -> collector
+[A: #1@25] SUCCESS: Rat King spawned a Baby Rat at [7, 4] | Remaining cheese: 1577
+[A: #11852@25] Baby rat 11852 is spawn #25 -> collector
+[A: #1@26] SUCCESS: Rat King spawned a Baby Rat at [6, 4] | Remaining cheese: 1505
+[A: #12541@26] Baby rat 12541 is spawn #26 -> collector
+[A: #1@27] SUCCESS: Rat King spawned a Baby Rat at [8, 2] | Remaining cheese: 1433
+[A: #13424@27] Baby rat 13424 is spawn #27 -> collector
+[A: #1@28] SUCCESS: Rat King spawned a Baby Rat at [6, 4] | Remaining cheese: 1361
+[A: #10632@28] Baby rat 10632 is spawn #28 -> collector
+[A: #1@29] SUCCESS: Rat King spawned a Baby Rat at [8, 4] | Remaining cheese: 1289
+[A: #13649@29] Baby rat 13649 is spawn #29 -> collector
+[A: #1@30] SUCCESS: Rat King spawned a Baby Rat at [7, 4] | Remaining cheese: 1207
+[A: #12858@30] Baby rat 12858 is spawn #30 -> collector
+[A: #1@31] SUCCESS: Rat King spawned a Baby Rat at [9, 4] | Remaining cheese: 1125
+[A: #11250@31] Baby rat 11250 is spawn #31 -> collector
+[A: #1@32] SUCCESS: Rat King spawned a Baby Rat at [7, 4] | Remaining cheese: 1043
+[A: #12675@32] Baby rat 12675 is spawn #32 -> collector
+[A: #1@33] SUCCESS: Rat King spawned a Baby Rat at [9, 4] | Remaining cheese: 961
+[A: #10262@33] Baby rat 10262 is spawn #33 -> collector
+[A: #1@34] SUCCESS: Rat King spawned a Baby Rat at [7, 3] | Remaining cheese: 899
+[A: #10366@34] Baby rat 10366 is spawn #34 -> collector
+[A: #12322@35] Baby rat 12322 is spawn #34 -> collector
+[A: #1@38] SUCCESS: Rat King spawned a Baby Rat at [6, 4] | Remaining cheese: 806
+[A: #1@39] SUCCESS: Rat King spawned a Baby Rat at [8, 4] | Remaining cheese: 724
+[A: #13465@39] Baby rat 13465 is spawn #36 -> collector
+[A: #1@40] SUCCESS: Rat King spawned a Baby Rat at [6, 4] | Remaining cheese: 632
+[A: #13666@40] Baby rat 13666 is spawn #37 -> collector
+[A: #1@41] SUCCESS: Rat King spawned a Baby Rat at [8, 4] | Remaining cheese: 540
+[A: #13246@41] Baby rat 13246 is spawn #38 -> collector
+[A: #1@42] SUCCESS: Rat King spawned a Baby Rat at [6, 4] | Remaining cheese: 448
+[A: #13221@42] Baby rat 13221 is spawn #39 -> collector
+[A: #10538@43] Baby rat 10538 is spawn #39 -> collector
+[A: #1@79] SUCCESS: Rat King spawned a Baby Rat at [7, 6] | Remaining cheese: 424
+[A: #11912@80] Baby rat 11912 is spawn #40 -> explorer
+[server]                     uravt (B) wins (round 141)
+
+===== Nofreecheese =====
+[A: #3@1] SUCCESS: Rat King spawned a Baby Rat at [6, 7] | Remaining cheese: 2490
+[A: #3@2] SUCCESS: Rat King spawned a Baby Rat at [7, 7] | Remaining cheese: 2478
+[A: #12588@2] Baby rat 12588 is spawn #2 -> explorer
+[A: #3@3] SUCCESS: Rat King spawned a Baby Rat at [9, 7] | Remaining cheese: 2466
+[A: #12588@3] Round 3 | BYTECODE OVERFLOW (BABY_RAT #12588): started r2 -> ended r3 | turn=1 | phase=mine budget defer | navPhase=not called
+[A: #13249@3] Baby rat 13249 is spawn #3 -> explorer
+[A: #3@4] SUCCESS: Rat King spawned a Baby Rat at [9, 5] | Remaining cheese: 2454
+[A: #13249@4] Round 4 | BYTECODE OVERFLOW (BABY_RAT #13249): started r3 -> ended r4 | turn=1 | phase=mine exploration | navPhase=not called
+[A: #10094@4] Baby rat 10094 is spawn #4 -> fighter (collects when no cat)
+[A: #3@5] SUCCESS: Rat King spawned a Baby Rat at [7, 7] | Remaining cheese: 2432
+[A: #11686@5] Baby rat 11686 is spawn #5 -> fighter (collects when no cat)
+[A: #3@6] SUCCESS: Rat King spawned a Baby Rat at [7, 6] | Remaining cheese: 2410
+[A: #10300@6] Baby rat 10300 is spawn #6 -> king hunter
+[A: #3@7] SUCCESS: Rat King spawned a Baby Rat at [9, 6] | Remaining cheese: 2388
+[A: #12588@7] Round 7 | BYTECODE OVERFLOW (BABY_RAT #12588): started r6 -> ended r7 | turn=4 | phase=mine budget defer | navPhase=not called
+[A: #13615@7] Baby rat 13615 is spawn #7 -> king hunter
+[A: #3@8] SUCCESS: Rat King spawned a Baby Rat at [7, 6] | Remaining cheese: 2366
+[A: #13249@8] Round 8 | BYTECODE OVERFLOW (BABY_RAT #13249): started r7 -> ended r8 | turn=4 | phase=upgrade site scan | navPhase=not called
+[A: #12732@8] Baby rat 12732 is spawn #8 -> king hunter
+[A: #3@9] SUCCESS: Rat King spawned a Baby Rat at [9, 6] | Remaining cheese: 2334
+[A: #13269@9] Baby rat 13269 is spawn #9 -> king hunter
+[A: #3@10] SUCCESS: Rat King spawned a Baby Rat at [8, 5] | Remaining cheese: 2302
+[A: #13159@10] Baby rat 13159 is spawn #10 -> king hunter
+[A: #3@11] SUCCESS: Rat King spawned a Baby Rat at [10, 5] | Remaining cheese: 2270
+[A: #13074@11] Baby rat 13074 is spawn #11 -> king hunter
+[A: #3@12] SUCCESS: Rat King spawned a Baby Rat at [8, 5] | Remaining cheese: 2238
+[A: #10463@12] Baby rat 10463 is spawn #12 -> king hunter
+[A: #3@13] SUCCESS: Rat King spawned a Baby Rat at [10, 5] | Remaining cheese: 2196
+[A: #11489@13] Baby rat 11489 is spawn #13 -> king hunter
+[A: #3@14] SUCCESS: Rat King spawned a Baby Rat at [11, 5] | Remaining cheese: 2154
+[A: #12568@14] Baby rat 12568 is spawn #14 -> collector
+[A: #3@15] SUCCESS: Rat King spawned a Baby Rat at [9, 5] | Remaining cheese: 2112
+[A: #11222@15] Baby rat 11222 is spawn #15 -> collector
+[A: #3@16] SUCCESS: Rat King spawned a Baby Rat at [11, 5] | Remaining cheese: 2070
+[A: #10405@16] Baby rat 10405 is spawn #16 -> collector
+[A: #3@17] SUCCESS: Rat King spawned a Baby Rat at [9, 5] | Remaining cheese: 2018
+[A: #12465@17] Baby rat 12465 is spawn #17 -> collector
+[A: #3@18] SUCCESS: Rat King spawned a Baby Rat at [10, 5] | Remaining cheese: 1966
+[A: #12030@18] Baby rat 12030 is spawn #18 -> collector
+[A: #3@19] SUCCESS: Rat King spawned a Baby Rat at [12, 5] | Remaining cheese: 1914
+[A: #12736@19] Baby rat 12736 is spawn #19 -> collector
+[A: #3@20] SUCCESS: Rat King spawned a Baby Rat at [10, 5] | Remaining cheese: 1857
+[A: #11952@20] Baby rat 11952 is spawn #20 -> collector
+[A: #3@21] SUCCESS: Rat King spawned a Baby Rat at [12, 5] | Remaining cheese: 1795
+[A: #13923@21] Baby rat 13923 is spawn #21 -> collector
+[A: #3@22] SUCCESS: Rat King spawned a Baby Rat at [11, 5] | Remaining cheese: 1728
+[A: #14000@22] Baby rat 14000 is spawn #22 -> collector
+[A: #3@23] SUCCESS: Rat King spawned a Baby Rat at [13, 5] | Remaining cheese: 1661
+[A: #13391@23] Baby rat 13391 is spawn #23 -> collector
+[A: #3@24] SUCCESS: Rat King spawned a Baby Rat at [11, 5] | Remaining cheese: 1599
+[A: #11550@24] Baby rat 11550 is spawn #24 -> collector
+[A: #3@25] SUCCESS: Rat King spawned a Baby Rat at [13, 5] | Remaining cheese: 1522
+[A: #12991@25] Baby rat 12991 is spawn #25 -> collector
+[A: #3@26] SUCCESS: Rat King spawned a Baby Rat at [12, 5] | Remaining cheese: 1450
+[A: #13433@26] Baby rat 13433 is spawn #26 -> collector
+[A: #3@27] SUCCESS: Rat King spawned a Baby Rat at [14, 5] | Remaining cheese: 1378
+[A: #13737@27] Baby rat 13737 is spawn #27 -> collector
+[A: #3@28] SUCCESS: Rat King spawned a Baby Rat at [12, 5] | Remaining cheese: 1306
+[A: #12504@28] Baby rat 12504 is spawn #28 -> collector
+[A: #3@29] SUCCESS: Rat King spawned a Baby Rat at [14, 5] | Remaining cheese: 1224
+[A: #12705@29] Baby rat 12705 is spawn #29 -> collector
+[A: #3@30] SUCCESS: Rat King spawned a Baby Rat at [13, 5] | Remaining cheese: 1137
+[A: #12247@30] Baby rat 12247 is spawn #30 -> collector
+[A: #3@31] SUCCESS: Rat King spawned a Baby Rat at [15, 5] | Remaining cheese: 1055
+[A: #14025@31] Baby rat 14025 is spawn #31 -> collector
+[A: #3@32] SUCCESS: Rat King spawned a Baby Rat at [13, 5] | Remaining cheese: 968
+[A: #13953@32] Baby rat 13953 is spawn #32 -> collector
+[A: #3@33] SUCCESS: Rat King spawned a Baby Rat at [15, 5] | Remaining cheese: 876
+[A: #12233@33] Baby rat 12233 is spawn #33 -> collector
+[A: #3@34] SUCCESS: Rat King spawned a Baby Rat at [14, 5] | Remaining cheese: 784
+[A: #11556@34] Baby rat 11556 is spawn #34 -> collector
+[A: #3@35] SUCCESS: Rat King spawned a Baby Rat at [16, 5] | Remaining cheese: 692
+[A: #10552@35] Baby rat 10552 is spawn #35 -> collector
+[A: #3@36] SUCCESS: Rat King spawned a Baby Rat at [14, 5] | Remaining cheese: 600
+[A: #12430@36] Baby rat 12430 is spawn #36 -> collector
+[A: #3@37] SUCCESS: Rat King spawned a Baby Rat at [16, 5] | Remaining cheese: 498
+[A: #10438@37] Baby rat 10438 is spawn #37 -> collector
+[A: #13971@38] Baby rat 13971 is spawn #37 -> collector
+[A: #3@112] SUCCESS: Rat King spawned a Baby Rat at [15, 9] | Remaining cheese: 303
+[A: #3@113] SUCCESS: Rat King spawned a Baby Rat at [16, 7] | Remaining cheese: 291
+[A: #10496@113] Baby rat 10496 is spawn #39 -> collector
+[A: #10497@114] Baby rat 10497 is spawn #39 -> collector
+[server]                     uravt (B) wins (round 120)
+
+===== TheHeist =====
+[A: #3@1] SUCCESS: Rat King spawned a Baby Rat at [4, 6] | Remaining cheese: 2490
+[A: #3@2] SUCCESS: Rat King spawned a Baby Rat at [5, 6] | Remaining cheese: 2478
+[A: #12301@2] Baby rat 12301 is spawn #2 -> explorer
+[A: #3@3] SUCCESS: Rat King spawned a Baby Rat at [7, 6] | Remaining cheese: 2466
+[A: #12853@3] Baby rat 12853 is spawn #3 -> explorer
+[A: #3@4] SUCCESS: Rat King spawned a Baby Rat at [7, 4] | Remaining cheese: 2454
+[A: #12204@4] Baby rat 12204 is spawn #4 -> fighter (collects when no cat)
+[A: #3@5] SUCCESS: Rat King spawned a Baby Rat at [5, 6] | Remaining cheese: 2432
+[A: #13469@5] Baby rat 13469 is spawn #5 -> fighter (collects when no cat)
+[A: #3@6] SUCCESS: Rat King spawned a Baby Rat at [5, 5] | Remaining cheese: 2410
+[A: #13541@6] Baby rat 13541 is spawn #6 -> king hunter
+[A: #3@7] SUCCESS: Rat King spawned a Baby Rat at [7, 5] | Remaining cheese: 2388
+[A: #11255@7] Baby rat 11255 is spawn #7 -> king hunter
+[A: #3@8] SUCCESS: Rat King spawned a Baby Rat at [5, 5] | Remaining cheese: 2361
+[A: #12427@8] Baby rat 12427 is spawn #8 -> king hunter
+[A: #3@9] SUCCESS: Rat King spawned a Baby Rat at [7, 5] | Remaining cheese: 2329
+[A: #10971@9] Baby rat 10971 is spawn #9 -> king hunter
+[A: #3@10] SUCCESS: Rat King spawned a Baby Rat at [6, 4] | Remaining cheese: 2292
+[A: #13618@10] Baby rat 13618 is spawn #10 -> king hunter
+[A: #3@11] SUCCESS: Rat King spawned a Baby Rat at [8, 4] | Remaining cheese: 2250
+[A: #11656@11] Baby rat 11656 is spawn #11 -> king hunter
+[A: #3@12] SUCCESS: Rat King spawned a Baby Rat at [6, 4] | Remaining cheese: 2213
+[A: #13045@12] Baby rat 13045 is spawn #12 -> king hunter
+[A: #3@13] SUCCESS: Rat King spawned a Baby Rat at [8, 4] | Remaining cheese: 2151
+[A: #10986@13] Baby rat 10986 is spawn #13 -> king hunter
+[A: #3@14] SUCCESS: Rat King spawned a Baby Rat at [7, 4] | Remaining cheese: 2104
+[A: #11368@14] Baby rat 11368 is spawn #14 -> collector
+[A: #3@15] SUCCESS: Rat King spawned a Baby Rat at [9, 4] | Remaining cheese: 2047
+[A: #11458@15] Baby rat 11458 is spawn #15 -> collector
+[A: #3@16] SUCCESS: Rat King spawned a Baby Rat at [7, 4] | Remaining cheese: 1995
+[A: #13266@16] Baby rat 13266 is spawn #16 -> collector
+[A: #3@17] SUCCESS: Rat King spawned a Baby Rat at [9, 4] | Remaining cheese: 1938
+[A: #10823@17] Baby rat 10823 is spawn #17 -> collector
+[A: #3@18] SUCCESS: Rat King spawned a Baby Rat at [6, 4] | Remaining cheese: 1871
+[A: #11819@18] Baby rat 11819 is spawn #18 -> collector
+[A: #3@19] SUCCESS: Rat King spawned a Baby Rat at [8, 4] | Remaining cheese: 1809
+[A: #12178@19] Baby rat 12178 is spawn #19 -> collector
+[A: #3@20] SUCCESS: Rat King spawned a Baby Rat at [6, 4] | Remaining cheese: 1747
+[A: #12853@20] Round 20 | BYTECODE OVERFLOW (BABY_RAT #12853): started r19 -> ended r20 | turn=17 | phase=upgrade site scan | navPhase=not called
+[A: #13817@20] Baby rat 13817 is spawn #20 -> collector
+[A: #3@21] SUCCESS: Rat King spawned a Baby Rat at [8, 4] | Remaining cheese: 1670
+[A: #10095@21] Baby rat 10095 is spawn #21 -> collector
+[A: #3@22] SUCCESS: Rat King spawned a Baby Rat at [7, 3] | Remaining cheese: 1598
+[A: #10248@22] Baby rat 10248 is spawn #22 -> collector
+[A: #3@23] SUCCESS: Rat King spawned a Baby Rat at [9, 3] | Remaining cheese: 1536
+[A: #12912@23] Baby rat 12912 is spawn #23 -> collector
+[A: #3@24] SUCCESS: Rat King spawned a Baby Rat at [7, 3] | Remaining cheese: 1469
+[A: #13232@24] Baby rat 13232 is spawn #24 -> collector
+[A: #3@25] SUCCESS: Rat King spawned a Baby Rat at [9, 3] | Remaining cheese: 1392
+[A: #11614@25] Baby rat 11614 is spawn #25 -> collector
+[A: #3@26] SUCCESS: Rat King spawned a Baby Rat at [6, 3] | Remaining cheese: 1310
+[A: #11531@26] Baby rat 11531 is spawn #26 -> collector
+[A: #3@27] SUCCESS: Rat King spawned a Baby Rat at [8, 3] | Remaining cheese: 1233
+[A: #12400@27] Baby rat 12400 is spawn #27 -> collector
+[A: #3@28] SUCCESS: Rat King spawned a Baby Rat at [6, 3] | Remaining cheese: 1151
+[A: #10718@28] Baby rat 10718 is spawn #28 -> collector
+[A: #3@29] SUCCESS: Rat King spawned a Baby Rat at [8, 3] | Remaining cheese: 1064
+[A: #12818@29] Baby rat 12818 is spawn #29 -> collector
+[A: #3@30] SUCCESS: Rat King spawned a Baby Rat at [5, 3] | Remaining cheese: 982
+[A: #12257@30] Baby rat 12257 is spawn #30 -> collector
+[A: #3@31] SUCCESS: Rat King spawned a Baby Rat at [7, 3] | Remaining cheese: 895
+[A: #12298@31] Baby rat 12298 is spawn #31 -> collector
+[A: #3@32] SUCCESS: Rat King spawned a Baby Rat at [5, 3] | Remaining cheese: 813
+[A: #13060@32] Baby rat 13060 is spawn #32 -> collector
+[A: #3@33] SUCCESS: Rat King spawned a Baby Rat at [7, 3] | Remaining cheese: 716
+[A: #11715@33] Baby rat 11715 is spawn #33 -> collector
+[A: #3@34] SUCCESS: Rat King spawned a Baby Rat at [4, 3] | Remaining cheese: 619
+[A: #13912@34] Baby rat 13912 is spawn #34 -> collector
+[A: #3@35] SUCCESS: Rat King spawned a Baby Rat at [6, 3] | Remaining cheese: 512
+[A: #11821@35] Baby rat 11821 is spawn #35 -> collector
+[A: #3@36] SUCCESS: Rat King spawned a Baby Rat at [4, 3] | Remaining cheese: 415
+[A: #13080@36] Baby rat 13080 is spawn #36 -> collector
+[A: #13813@37] Baby rat 13813 is spawn #36 -> collector
+[A: #12301@188] Round 188 | BYTECODE OVERFLOW (BABY_RAT #12301): started r187 -> ended r188 | turn=186 | phase=mine budget defer | navPhase=not called
+[A: #12301@192] Round 192 | BYTECODE OVERFLOW (BABY_RAT #12301): started r191 -> ended r192 | turn=189 | phase=upgrade site scan | navPhase=not called
+[A: #12853@354] Round 354 | BYTECODE OVERFLOW (BABY_RAT #12853): started r353 -> ended r354 | turn=350 | phase=upgrade site scan | navPhase=not called
+[server]                     uravt (B) wins (round 498)
+
+===== ZeroDay =====
+[A: #1@1] SUCCESS: Rat King spawned a Baby Rat at [4, 32] | Remaining cheese: 2490
+[A: #1@2] SUCCESS: Rat King spawned a Baby Rat at [5, 31] | Remaining cheese: 2478
+[A: #12746@2] Baby rat 12746 is spawn #2 -> explorer
+[A: #1@3] SUCCESS: Rat King spawned a Baby Rat at [7, 31] | Remaining cheese: 2466
+[A: #11865@3] Baby rat 11865 is spawn #3 -> explorer
+[A: #1@4] SUCCESS: Rat King spawned a Baby Rat at [7, 29] | Remaining cheese: 2454
+[A: #13044@4] Baby rat 13044 is spawn #4 -> fighter (collects when no cat)
+[A: #1@5] SUCCESS: Rat King spawned a Baby Rat at [5, 31] | Remaining cheese: 2432
+[A: #10021@5] Baby rat 10021 is spawn #5 -> fighter (collects when no cat)
+[A: #1@6] SUCCESS: Rat King spawned a Baby Rat at [5, 30] | Remaining cheese: 2410
+[A: #10132@6] Baby rat 10132 is spawn #6 -> king hunter
+[A: #1@7] SUCCESS: Rat King spawned a Baby Rat at [7, 30] | Remaining cheese: 2388
+[A: #10086@7] Baby rat 10086 is spawn #7 -> king hunter
+[A: #1@8] SUCCESS: Rat King spawned a Baby Rat at [5, 30] | Remaining cheese: 2366
+[A: #10530@8] Baby rat 10530 is spawn #8 -> king hunter
+[A: #1@9] SUCCESS: Rat King spawned a Baby Rat at [7, 30] | Remaining cheese: 2334
+[A: #12419@9] Baby rat 12419 is spawn #9 -> king hunter
+[A: #1@10] SUCCESS: Rat King spawned a Baby Rat at [4, 30] | Remaining cheese: 2302
+[A: #11305@10] Baby rat 11305 is spawn #10 -> king hunter
+[A: #1@11] SUCCESS: Rat King spawned a Baby Rat at [6, 30] | Remaining cheese: 2270
+[A: #13702@11] Baby rat 13702 is spawn #11 -> king hunter
+[A: #1@12] SUCCESS: Rat King spawned a Baby Rat at [4, 30] | Remaining cheese: 2238
+[A: #12720@12] Baby rat 12720 is spawn #12 -> king hunter
+[A: #1@13] SUCCESS: Rat King spawned a Baby Rat at [6, 30] | Remaining cheese: 2196
+[A: #11399@13] Baby rat 11399 is spawn #13 -> king hunter
+[A: #1@14] SUCCESS: Rat King spawned a Baby Rat at [3, 30] | Remaining cheese: 2154
+[A: #11943@14] Baby rat 11943 is spawn #14 -> collector
+[A: #1@15] SUCCESS: Rat King spawned a Baby Rat at [5, 30] | Remaining cheese: 2112
+[A: #11883@15] Baby rat 11883 is spawn #15 -> collector
+[A: #1@16] SUCCESS: Rat King spawned a Baby Rat at [3, 30] | Remaining cheese: 2070
+[A: #11984@16] Baby rat 11984 is spawn #16 -> collector
+[A: #1@17] SUCCESS: Rat King spawned a Baby Rat at [5, 30] | Remaining cheese: 2013
+[A: #10793@17] Baby rat 10793 is spawn #17 -> collector
+[A: #1@18] SUCCESS: Rat King spawned a Baby Rat at [4, 30] | Remaining cheese: 1961
+[A: #12232@18] Baby rat 12232 is spawn #18 -> collector
+[A: #1@19] SUCCESS: Rat King spawned a Baby Rat at [6, 30] | Remaining cheese: 1909
+[A: #10655@19] Baby rat 10655 is spawn #19 -> collector
+[A: #1@20] SUCCESS: Rat King spawned a Baby Rat at [4, 30] | Remaining cheese: 1857
+[A: #10807@20] Baby rat 10807 is spawn #20 -> collector
+[A: #1@21] SUCCESS: Rat King spawned a Baby Rat at [6, 30] | Remaining cheese: 1795
+[A: #12185@21] Baby rat 12185 is spawn #21 -> collector
+[A: #1@22] SUCCESS: Rat King spawned a Baby Rat at [7, 28] | Remaining cheese: 1728
+[A: #11314@22] Baby rat 11314 is spawn #22 -> collector
+[A: #1@23] SUCCESS: Rat King spawned a Baby Rat at [5, 30] | Remaining cheese: 1666
+[A: #12746@23] Round 23 | BYTECODE OVERFLOW (BABY_RAT #12746): started r22 -> ended r23 | turn=21 | phase=mine exploration | navPhase=not called
+[A: #11256@23] Baby rat 11256 is spawn #23 -> collector
+[A: #1@24] SUCCESS: Rat King spawned a Baby Rat at [7, 28] | Remaining cheese: 1594
+[A: #10400@24] Baby rat 10400 is spawn #24 -> collector
+[A: #1@25] SUCCESS: Rat King spawned a Baby Rat at [5, 30] | Remaining cheese: 1522
+[A: #14094@25] Baby rat 14094 is spawn #25 -> collector
+[A: #1@26] SUCCESS: Rat King spawned a Baby Rat at [4, 30] | Remaining cheese: 1450
+[A: #13848@26] Baby rat 13848 is spawn #26 -> collector
+[A: #1@27] SUCCESS: Rat King spawned a Baby Rat at [6, 30] | Remaining cheese: 1373
+[A: #11246@27] Baby rat 11246 is spawn #27 -> collector
+[A: #1@28] SUCCESS: Rat King spawned a Baby Rat at [4, 30] | Remaining cheese: 1301
+[A: #13578@28] Baby rat 13578 is spawn #28 -> collector
+[A: #1@29] SUCCESS: Rat King spawned a Baby Rat at [6, 30] | Remaining cheese: 1214
+[A: #13230@29] Baby rat 13230 is spawn #29 -> collector
+[A: #1@30] SUCCESS: Rat King spawned a Baby Rat at [3, 30] | Remaining cheese: 1132
+[A: #12896@30] Baby rat 12896 is spawn #30 -> collector
+[A: #1@31] SUCCESS: Rat King spawned a Baby Rat at [5, 30] | Remaining cheese: 1050
+[A: #10521@31] Baby rat 10521 is spawn #31 -> collector
+[A: #1@32] SUCCESS: Rat King spawned a Baby Rat at [3, 30] | Remaining cheese: 968
+[A: #12216@32] Baby rat 12216 is spawn #32 -> collector
+[A: #1@33] SUCCESS: Rat King spawned a Baby Rat at [5, 30] | Remaining cheese: 871
+[A: #12295@33] Baby rat 12295 is spawn #33 -> collector
+[A: #1@34] SUCCESS: Rat King spawned a Baby Rat at [4, 30] | Remaining cheese: 779
+[A: #11288@34] Baby rat 11288 is spawn #34 -> collector
+[A: #1@35] SUCCESS: Rat King spawned a Baby Rat at [6, 28] | Remaining cheese: 682
+[A: #12746@35] Round 35 | BYTECODE OVERFLOW (BABY_RAT #12746): started r34 -> ended r35 | turn=32 | phase=mine exploration | navPhase=not called
+[A: #10052@35] Baby rat 10052 is spawn #35 -> collector
+[A: #1@36] SUCCESS: Rat King spawned a Baby Rat at [4, 30] | Remaining cheese: 590
+[A: #12820@36] Baby rat 12820 is spawn #36 -> collector
+[A: #1@37] SUCCESS: Rat King spawned a Baby Rat at [6, 28] | Remaining cheese: 493
+[A: #12614@37] Baby rat 12614 is spawn #37 -> collector
+[A: #1@38] SUCCESS: Rat King spawned a Baby Rat at [4, 30] | Remaining cheese: 401
+[A: #10022@38] Baby rat 10022 is spawn #38 -> collector
+[A: #13170@39] Baby rat 13170 is spawn #38 -> collector
+[A: #12746@75] Round 75 | BYTECODE OVERFLOW (BABY_RAT #12746): started r74 -> ended r75 | turn=71 | phase=mine exploration | navPhase=not called
+[server]                     uravt (B) wins (round 303)
+
+===== arrows =====
+[A: #1@1] SUCCESS: Rat King spawned a Baby Rat at [2, 4] | Remaining cheese: 2490
+[A: #1@2] SUCCESS: Rat King spawned a Baby Rat at [3, 4] | Remaining cheese: 2478
+[A: #13544@2] Baby rat 13544 is spawn #2 -> explorer
+[A: #1@3] SUCCESS: Rat King spawned a Baby Rat at [5, 4] | Remaining cheese: 2466
+[A: #13544@3] Round 3 | BYTECODE OVERFLOW (BABY_RAT #13544): started r2 -> ended r3 | turn=1 | phase=mine exploration | navPhase=not called
+[A: #11487@3] Baby rat 11487 is spawn #3 -> explorer
+[A: #1@4] SUCCESS: Rat King spawned a Baby Rat at [5, 2] | Remaining cheese: 2454
+[A: #12441@4] Baby rat 12441 is spawn #4 -> fighter (collects when no cat)
+[A: #1@5] SUCCESS: Rat King spawned a Baby Rat at [3, 4] | Remaining cheese: 2432
+[A: #11584@5] Baby rat 11584 is spawn #5 -> fighter (collects when no cat)
+[A: #1@6] SUCCESS: Rat King spawned a Baby Rat at [3, 3] | Remaining cheese: 2410
+[A: #13585@6] Baby rat 13585 is spawn #6 -> king hunter
+[A: #1@7] SUCCESS: Rat King spawned a Baby Rat at [5, 3] | Remaining cheese: 2388
+[A: #12849@7] Baby rat 12849 is spawn #7 -> king hunter
+[A: #1@8] SUCCESS: Rat King spawned a Baby Rat at [3, 3] | Remaining cheese: 2366
+[A: #13718@8] Baby rat 13718 is spawn #8 -> king hunter
+[A: #1@9] SUCCESS: Rat King spawned a Baby Rat at [5, 3] | Remaining cheese: 2334
+[A: #10468@9] Baby rat 10468 is spawn #9 -> king hunter
+[A: #1@10] SUCCESS: Rat King spawned a Baby Rat at [2, 3] | Remaining cheese: 2302
+[A: #12347@10] Baby rat 12347 is spawn #10 -> king hunter
+[A: #1@11] SUCCESS: Rat King spawned a Baby Rat at [4, 3] | Remaining cheese: 2270
+[A: #13544@11] Round 11 | BYTECODE OVERFLOW (BABY_RAT #13544): started r10 -> ended r11 | turn=8 | phase=mine exploration | navPhase=not called
+[A: #11304@11] Baby rat 11304 is spawn #11 -> king hunter
+[A: #1@12] SUCCESS: Rat King spawned a Baby Rat at [2, 3] | Remaining cheese: 2238
+[A: #11487@12] Round 12 | BYTECODE OVERFLOW (BABY_RAT #11487): started r11 -> ended r12 | turn=9 | phase=upgrade site scan | navPhase=not called
+[A: #12162@12] Baby rat 12162 is spawn #12 -> king hunter
+[A: #1@13] SUCCESS: Rat King spawned a Baby Rat at [4, 3] | Remaining cheese: 2196
+[A: #13146@13] Baby rat 13146 is spawn #13 -> king hunter
+[A: #1@14] SUCCESS: Rat King spawned a Baby Rat at [1, 3] | Remaining cheese: 2154
+[A: #10010@14] Baby rat 10010 is spawn #14 -> collector
+[A: #1@15] SUCCESS: Rat King spawned a Baby Rat at [3, 3] | Remaining cheese: 2112
+[A: #12321@15] Baby rat 12321 is spawn #15 -> collector
+[A: #1@16] SUCCESS: Rat King spawned a Baby Rat at [1, 3] | Remaining cheese: 2070
+[A: #10074@16] Baby rat 10074 is spawn #16 -> collector
+[A: #1@17] SUCCESS: Rat King spawned a Baby Rat at [3, 3] | Remaining cheese: 2018
+[A: #13510@17] Baby rat 13510 is spawn #17 -> collector
+[A: #1@18] SUCCESS: Rat King spawned a Baby Rat at [2, 3] | Remaining cheese: 1966
+[A: #12826@18] Baby rat 12826 is spawn #18 -> collector
+[A: #1@19] SUCCESS: Rat King spawned a Baby Rat at [4, 3] | Remaining cheese: 1914
+[A: #13900@19] Baby rat 13900 is spawn #19 -> collector
+[A: #1@20] SUCCESS: Rat King spawned a Baby Rat at [2, 3] | Remaining cheese: 1862
+[A: #10528@20] Baby rat 10528 is spawn #20 -> collector
+[A: #1@21] SUCCESS: Rat King spawned a Baby Rat at [4, 3] | Remaining cheese: 1820
+[A: #11529@21] Baby rat 11529 is spawn #21 -> collector
+[A: #1@22] SUCCESS: Rat King spawned a Baby Rat at [3, 3] | Remaining cheese: 1758
+[A: #13580@22] Baby rat 13580 is spawn #22 -> collector
+[A: #1@23] SUCCESS: Rat King spawned a Baby Rat at [5, 1] | Remaining cheese: 1696
+[A: #11848@23] Baby rat 11848 is spawn #23 -> collector
+[A: #1@24] SUCCESS: Rat King spawned a Baby Rat at [3, 3] | Remaining cheese: 1634
+[A: #13361@24] Baby rat 13361 is spawn #24 -> collector
+[A: #1@25] SUCCESS: Rat King spawned a Baby Rat at [5, 3] | Remaining cheese: 1562
+[A: #10301@25] Baby rat 10301 is spawn #25 -> collector
+[A: #1@26] SUCCESS: Rat King spawned a Baby Rat at [2, 3] | Remaining cheese: 1490
+[A: #11194@26] Baby rat 11194 is spawn #26 -> collector
+[A: #1@27] SUCCESS: Rat King spawned a Baby Rat at [4, 3] | Remaining cheese: 1418
+[A: #14074@27] Baby rat 14074 is spawn #27 -> collector
+[A: #1@28] SUCCESS: Rat King spawned a Baby Rat at [2, 3] | Remaining cheese: 1346
+[A: #11951@28] Baby rat 11951 is spawn #28 -> collector
+[A: #1@29] SUCCESS: Rat King spawned a Baby Rat at [4, 3] | Remaining cheese: 1274
+[A: #11615@29] Baby rat 11615 is spawn #29 -> collector
+[A: #1@30] SUCCESS: Rat King spawned a Baby Rat at [1, 3] | Remaining cheese: 1192
+[A: #13917@30] Baby rat 13917 is spawn #30 -> collector
+[A: #1@31] SUCCESS: Rat King spawned a Baby Rat at [3, 3] | Remaining cheese: 1110
+[A: #12872@31] Baby rat 12872 is spawn #31 -> collector
+[A: #1@32] SUCCESS: Rat King spawned a Baby Rat at [1, 3] | Remaining cheese: 1028
+[A: #12119@32] Baby rat 12119 is spawn #32 -> collector
+[A: #1@33] SUCCESS: Rat King spawned a Baby Rat at [3, 3] | Remaining cheese: 946
+[A: #11254@33] Baby rat 11254 is spawn #33 -> collector
+[A: #1@34] SUCCESS: Rat King spawned a Baby Rat at [2, 3] | Remaining cheese: 854
+[A: #11317@34] Baby rat 11317 is spawn #34 -> collector
+[A: #1@35] SUCCESS: Rat King spawned a Baby Rat at [4, 3] | Remaining cheese: 762
+[A: #10598@35] Baby rat 10598 is spawn #35 -> collector
+[A: #1@36] SUCCESS: Rat King spawned a Baby Rat at [2, 3] | Remaining cheese: 670
+[A: #14070@36] Baby rat 14070 is spawn #36 -> collector
+[A: #1@37] SUCCESS: Rat King spawned a Baby Rat at [4, 3] | Remaining cheese: 578
+[A: #13354@37] Baby rat 13354 is spawn #37 -> collector
+[A: #1@38] SUCCESS: Rat King spawned a Baby Rat at [3, 3] | Remaining cheese: 486
+[A: #12160@38] Baby rat 12160 is spawn #38 -> collector
+[A: #13682@39] Baby rat 13682 is spawn #38 -> collector
+[A: #1@41] SUCCESS: Rat King spawned a Baby Rat at [3, 3] | Remaining cheese: 400
+[A: #12280@42] Baby rat 12280 is spawn #39 -> collector
+[A: #1@76] SUCCESS: Rat King spawned a Baby Rat at [1, 1] | Remaining cheese: 320
+[A: #12456@77] Baby rat 12456 is spawn #40 -> explorer
+[server]                     uravt (B) wins (round 84)
+
+===== averyfineline =====
+[A: #1@1] SUCCESS: Rat King spawned a Baby Rat at [2, 4] | Remaining cheese: 2490
+[A: #1@2] SUCCESS: Rat King spawned a Baby Rat at [3, 4] | Remaining cheese: 2478
+[A: #12887@2] Baby rat 12887 is spawn #2 -> explorer
+[A: #1@3] SUCCESS: Rat King spawned a Baby Rat at [5, 4] | Remaining cheese: 2466
+[A: #12887@3] Round 3 | BYTECODE OVERFLOW (BABY_RAT #12887): started r2 -> ended r3 | turn=1 | phase=mine budget defer | navPhase=not called
+[A: #13485@3] Baby rat 13485 is spawn #3 -> explorer
+[A: #1@4] SUCCESS: Rat King spawned a Baby Rat at [5, 2] | Remaining cheese: 2454
+[A: #13485@4] Round 4 | BYTECODE OVERFLOW (BABY_RAT #13485): started r3 -> ended r4 | turn=1 | phase=mine exploration | navPhase=not called
+[A: #11221@4] Baby rat 11221 is spawn #4 -> fighter (collects when no cat)
+[A: #1@5] SUCCESS: Rat King spawned a Baby Rat at [3, 4] | Remaining cheese: 2432
+[A: #10086@5] Baby rat 10086 is spawn #5 -> fighter (collects when no cat)
+[A: #1@6] SUCCESS: Rat King spawned a Baby Rat at [3, 3] | Remaining cheese: 2410
+[A: #11586@6] Baby rat 11586 is spawn #6 -> king hunter
+[A: #1@7] SUCCESS: Rat King spawned a Baby Rat at [5, 3] | Remaining cheese: 2388
+[A: #13496@7] Baby rat 13496 is spawn #7 -> king hunter
+[A: #1@8] SUCCESS: Rat King spawned a Baby Rat at [3, 3] | Remaining cheese: 2361
+[A: #12786@8] Baby rat 12786 is spawn #8 -> king hunter
+[A: #1@9] SUCCESS: Rat King spawned a Baby Rat at [5, 3] | Remaining cheese: 2319
+[A: #12891@9] Baby rat 12891 is spawn #9 -> king hunter
+[A: #1@10] SUCCESS: Rat King spawned a Baby Rat at [2, 3] | Remaining cheese: 2287
+[A: #10844@10] Baby rat 10844 is spawn #10 -> king hunter
+[A: #1@11] SUCCESS: Rat King spawned a Baby Rat at [4, 3] | Remaining cheese: 2250
+[A: #12887@11] Round 11 | BYTECODE OVERFLOW (BABY_RAT #12887): started r10 -> ended r11 | turn=8 | phase=mine exploration | navPhase=crowd fallback
+[A: #10169@11] Baby rat 10169 is spawn #11 -> king hunter
+[A: #1@12] SUCCESS: Rat King spawned a Baby Rat at [2, 3] | Remaining cheese: 2218
+[A: #13485@12] Round 12 | BYTECODE OVERFLOW (BABY_RAT #13485): started r11 -> ended r12 | turn=8 | phase=upgrade site scan | navPhase=not called
+[A: #11517@12] Baby rat 11517 is spawn #12 -> king hunter
+[A: #1@13] SUCCESS: Rat King spawned a Baby Rat at [4, 3] | Remaining cheese: 2166
+[A: #14081@13] Baby rat 14081 is spawn #13 -> king hunter
+[A: #1@14] SUCCESS: Rat King spawned a Baby Rat at [1, 3] | Remaining cheese: 2114
+[A: #13428@14] Baby rat 13428 is spawn #14 -> collector
+[A: #1@15] SUCCESS: Rat King spawned a Baby Rat at [3, 3] | Remaining cheese: 2062
+[A: #10050@15] Baby rat 10050 is spawn #15 -> collector
+[A: #1@16] SUCCESS: Rat King spawned a Baby Rat at [1, 3] | Remaining cheese: 2015
+[A: #12800@16] Baby rat 12800 is spawn #16 -> collector
+[A: #1@17] SUCCESS: Rat King spawned a Baby Rat at [3, 3] | Remaining cheese: 1963
+[A: #13355@17] Baby rat 13355 is spawn #17 -> collector
+[A: #1@18] SUCCESS: Rat King spawned a Baby Rat at [2, 3] | Remaining cheese: 1906
+[A: #13287@18] Baby rat 13287 is spawn #18 -> collector
+[A: #1@19] SUCCESS: Rat King spawned a Baby Rat at [4, 3] | Remaining cheese: 1854
+[A: #11885@19] Baby rat 11885 is spawn #19 -> collector
+[A: #1@20] SUCCESS: Rat King spawned a Baby Rat at [2, 3] | Remaining cheese: 1802
+[A: #11726@20] Baby rat 11726 is spawn #20 -> collector
+[A: #1@21] SUCCESS: Rat King spawned a Baby Rat at [4, 3] | Remaining cheese: 1720
+[A: #12742@21] Baby rat 12742 is spawn #21 -> collector
+[A: #1@22] SUCCESS: Rat King spawned a Baby Rat at [3, 3] | Remaining cheese: 1658
+[A: #14007@22] Baby rat 14007 is spawn #22 -> collector
+[A: #1@23] SUCCESS: Rat King spawned a Baby Rat at [5, 3] | Remaining cheese: 1596
+[A: #11866@23] Baby rat 11866 is spawn #23 -> collector
+[A: #1@24] SUCCESS: Rat King spawned a Baby Rat at [3, 3] | Remaining cheese: 1534
+[A: #10067@24] Baby rat 10067 is spawn #24 -> collector
+[A: #1@25] SUCCESS: Rat King spawned a Baby Rat at [5, 3] | Remaining cheese: 1467
+[A: #11332@25] Baby rat 11332 is spawn #25 -> collector
+[A: #1@26] SUCCESS: Rat King spawned a Baby Rat at [6, 3] | Remaining cheese: 1400
+[A: #13474@26] Baby rat 13474 is spawn #26 -> collector
+[A: #1@27] SUCCESS: Rat King spawned a Baby Rat at [4, 3] | Remaining cheese: 1338
+[A: #10278@27] Baby rat 10278 is spawn #27 -> collector
+[A: #1@28] SUCCESS: Rat King spawned a Baby Rat at [6, 3] | Remaining cheese: 1266
+[A: #11464@28] Baby rat 11464 is spawn #28 -> collector
+[A: #1@29] SUCCESS: Rat King spawned a Baby Rat at [4, 3] | Remaining cheese: 1184
+[A: #11962@29] Baby rat 11962 is spawn #29 -> collector
+[A: #1@30] SUCCESS: Rat King spawned a Baby Rat at [5, 3] | Remaining cheese: 1112
+[A: #10412@30] Baby rat 10412 is spawn #30 -> collector
+[A: #1@31] SUCCESS: Rat King spawned a Baby Rat at [7, 3] | Remaining cheese: 1040
+[A: #12671@31] Baby rat 12671 is spawn #31 -> collector
+[A: #1@32] SUCCESS: Rat King spawned a Baby Rat at [5, 3] | Remaining cheese: 968
+[A: #11853@32] Baby rat 11853 is spawn #32 -> collector
+[A: #1@33] SUCCESS: Rat King spawned a Baby Rat at [7, 3] | Remaining cheese: 891
+[A: #11078@33] Baby rat 11078 is spawn #33 -> collector
+[A: #1@34] SUCCESS: Rat King spawned a Baby Rat at [4, 1] | Remaining cheese: 819
+[A: #10046@34] Baby rat 10046 is spawn #34 -> collector
+[A: #1@35] SUCCESS: Rat King spawned a Baby Rat at [6, 3] | Remaining cheese: 737
+[A: #13865@35] Baby rat 13865 is spawn #35 -> collector
+[A: #1@36] SUCCESS: Rat King spawned a Baby Rat at [4, 1] | Remaining cheese: 650
+[A: #12330@36] Baby rat 12330 is spawn #36 -> collector
+[A: #1@37] SUCCESS: Rat King spawned a Baby Rat at [4, 3] | Remaining cheese: 558
+[A: #11224@37] Baby rat 11224 is spawn #37 -> collector
+[A: #1@38] SUCCESS: Rat King spawned a Baby Rat at [6, 3] | Remaining cheese: 471
+[A: #12624@38] Baby rat 12624 is spawn #38 -> collector
+[A: #13940@39] Baby rat 13940 is spawn #38 -> collector
+[A: #1@63] SUCCESS: Rat King spawned a Baby Rat at [6, 0] | Remaining cheese: 366
+[A: #1@64] SUCCESS: Rat King spawned a Baby Rat at [7, 2] | Remaining cheese: 344
+[A: #14057@64] Baby rat 14057 is spawn #40 -> collector
+[A: #1@65] SUCCESS: Rat King spawned a Baby Rat at [3, 0] | Remaining cheese: 322
+[A: #13511@65] Baby rat 13511 is spawn #41 -> collector
+[A: #1@66] SUCCESS: Rat King spawned a Baby Rat at [7, 2] | Remaining cheese: 300
+[A: #14050@66] Baby rat 14050 is spawn #42 -> collector
+[A: #1@67] SUCCESS: Rat King spawned a Baby Rat at [5, 0] | Remaining cheese: 278
+[A: #12608@67] Baby rat 12608 is spawn #43 -> collector
+[A: #1@68] SUCCESS: Rat King spawned a Baby Rat at [6, 0] | Remaining cheese: 256
+[A: #10730@68] Baby rat 10730 is spawn #44 -> collector
+[A: #13300@69] Baby rat 13300 is spawn #44 -> collector
+[server]                     uravt (B) wins (round 71)
+Finished 12/01/2026 08:40:45

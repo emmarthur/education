@@ -1,0 +1,29 @@
+head	1.1;
+access;
+symbols;
+locks
+	emmanart:1.1; strict;
+comment	@ * @;
+
+
+1.1
+date	2025.10.28.01.54.51;	author emmanart;	state Exp;
+branches;
+next	;
+
+
+desc
+@none
+@
+
+
+1.1
+log
+@lazy-checkin
+@
+text
+@typedef unsigned int   uint;
+typedef unsigned short ushort;
+typedef unsigned char  uchar;
+typedef uint pde_t;
+@

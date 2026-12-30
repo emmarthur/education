@@ -1,0 +1,197 @@
+Please read this entire assignment, every word, before you start working on the code. There might be 
+some things in here that make it easier to complete. This is an individual assignment. 
+This lab consists of multiple parts. Submit a single gzipped tar file to Canvas. The single gzipped tar 
+file should contain the all source files (C source [*.c and *.h] and the Makefile). Do yourself a 
+favor, write your Makefile first and keep it up to date. 
+I have broken the C programming deliverable of this lab into 3 parts.  
+1. Part 0 is the Makefile, because you should do that first.  
+2. Part 1 is the psush, but has only a single command on the command 
+line. It does not have a pipeline of commands. This part does support 
+redirection of both stdin and stdout on the command line. 
+3. Part 2 is psush completed. It supports a command line that may have 
+many commands connected by pipes. It also supports redirection of 
+stdin and stdout. In a pipeline command, only the initial (leftmost) command can have stdin 
+redirected and only the last (rightmost) can have stdout redirected.
+
+Part 0 – The Makefile 
+You must have a single Makefile that compiles your program. If you do not have a Makefile that 
+builds your shell, it will put a major dent in your grade for the assignment (think zero). Be sure your 
+code does not generate any errors or warnings when compiled. Hunt down and fix all warnings in your 
+code. I will deduct 20% for each warning your code produces when compiled. Do not adorn your calls to 
+gcc with any –std=… options. 
+You must use the following gcc command line options in your Makefile when compiling your code 
+(make your life easier, use variables). -g -Wall -Wshadow -Wunreachable-code -Wredundant-decls  -Wmissing-declarations -Wold-style-definition -Wmissing-prototypes  -Wdeclaration-after-statement -Wno-return-local-addr  -Wuninitialized -Wextra -Wunused -Werror 
+Your Makefile must include the following targets: 
+• all – should build all out-of-date programs and prerequisites. 
+• clean – clean up the compiled files and editor chaff. 
+• psush – linking the program, rebuilding the psush.o file, if necessary  
+• psush.o – build the psush.c file, if necessary 
+• if your psush is built from multiple C files, you’ll need to have additional targets to support the 
+additional C files.
+
+Part 1 – psush – Single command 
+You will be creating your own UNIX shell. You’ve heard about bash, csh, sh, tcsh, zsh, and others. 
+Now you will write psush. It will not be as capable as the other shells, but it will be yours to improve. 
+Your shell, psush (and it must be called that), will process 2 different classes of commands: built-in 
+commands and external commands. The built-in commands are shown in the table below. The built-in 
+commands will always appear on the command line without any other commands and without any form 
+of pipe or redirection.
+
+Built-in commands          | Action
+---------------------------|----------------------------------------
+bye                        | The bye built-in command will exit psush. If the user types a Control-D at 
+                           | the command line (as the first character on the line), the result will be the same 
+                           | as the bye built-in command.
+---------------------------|----------------------------------------
+cd                         | The cd built-in has two forms. One form identifies a target directory, and the 
+                           | other does not. If no target directory is given, it changes to the user's home 
+                           | directory, similar to other shells.
+---------------------------|----------------------------------------
+cd <dir>                   | If a target directory is given, it changes the current working directory of the 
+                           | shell to the specified target directory.
+---------------------------|----------------------------------------
+cwd                        | Prints the current working directory of the shell. Users can refer to the man 
+                           | page for pwd for guidance. The psush version of cwd does not take any command-line 
+                           | options. The output from the psush built-in command cwd must exactly follow this 
+                           | form: cwd: /u/rchaney
+---------------------------|----------------------------------------
+history                    | Displays the last 15 commands entered by the user, numbered. The most recent 
+                           | command should have the highest value and appear at the bottom of the list. This 
+                           | command should behave like the bash history command, but only show the last 15 
+                           | commands. Hint: Consider using memmove() to help with this.
+---------------------------|----------------------------------------
+echo                       | Displays back to the user the value that follows the echo command. It works 
+                           | similarly to how the man page for echo describes, but it explicitly states that it 
+                           | does not expand any variables in the output; it simply echoes back the text.
+
+The external commands are all of the other commands available in Linux (cat, emacs, ls, wc, …). The 
+external commands should be able to use their normal set of command line options and arguments. You 
+need to fork() and one of the exec() functions in your shell for the external commands to work. 
+The prompt presented to the user of your shell must look like the following: 
+    PSUsh current-working-directory 
+    user-name@system-name #  
+where “user-name” is the Linux account name of the person running your psush. The “current
+working-directory” is the name of the directory the process is current “in.” Every process has a 
+current working directory. The “system-name” is the fully qualified domain name of the system on 
+which the psush is running. 
+For example, when I am running your psush, the prompt I should see is: 
+ PSUsh /u/rchaney/Classes/cs532/Labs/Lab4 
+rchaney@babbage.cs.pdx.edu # 
+When you run your psush, it will show your login name, not mine. Consider looking in the environment 
+variables for something that contains that log name of the current user. For the current working 
+directory, the getcwd() function should help (I remember this as “get country/western dancing.”). For 
+the fully qualified domain name of the system, consider something like gethostname().
+
+In addition, you should only show the prompt if stdout is connected to a terminal device (a tty 
+device). You might consider the isatty() function. If stdout is not connected to a terminal, no 
+prompt should be displayed (not a tty device). An example when your psush is not connected to a 
+terminal is when its output is redirected into a file, such as “ ./psush > outfile.txt ” This allows 
+the output from your psush shell to be captured in a file without the prompt following each command 
+line. Your standard shell operates the same way. 
+By default, when you type a Control-C while running your shell, it will kill your shell. You need to 
+change this. Have your shell forward the Control-C to the currently running process. When you reap a 
+child process, determine if a child process terminated as the result of a signal. If the child has terminated 
+as a result of receiving a SIGINT signal, print “child process killed <pid>” to the terminal, 
+where <pid> is the pid of the killed process. Your PSUsh shell should not terminate when a Control-C is 
+pressed. If there is not a running process, you can simply ignore the signal. 
+Because your psush will run for many commands over its lifetime, you need to make sure it has zero 
+memory leaks. Run and test your shell thoroughly using valgrind to identify and eliminate all 
+memory leaks before submitting the assignment. 
+
+Your Stage 1 requirements are: 
+1. The program must be named psush. 
+2. Have the correct prompt and only show the prompt it stdout is connected to a tty device. 
+3. Handle a Control-C correctly, as described above. 
+4. Properly handle all the built-in commands, shown in Table 1. The built-in commands do not have 
+redirection. 
+5. External commands will consist of one single command with any number of (correct) command line 
+options and arguments, with optional redirection of either stdin or stdout. For example: 
+• ls –l –aFg –r  
+• df –hm 
+• who -H 
+6. External commands must allow for redirection of either or both of stdin and/or stdout. The 
+characters < and > will always appear with one or more spaces around them. For example: 
+• ls –l > file1.txt 
+• who –H > file2.txt  
+• wc < file1.txt  
+• wc < file1.txt > file2.txt 
+I will not give commands such as these: 
+• ls –l >file1.txt 
+• who –H>file2.txt 
+• wc<file1.txt
+• wc<file1.txt>file2.txt
+7. Handle any Control-C signal delivered to the shell. A Control-C should not kill the shell. Rather, it 
+should forward the Control-C to the currently running command. If no command is running, ignore 
+the signal. 
+8. No memory leaks. Expect a 20% deduction for any memory leaks. 
+9. No zombies. No orphans. Expect a 20% deduction for any zombie or orphan processes. 
+10. Good programming style. 
+11. You must have a Makefile (see Part 2 of this stage) which will build your psush. 
+12. Do not use the system() function in your code. Use of the system() function will result in a 
+zero for this assignment.
+
+NOTE: Special note: I know there is a web site out there called “Write a Shell in C.” It is a crappy web 
+site. You can do better. I do not like how it implements commands. I discourage you from leaning on 
+that code to complete this project. I’ve seen students use that web site and have it add weeks to their 
+development time and not be able to reuse it in the second half of the shell assignment.
+
+Note 
+In my Lab4 directory, there are some source files that you might find helpful: cmd_parse.c, 
+cmd_parse.h, and psush_example.c. They will chop up the 
+command you issue within your program into a nice convenient linked 
+list. It has some other handy things built into the code as well. One 
+thing the code does not do is deallocate the memory for the linked lists. 
+That is a task left to the user. You are welcome to use the code as you 
+may find helpful. Spending some time getting to understand the code 
+will probably help, a LOT.  
+I really urge you to try running the psush_example with the -v 
+option and then enter a few commands. It will give you some really good ideas about how it works. 
+There is also a file called psush_TestCommands1.txt that contains several examples of valid 
+command lines to test your psush program. Here are a couple examples: 
+• ls -la -F -tBh -r -S 
+• who -H 
+• who -HT > file1.txt 
+• wc -l < file1.txt 
+• wc -c < file1.txt > file2.txt 
+
+Part 2 – psush – Pipeline commands
+In this portion assignment (Part 2), you will be enhancing your existing UNIX/Linux shell, psush. 
+Part 2 requirements: 
+1. The program must be named psush. 
+Fall 2025 
+Page 4 of 5 
+R. Jesse Chaney 
+CS 532 Op Sys Fundamentals 
+Lab 4  
+2. All the capabilities, requirements, and function of the Part 1 portion of the assignment. 
+3. External commands can be given as a pipeline. For example: 
+ls | wc 
+ls -la -F | wc –l 
+ps -elf | grep kworker 
+4. Pipelined commands can be of any length. 
+ps -elf | grep rchaney | tr r j 
+Notice the pipe characters, 
+the vertical bar. 
+ps -elf | grep rchaney | tr r j | awk '{printf("%s\n",$3);}' > file1.txt 
+5. Redirection of stdin is only valid for the initial (leftmost) command in a pipeline. 
+5.1. E.g.: wc < file1 | wc -l 
+6. Redirection of stdout is only valid in the last (rightmost) 
+command for a pipeline. 
+6.1. E.g.: ls -l | wc > file1 
+7. There will always be at least 1 whitespace character on each side 
+of a pipe on the user’s command line (as shown in the examples 
+above). 
+8. You will not be placing any child process as a background 
+processing command (no use of the & on a command line). 
+9. No memory leaks. Expect a 20% deduction for any memory leaks. 
+10. You must not have any orphans or zombie processes. Expect a 
+20% deduction for any zombie or orphan processes. 
+11. Do not use the system() function in your code. Use of the system() function will result in a zero 
+for this assignment. 
+In the lab directory (Lab4), you can find a list of commands to test to see how your improved psush 
+performs. It is called psush_TestCommands2.txt.
+
+Final note 
+The labs in this course are intended to give you basic skills. In later labs, we will 
+assume that you have mastered the skills introduced in earlier labs. If you don’t 
+understand, ask questions.

@@ -1,0 +1,19 @@
+Make sure you submit what you have by 11:59pm Wednesday! This can be either a group project (no more than 3 people) or individual. If it is done as a group project, have only one member of the group submit it and include all group member names.
+
+Now that you are an EXPERIENCED bash script developer, you are ready for this!
+
+Create a bash shell script called count_args.bash that will have an exit value base on the number command line arguments for the script. If there are 0 command line arguments, the exit value should be 1. If there is 1 command line argument, the exit value should be 2. If there are exactly 2 command line arguments, the exit value should be 0. Any other number of command line arguments should cause an exit value of 3.
+Create a bash script (called primes.bash) that must use the factor command and outputs the prime numbers from 2 to the upper bound. The default upper bound is 100. If a value is given on the command line, that becomes the upper bound. The script from #1 might be helpful here.
+Example command lines:
+
+primes.bash # generates all the prime numbers from 2 to 100
+
+primes.bash 1000 # generates all the prime numbers from 2 to 1000
+
+Yes, you must use the factor command.
+
+I enjoyed this enough to write it 5+ different ways. The last (best) takes fewer than 10 lines of bash. It generates the prime numbers to 50-million in about 12 seconds up to 100-million in about 30 seconds. I also have a parallel bash one! It generates prime numbers up to 100-million in about 10 seconds with 10 processes and up to 500-million on 20 processes in about 42 seconds.
+
+Implemented as suggested above, your script should take about 1 second for primes up to 100 and 10 seconds for primes up to 1000. It should be fewer than 25 lines of bash.
+
+Look at the output from the factor command with command line arguments of 3 4 5 6 7 8 9 10 and 11. How many columns are printed by factor when the value given is prime or not prime? Could you find a way to use your count_args.bash script to help with the primes.bash script?

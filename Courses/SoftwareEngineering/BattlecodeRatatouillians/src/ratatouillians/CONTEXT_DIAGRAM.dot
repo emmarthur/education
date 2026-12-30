@@ -1,0 +1,81 @@
+digraph RatatouilliansContext {
+  rankdir=LR;
+  bgcolor="white";
+  pad="0.4";
+  nodesep="0.5";
+  ranksep="1.3";
+  compound=true;
+  fontname="Segoe UI";
+  fontsize="14";
+
+  node [
+    shape=box,
+    style="rounded,filled",
+    fontname="Segoe UI",
+    fontsize="13",
+    color="#0f172a",
+    penwidth=2,
+    margin="0.18,0.12"
+  ];
+
+  edge [
+    color="#0f172a",
+    penwidth=2.8,
+    arrowsize=1.15,
+    fontname="Segoe UI",
+    fontsize="12",
+    fontcolor="#0f172a"
+  ];
+
+  subgraph cluster_bot {
+    label=<<b>Ratatouillians bot (our code, one copy per robot)</b>>;
+    labeljust="l";
+    style="dashed,rounded";
+    color="#0f172a";
+    penwidth=2.2;
+    margin="18";
+
+    King [
+      fillcolor="#93c5fd",
+      label=<<b>Rat kings</b><br align="left"/>RobotPlayer.runRatKing<br align="left"/>spawn, bite, trap, write shared array<br align="left"/>>
+    ];
+    Rats [
+      fillcolor="#bfdbfe",
+      label=<<b>Baby rats</b><br align="left"/>BabyRat.run<br align="left"/>collect, explore, fight, form kings<br align="left"/>>
+    ];
+  }
+
+  Engine [
+    fillcolor="#e2e8f0",
+    label=<<b>Battlecode engine</b><br align="left"/>RobotController API<br align="left"/>runs one turn per robot per round<br align="left"/>bytecode limit per turn<br align="left"/>>
+  ];
+  Comms [
+    fillcolor="#e2e8f0",
+    label=<<b>Shared array and squeaks</b><br align="left"/>64 slots, written by kings<br align="left"/>squeaks heard nearby<br align="left"/>>
+  ];
+  Map [
+    fillcolor="#f8fafc",
+    label=<<b>Map</b><br align="left"/>cheese mines, walls, dirt<br align="left"/>symmetric, symmetry unknown<br align="left"/>>
+  ];
+  Cats [
+    fillcolor="#f8fafc",
+    label=<<b>Cats</b><br align="left"/>neutral, attack any rat<br align="left"/>>
+  ];
+  Enemy [
+    fillcolor="#f8fafc",
+    label=<<b>Enemy team</b><br align="left"/>rats and rat king<br align="left"/>>
+  ];
+
+  { rank=same; Engine; Comms; }
+  { rank=same; Map; Cats; Enemy; }
+
+  Engine -> Rats [label="turns, sensing, bytecodes", lhead=cluster_bot];
+  Engine -> King [label="move, bite, dig, place traps", dir=back, lhead=cluster_bot];
+  Comms -> King [label="positions, mines, focus target", dir=back];
+  Comms -> Rats [label="read every turn"];
+  Comms -> Rats [label="squeak mines and cats", style=dashed, dir=back];
+  Rats -> Map [label="collect cheese, dig dirt"];
+  Rats -> Cats [label="bite, trap, avoid"];
+  King -> Enemy [label="bite, trap"];
+  Rats -> Enemy [label="fight, throw, hunt king"];
+}

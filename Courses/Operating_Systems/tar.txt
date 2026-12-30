@@ -1,0 +1,3 @@
+cd Lab5
+tar -czf ../lab5_files.tar.gz *
+cd ..

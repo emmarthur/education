@@ -1,0 +1,73 @@
+REVISION CONTROL CHECKPOINTS
+=============================
+
+Based on hw6_instructions.txt lines 134-186
+
+CHECKPOINT 1: After creating Makefile
+--------------------------------------
+Location: Line 148
+Action: "Check your Makefile into revision control."
+Status: [ ] TODO
+Notes: Makefile should have all required targets (all, vargon, vargon.o, clean, ci, co)
+       Should include LOCAL_INCLUDES and LOCAL_LIBS for argon2
+
+CHECKPOINT 2: After command-line parsing
+----------------------------------------
+Location: Line 154
+Action: "Check your code into revision control."
+Status: [ ] TODO
+Notes: After completely finishing parsing command line with getopt()
+       Should handle all options: -H, -P, -o, -t, -v, -h, -n
+       Should validate required options (-H and -P)
+
+CHECKPOINT 3: After single-threaded argon2_verify
+-------------------------------------------------
+Location: Line 161
+Action: "Check your code into revision control."
+Status: [ ] TODO
+Notes: After wrestling with the use of argon2_verify() function
+       Should have working single-threaded password cracking
+       Output order may differ from instructor's - that's okay
+
+CHECKPOINT 4: After starting multi-threading
+---------------------------------------------
+Location: Line 166
+Action: "Check your code into revision control."
+Status: [ ] TODO
+Notes: After starting to work toward multi-threading
+       Should have thought about shared resources
+       Should have pthread structures in place
+
+CHECKPOINT 5: After completing multi-threading
+---------------------------------------------
+Location: Line 181
+Action: "Check your code into revision control."
+Status: [ ] TODO
+Notes: After completing multi-threaded portion
+       Should have dynamic load balancing
+       Should output cracked passwords immediately
+       Should track hashes processed by each thread
+       Should output thread statistics to stderr
+
+CHECKPOINT 6: After freeing memory
+-----------------------------------
+Location: Line 183
+Action: "Check your code into revision control."
+Status: [ ] TODO
+Notes: After freeing any memory allocated from the heap
+       Should have no memory leaks
+
+CHECKPOINT 7: After cleaning warnings
+--------------------------------------
+Location: Line 185
+Action: "Check your code into revision control."
+Status: [ ] TODO
+Notes: After cleaning up any compiler warnings
+       Code should compile with -Werror without warnings
+
+FINAL STEP
+----------
+Location: Line 186
+Action: "Submit your code into Canvas. Celebrate"
+Status: [ ] TODO
+

@@ -1,0 +1,58 @@
+Below is a raw plan on how you may proceed. You will be using the FIRST FIT algorithm for 
+identifying blocks to reuse. This plan is basic and not required, but it is pretty much how I 
+worked through the project. There seems to be a repeating theme in these steps. I can’t quite 
+place my finger on it. 
+1. Copy the vikalloc.c, vikalloc.h, vikalloc_dump.c, main.c, and 
+Makefile form the Lab1 directory on linux. Initiate revision control. I recommend 
+you make a symbolic link to the vikalloc_test.bash file. 
+Fall 2025 
+Page 3 of 5 
+R. Jesse Chaney 
+CS 532 Op Sys Fundamentals 
+Lab 1  
+2. When vikalloc() is called, just call sbrk() for the new space (make sure it is a 
+correct multiple of the min_sbrk_size varible) . Place that new block of memory 
+into your data structures to manage the space. Don’t worry about the other calls for 
+now. Check your code into revision control. 
+3. Make sure vikalloc_reset() works and deallocates all space you previously 
+allocated using sbrk(). This will probably be a lot easier than you think. Consider 
+doing a little brk() dancing for this. A static variable within your vikalloc.c file 
+could make this really easy (think low water mark). Make sure you also reset any other 
+heap map pointers to NULL. At this point, a few of the very early tests should work. 
+Check your code into revision control. 
+4. When vikfree() is called, indicate the block as free/unused in your data structures. 
+This should be really easy. At this point, a couple more tests. Check your code into 
+revision control. 
+5. Now that we can allocate blocks to have in the heap map (from vikalloc()) and can 
+free blocks in that list (using vikfree()), we want to be able to reuse some of those 
+existing free blocks if another call to vikalloc() would fit within a free block.  
+a. In vikalloc(), as you loop through the list of blocks, check to see if a block is 
+indicated as free.  
+b. If the block is free, does it have sufficient capacity to hold the requested size.  
+c. If the block is free AND has sufficient capacity, indicate it as not-free, by setting 
+the size data member to the size parameter and return it.  
+d. Check your code into revision control. 
+6. When vikalloc() is called, split the first block that is large enough to support the 
+memory requested. There is a slide deck on how to approach doing splits in this 
+assignment. Check your code into revision control. 
+7. Coalesce blocks when adjacent blocks are freed. You must always look for blocks to 
+coalesce when vikfree() is called. You might coalesce 2 or 3 blocks. Check your code 
+into revision control. At this point quite a few of the tests should work. 
+8. Implement vikcalloc(). This is quite simple. Check your code into revision control. 
+9. Implement vikrealloc(). Slightly more involved than vikcalloc(). Check your 
+code into revision control. 
+10. Implement vikstrdup(). This will be pretty easy. Check your code into revision 
+control. 
+11. Make sure all the tests work. Just because a test does not seg-fault does not mean the 
+test produced the correct output. Break out a calculator and make sure things add up. 
+Most computer-based calculators have a “programmer” mode that will allow you to 
+calculate the hex addresses. I know both Mac and Windows have this feature in the 
+Fall 2025 
+Page 4 of 5 
+R. Jesse Chaney 
+CS 532 Op Sys Fundamentals 
+Lab 1  
+calculator. Check your code into revision control. 
+12. Check your code into revision control. Submit your code into Canvas. 
+13. Celebrate. This was my favorite step. Go ahead and check your code into revision 
+control. 

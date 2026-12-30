@@ -1,0 +1,78 @@
+head	1.2;
+access;
+symbols;
+locks
+	emmanart:1.2; strict;
+comment	@# @;
+
+
+1.2
+date	2025.10.06.00.07.21;	author emmanart;	state Exp;
+branches;
+next	1.1;
+
+1.1
+date	2025.10.05.23.31.56;	author emmanart;	state Exp;
+branches;
+next	;
+
+
+desc
+@none
+@
+
+
+1.2
+log
+@lazy-checkin
+@
+text
+@#include "syscall.h"
+#include "traps.h"
+
+#define SYSCALL(name) \
+  .globl name; \
+  name: \
+    movl $SYS_ ## name, %eax; \
+    int $T_SYSCALL; \
+    ret
+
+SYSCALL(fork)
+SYSCALL(exit)
+SYSCALL(wait)
+SYSCALL(pipe)
+SYSCALL(read)
+SYSCALL(write)
+SYSCALL(close)
+SYSCALL(kill)
+SYSCALL(exec)
+SYSCALL(open)
+SYSCALL(mknod)
+SYSCALL(unlink)
+SYSCALL(fstat)
+SYSCALL(link)
+SYSCALL(mkdir)
+SYSCALL(chdir)
+SYSCALL(dup)
+SYSCALL(getpid)
+SYSCALL(sbrk)
+SYSCALL(sleep)
+SYSCALL(uptime)
+
+#ifdef GETPPID
+SYSCALL(getppid)
+#endif //GETPPID
+
+#ifdef PSX
+SYSCALL(psx)
+#endif //PSX
+@
+
+
+1.1
+log
+@lazy-checkin
+@
+text
+@d36 4
+@

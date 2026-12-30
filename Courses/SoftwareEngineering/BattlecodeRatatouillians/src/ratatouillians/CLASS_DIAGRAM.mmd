@@ -1,0 +1,59 @@
+%%{init: {
+  "theme": "base",
+  "themeVariables": {
+    "primaryColor": "#dbeafe",
+    "primaryTextColor": "#0f172a",
+    "primaryBorderColor": "#0f172a",
+    "lineColor": "#0f172a",
+    "secondaryColor": "#f8fafc",
+    "tertiaryColor": "#e2e8f0",
+    "edgeLabelBackground": "#ffffff",
+    "fontFamily": "Segoe UI, Arial, sans-serif",
+    "fontSize": "15px"
+  },
+  "flowchart": {
+    "curve": "basis",
+    "nodeSpacing": 55,
+    "rankSpacing": 70,
+    "padding": 16,
+    "htmlLabels": true,
+    "useMaxWidth": false
+  }
+}}%%
+flowchart LR
+  classDef entry fill:#bfdbfe,stroke:#0f172a,stroke-width:2px,color:#0f172a
+  classDef pack fill:#f1f5f9,stroke:#0f172a,stroke-width:2px,color:#0f172a
+
+  RobotPlayer["RobotPlayer<br/>+run(rc)<br/>+runRatKing(rc, ratKing)"]
+  RatKing["RatKing<br/>+beginTurn()<br/>+spawnBabyRat(rc)<br/>+tryBiteEnemy(rc, target)<br/>+placeRatTrap(rc, loc)<br/>+placeCatTrap(rc, loc)"]
+  BabyRat["BabyRat<br/>+run(rc)<br/>+moveToward(rc, target)"]
+
+  agg_attack["«package» agg_attack<br/>EnemyTracker · AggFight · FightTiles<br/>FightStance · FightBite · FightTrap<br/>FightBudget · CatHunt · KingStand · ArmySpawn"]
+  KingDefence["«packages» KingDefence<br/>ThreatLib · KingDefenseLib · KingGuard<br/>KingSpawnLib · KingShieldLib<br/>KingEvasionLib · KingMotionLib · KingPolicy"]
+  BabyJobs["«packages» BabyJobs<br/>BabyRatCollect · BabyRatExplore · CatAvoid<br/>CatFighter · BabyRatTraps · BabyRatUpgrade<br/>BabyRatHunter · RatThrow · DigDirt"]
+
+  starvation_fix["«package» starvation_fix<br/>UpkeepBudget · SpawnCap<br/>KingCountRule · MineSpotter"]
+  pathfinding["«package» pathfinding<br/>Nav · BugNav · LocalBfs · MapMemory"]
+  team["«package» team<br/>SharedArrayLib · SqueakLib<br/>DirtLib · BotLog"]
+
+  RobotPlayer -->|creates| RatKing
+  RobotPlayer -->|baby rat turns| BabyRat
+  RobotPlayer -->|king turn| KingDefence
+  RobotPlayer -->|king bite and trap| agg_attack
+
+  BabyRat -->|fights first| agg_attack
+  BabyRat -->|then guards the king| KingDefence
+  BabyRat -->|then does its job| BabyJobs
+
+  agg_attack -->|may cheese be spent| starvation_fix
+  KingDefence -->|may a rat or king be added| starvation_fix
+  BabyJobs --> starvation_fix
+  BabyJobs -->|movement| pathfinding
+  agg_attack --> team
+  KingDefence --> team
+  BabyJobs --> team
+
+  class RobotPlayer,RatKing,BabyRat entry
+  class agg_attack,KingDefence,BabyJobs,starvation_fix,pathfinding,team pack
+
+  linkStyle default stroke:#0f172a,stroke-width:2.5px

@@ -1,0 +1,36 @@
+head	1.1;
+access;
+symbols;
+locks
+	emmanart:1.1; strict;
+comment	@ * @;
+
+
+1.1
+date	2025.10.04.18.29.01;	author emmanart;	state Exp;
+branches;
+next	;
+
+
+desc
+@none
+@
+
+
+1.1
+log
+@lazy-checkin
+@
+text
+@#define T_DIR  1   // Directory
+#define T_FILE 2   // File
+#define T_DEV  3   // Device
+
+struct stat {
+  short type;  // Type of file
+  int dev;     // File system's disk device
+  uint ino;    // Inode number
+  short nlink; // Number of links to file
+  uint size;   // Size of file in bytes
+};
+@

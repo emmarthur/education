@@ -1,0 +1,138 @@
+digraph Ratatouillians {
+  rankdir=LR;
+  bgcolor="white";
+  pad="0.4";
+  nodesep="0.55";
+  ranksep="1.1";
+  fontname="Segoe UI";
+  fontsize="14";
+
+  node [
+    shape=box,
+    style="rounded,filled",
+    fontname="Segoe UI",
+    fontsize="13",
+    color="#0f172a",
+    penwidth=2,
+    margin="0.18,0.12"
+  ];
+
+  edge [
+    color="#0f172a",
+    penwidth=2.8,
+    arrowsize=1.15,
+    fontname="Segoe UI",
+    fontsize="12",
+    fontcolor="#0f172a",
+    labeldistance="2.2"
+  ];
+
+  RobotPlayer [
+    fillcolor="#93c5fd",
+    label=<
+      <b>RobotPlayer</b><br align="left"/>
+      +run(rc)<br align="left"/>
+      +runRatKing(rc, ratKing)<br align="left"/>
+    >
+  ];
+
+  RatKing [
+    fillcolor="#bfdbfe",
+    label=<
+      <b>RatKing</b><br align="left"/>
+      +beginTurn()<br align="left"/>
+      +spawnBabyRat(rc)<br align="left"/>
+      +tryBiteEnemy(rc, target)<br align="left"/>
+      +placeRatTrap(rc, loc)<br align="left"/>
+      +placeCatTrap(rc, loc)<br align="left"/>
+    >
+  ];
+
+  BabyRat [
+    fillcolor="#bfdbfe",
+    label=<
+      <b>BabyRat</b><br align="left"/>
+      +run(rc)<br align="left"/>
+      +moveToward(rc, target)<br align="left"/>
+    >
+  ];
+
+  agg_attack [
+    fillcolor="#e2e8f0",
+    label=<
+      <b>&lt;&lt;package&gt;&gt; agg_attack</b><br align="left"/>
+      EnemyTracker · AggFight · FightTiles<br align="left"/>
+      FightStance · FightBite · FightTrap<br align="left"/>
+      FightBudget · CatHunt · KingStand · ArmySpawn<br align="left"/>
+    >
+  ];
+
+  KingDefence [
+    fillcolor="#e2e8f0",
+    label=<
+      <b>&lt;&lt;packages&gt;&gt; KingDefence</b><br align="left"/>
+      ThreatLib · KingDefenseLib · KingGuard<br align="left"/>
+      KingSpawnLib · KingShieldLib<br align="left"/>
+      KingEvasionLib · KingMotionLib · KingPolicy<br align="left"/>
+    >
+  ];
+
+  BabyJobs [
+    fillcolor="#e2e8f0",
+    label=<
+      <b>&lt;&lt;packages&gt;&gt; BabyJobs</b><br align="left"/>
+      BabyRatCollect · BabyRatExplore · CatAvoid<br align="left"/>
+      CatFighter · BabyRatTraps · BabyRatUpgrade<br align="left"/>
+      BabyRatHunter · RatThrow · DigDirt<br align="left"/>
+    >
+  ];
+
+  starvation_fix [
+    fillcolor="#f8fafc",
+    label=<
+      <b>&lt;&lt;package&gt;&gt; starvation_fix</b><br align="left"/>
+      UpkeepBudget · SpawnCap<br align="left"/>
+      KingCountRule · MineSpotter<br align="left"/>
+    >
+  ];
+
+  pathfinding [
+    fillcolor="#f8fafc",
+    label=<
+      <b>&lt;&lt;package&gt;&gt; pathfinding</b><br align="left"/>
+      Nav · BugNav<br align="left"/>
+      LocalBfs · MapMemory<br align="left"/>
+    >
+  ];
+
+  team [
+    fillcolor="#f8fafc",
+    label=<
+      <b>&lt;&lt;package&gt;&gt; team</b><br align="left"/>
+      SharedArrayLib · SqueakLib<br align="left"/>
+      DirtLib · BotLog<br align="left"/>
+    >
+  ];
+
+  { rank=same; RobotPlayer; }
+  { rank=same; RatKing; BabyRat; }
+  { rank=same; agg_attack; KingDefence; BabyJobs; }
+  { rank=same; starvation_fix; pathfinding; team; }
+
+  RobotPlayer -> RatKing [label="creates"];
+  RobotPlayer -> BabyRat [label="baby rat turns"];
+  RobotPlayer -> KingDefence [label="king turn"];
+  RobotPlayer -> agg_attack [label="king bite and trap"];
+
+  BabyRat -> agg_attack [label="fights first"];
+  BabyRat -> KingDefence [label="then guards the king"];
+  BabyRat -> BabyJobs [label="then does its job"];
+
+  agg_attack -> starvation_fix [label="may cheese be spent"];
+  KingDefence -> starvation_fix [label="may a rat or king be added"];
+  BabyJobs -> starvation_fix;
+  BabyJobs -> pathfinding [label="movement"];
+  agg_attack -> team;
+  KingDefence -> team;
+  BabyJobs -> team;
+}

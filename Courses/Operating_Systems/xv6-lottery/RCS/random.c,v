@@ -1,0 +1,66 @@
+head	1.2;
+access;
+symbols;
+locks
+	emmanart:1.2; strict;
+comment	@ * @;
+
+
+1.2
+date	2025.11.01.04.42.42;	author emmanart;	state Exp;
+branches;
+next	1.1;
+
+1.1
+date	2025.11.01.02.56.17;	author emmanart;	state Exp;
+branches;
+next	;
+
+
+desc
+@none
+@
+
+
+1.2
+log
+@lazy-checkin
+@
+text
+@// I created this random command for Part 5
+// It demonstrates the rand() and srand() functions I implemented
+#include "types.h"
+#include "stat.h"
+#include "user.h"
+
+int main(int argc, char *argv[])
+{
+    // I check if user provided a seed value for Part 5
+    // If they did, I seed the random number generator with it
+    if (argc > 1) {
+        srand(atoi(argv[1]));
+    }
+    // I loop 10 times and print random numbers
+    // If I use the same seed, I'll get the same sequence (pseudo-random!)
+    for (int i = 0; i < 10; i++) {
+        printf(1, "Random number is: %d\n",  rand());
+    }
+    exit();
+    return 0;
+}@
+
+
+1.1
+log
+@lazy-checkin
+@
+text
+@d1 2
+d9 2
+a10 4
+    // If argc > 1, seed with argv[1]
+    // Loop 10 times
+    // Print random numbers
+    // exit()
+d14 2
+@

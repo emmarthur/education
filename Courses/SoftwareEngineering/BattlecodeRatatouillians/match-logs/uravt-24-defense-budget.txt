@@ -1,0 +1,1043 @@
+Started 11/29/2026 18:44:04 | king defense + KingTurnBudget
+
+===== thunderdome =====
+[A: #12045@4] Round 4 | BYTECODE OVERFLOW (BABY_RAT #12045): started r3 -> ended r4 | turn=1 | phase=mine exploration | navPhase=not called
+[A: #1@5] Round 5 | King BC breakdown: total=14309 (T1=601, preT5=2194, T5=171, T4/tail=11079, nearby=4, mapInfos=81)
+[A: #1@5] Round 5 | King peak bytecodes: 15413/20000
+[A: #13696@7] Round 7 | BYTECODE OVERFLOW (BABY_RAT #13696): started r6 -> ended r7 | turn=5 | phase=upgrade site scan | navPhase=not called
+[A: #12045@8] Round 8 | BYTECODE OVERFLOW (BABY_RAT #12045): started r7 -> ended r8 | turn=4 | phase=mine exploration | navPhase=not called
+[A: #1@15] Round 15 | King BC breakdown: total=16412 (T1=1668, preT5=3368, T5=171, T4/tail=10487, nearby=9, mapInfos=81)
+[A: #1@15] Round 15 | King peak bytecodes: 17844/20000
+[A: #1@19] Round 19 | King BC breakdown: total=12032 (T1=1715, preT5=3144, T5=174, T4/tail=6735, nearby=11, mapInfos=81)
+[A: #1@23] Round 23 | King BC breakdown: total=16939 (T1=1682, preT5=978, T5=171, T4/tail=13844, nearby=10, mapInfos=81)
+[A: #1@23] Round 23 | King peak bytecodes: 18450/20000
+[server]                     uravt (B) wins (round 24)
+BUILD SUCCESSFUL in 22s
+
+===== tiny =====
+[A: #11849@11] Round 11 | BYTECODE OVERFLOW (BABY_RAT #11849): started r10 -> ended r11 | turn=9 | phase=mine exploration | navPhase=post-init fallback
+[A: #5@13] Round 13 | King BC breakdown: total=13916 (T1=829, preT5=5308, T5=171, T4/tail=7312, nearby=7, mapInfos=55)
+[A: #5@13] Round 13 | King peak bytecodes: 15354/20000
+[A: #5@18] Round 18 | King BC breakdown: total=12096 (T1=1084, preT5=2875, T5=171, T4/tail=7702, nearby=11, mapInfos=55)
+[A: #5@19] Round 19 | King BC breakdown: total=18678 (T1=1352, preT5=2991, T5=171, T4/tail=13900, nearby=15, mapInfos=55)
+[A: #5@19] Round 19 | King peak bytecodes: 19376/20000
+[A: #11849@19] Round 19 | BYTECODE OVERFLOW (BABY_RAT #11849): started r18 -> ended r19 | turn=16 | phase=mine exploration | navPhase=not called
+[A: #5@20] Round 20 | King BC breakdown: total=15911 (T1=1280, preT5=2960, T5=171, T4/tail=11236, nearby=14, mapInfos=55)
+[A: #5@21] Round 21 | King BC breakdown: total=17353 (T1=1098, preT5=2845, T5=171, T4/tail=12975, nearby=11, mapInfos=55)
+[A: #5@22] Round 22 | King BC breakdown: total=13650 (T1=1444, preT5=3209, T5=171, T4/tail=8562, nearby=17, mapInfos=55)
+[A: #5@23] Round 23 | King BC breakdown: total=16823 (T1=1166, preT5=8008, T5=171, T4/tail=7214, nearby=13, mapInfos=55)
+[A: #5@24] Round 24 | King BC breakdown: total=14274 (T1=1169, preT5=3053, T5=171, T4/tail=9617, nearby=12, mapInfos=55)
+[A: #5@26] Round 26 | BYTECODE OVERFLOW (RAT_KING #5): started r25 -> ended r26 | turn=25
+[A: #5@27] Round 27 | Spawn blocked | Cheese: 1628 | Spawn cost: 40 | Reserve: 1600
+[A: #5@30] Round 30 | Spawn blocked | Cheese: 1622 | Spawn cost: 40 | Reserve: 1600
+[A: #5@30] Round 30 | King BC breakdown: total=14036 (T1=1141, preT5=1293, T5=10591, T4/tail=747, nearby=11, mapInfos=55)
+[A: #5@32] Round 32 | Spawn blocked | Cheese: 1613 | Spawn cost: 40 | Reserve: 1600
+[A: #5@32] Round 32 | King T5 rat trap at [8, 0] | cheese=1593 | traps=1
+[A: #5@32] Round 32 | King BC breakdown: total=12790 (T1=1121, preT5=1293, T5=9382, T4/tail=730, nearby=11, mapInfos=55)
+[A: #5@34] Round 34 | Spawn blocked | Cheese: 1584 | Spawn cost: 30 | Reserve: 1600
+[A: #5@36] Round 36 | Spawn blocked | Cheese: 1575 | Spawn cost: 30 | Reserve: 1600
+[A: #5@41] Round 41 | King BC breakdown: total=16702 (T1=897, preT5=924, T5=171, T4/tail=14446, nearby=6, mapInfos=54)
+[server]                     uravt (B) wins (round 41)
+BUILD SUCCESSFUL in 19s
+
+===== whereisthecheese =====
+[A: #3@31] Round 31 | King peak bytecodes: 8853/20000
+[A: #3@62] Round 62 | King peak bytecodes: 10908/20000
+[A: #3@96] Round 96 | Spawn blocked | Cheese: 11 | Spawn cost: 50 | Reserve: 1600
+[A: #3@96] Round 96 | King BC breakdown: total=16165 (T1=1212, preT5=1450, T5=4573, T4/tail=8666, nearby=15, mapInfos=72)
+[A: #3@96] Round 96 | King peak bytecodes: 17698/20000
+[A: #3@98] Round 98 | Spawn blocked | Cheese: 7 | Spawn cost: 50 | Reserve: 1600
+[A: #3@99] Round 99 | Spawn blocked | Cheese: 5 | Spawn cost: 50 | Reserve: 1600
+[A: #3@100] Round 100 | Spawn blocked | Cheese: 3 | Spawn cost: 50 | Reserve: 1600
+[A: #3@100] Round 100 | King BC breakdown: total=12541 (T1=1066, preT5=1348, T5=883, T4/tail=8975, nearby=12, mapInfos=79)
+[A: #3@101] Round 101 | Spawn blocked | Cheese: 1 | Spawn cost: 40 | Reserve: 1600
+[A: #3@102] Round 102 | Spawn blocked | Cheese: 1 | Spawn cost: 40 | Reserve: 1600
+[A: #3@103] Round 103 | Spawn blocked | Cheese: 1 | Spawn cost: 40 | Reserve: 1600
+[A: #3@104] Round 104 | Spawn blocked | Cheese: 1 | Spawn cost: 40 | Reserve: 1600
+[A: #3@104] Round 104 | King BC breakdown: total=18918 (T1=1285, preT5=1633, T5=7662, T4/tail=8074, nearby=9, mapInfos=65)
+[A: #3@104] Round 104 | King peak bytecodes: 19777/20000
+[A: #3@105] Round 105 | Spawn blocked | Cheese: 1 | Spawn cost: 30 | Reserve: 1600
+[A: #3@106] Round 106 | Spawn blocked | Cheese: 1 | Spawn cost: 30 | Reserve: 1600
+[A: #3@107] Round 107 | Spawn blocked | Cheese: 1 | Spawn cost: 30 | Reserve: 1600
+[A: #3@108] Round 108 | Spawn blocked | Cheese: 1 | Spawn cost: 30 | Reserve: 1600
+[A: #3@109] Round 109 | Spawn blocked | Cheese: 1 | Spawn cost: 30 | Reserve: 1600
+[A: #3@110] Round 110 | Spawn blocked | Cheese: 1 | Spawn cost: 30 | Reserve: 1600
+[A: #3@111] Round 111 | Spawn blocked | Cheese: 1 | Spawn cost: 30 | Reserve: 1600
+[A: #3@112] Round 112 | Spawn blocked | Cheese: 1 | Spawn cost: 30 | Reserve: 1600
+[A: #3@112] Round 112 | King BC breakdown: total=12274 (T1=1037, preT5=4091, T5=673, T4/tail=6209, nearby=7, mapInfos=49)
+[A: #3@113] Round 113 | Spawn blocked | Cheese: 1 | Spawn cost: 30 | Reserve: 1600
+[A: #3@113] Round 113 | King BC breakdown: total=12438 (T1=1221, preT5=3498, T5=750, T4/tail=6705, nearby=9, mapInfos=49)
+[A: #3@114] Round 114 | Spawn blocked | Cheese: 1 | Spawn cost: 20 | Reserve: 1600
+[A: #3@115] Round 115 | Spawn blocked | Cheese: 1 | Spawn cost: 20 | Reserve: 1600
+[A: #3@115] Round 115 | King BC breakdown: total=16408 (T1=1337, preT5=1193, T5=6268, T4/tail=7346, nearby=8, mapInfos=49)
+[A: #3@116] Round 116 | Spawn blocked | Cheese: 1 | Spawn cost: 20 | Reserve: 1600
+[A: #3@119] Round 119 | Spawn blocked | Cheese: 1 | Spawn cost: 20 | Reserve: 1600
+[A: #3@120] Round 120 | Spawn blocked | Cheese: 1 | Spawn cost: 20 | Reserve: 1600
+[server]                     uravt (B) wins (round 141)
+BUILD SUCCESSFUL in 31s
+
+===== knifefight =====
+[A: #11643@3] Round 3 | BYTECODE OVERFLOW (BABY_RAT #11643): started r2 -> ended r3 | turn=1 | phase=mine exploration | navPhase=not called
+[A: #1@5] Round 5 | King BC breakdown: total=16387 (T1=740, preT5=2708, T5=171, T4/tail=12504, nearby=5, mapInfos=81)
+[A: #1@5] Round 5 | King peak bytecodes: 17705/20000
+[A: #1@9] Round 9 | King BC breakdown: total=15978 (T1=903, preT5=2973, T5=171, T4/tail=11667, nearby=7, mapInfos=81)
+[A: #10966@12] Round 12 | BYTECODE OVERFLOW (BABY_RAT #10966): started r11 -> ended r12 | turn=9 | phase=upgrade site scan | navPhase=not called
+[A: #1@13] Round 13 | King BC breakdown: total=14835 (T1=1311, preT5=3655, T5=174, T4/tail=9431, nearby=14, mapInfos=81)
+[A: #1@17] Round 17 | King BC breakdown: total=15856 (T1=1232, preT5=4394, T5=171, T4/tail=9795, nearby=13, mapInfos=81)
+[A: #11643@19] Round 19 | BYTECODE OVERFLOW (BABY_RAT #11643): started r18 -> ended r19 | turn=16 | phase=mine exploration | navPhase=not called
+[A: #1@21] Round 21 | King BC breakdown: total=15708 (T1=1370, preT5=1205, T5=171, T4/tail=12698, nearby=15, mapInfos=81)
+[A: #1@25] Round 25 | King BC breakdown: total=16913 (T1=1098, preT5=960, T5=171, T4/tail=14420, nearby=10, mapInfos=81)
+[A: #1@25] Round 25 | King peak bytecodes: 18431/20000
+[server]                     uravt (B) wins (round 25)
+BUILD SUCCESSFUL in 26s
+
+===== closeup =====
+[A: #1@1] Round 1 | King peak bytecodes: 9934/20000
+[A: #10515@41] Round 41 | BYTECODE OVERFLOW (BABY_RAT #10515): started r40 -> ended r41 | turn=30 | phase=upgrade site scan | navPhase=not called
+[A: #11077@46] Round 46 | BYTECODE OVERFLOW (BABY_RAT #11077): started r45 -> ended r46 | turn=33 | phase=upgrade site scan | navPhase=not called
+[A: #10405@47] Round 47 | BYTECODE OVERFLOW (BABY_RAT #10405): started r46 -> ended r47 | turn=38 | phase=upgrade site scan | navPhase=not called
+[A: #1@99] Round 99 | Spawn blocked | Cheese: 104 | Spawn cost: 70 | Reserve: 1600
+[A: #1@99] Round 99 | King BC breakdown: total=15175 (T1=1256, preT5=1160, T5=8925, T4/tail=3570, nearby=17, mapInfos=73)
+[A: #1@99] Round 99 | King peak bytecodes: 16560/20000
+[A: #1@100] Round 100 | Spawn blocked | Cheese: 102 | Spawn cost: 70 | Reserve: 1600
+[A: #1@100] Round 100 | King BC breakdown: total=18876 (T1=1271, preT5=1232, T5=16073, T4/tail=31, nearby=17, mapInfos=73)
+[A: #1@100] Round 100 | King peak bytecodes: 19573/20000
+[A: #1@101] Round 101 | Spawn blocked | Cheese: 100 | Spawn cost: 70 | Reserve: 1600
+[A: #1@101] Round 101 | King BC breakdown: total=18748 (T1=1118, preT5=1144, T5=8912, T4/tail=7310, nearby=15, mapInfos=73)
+[A: #1@101] Round 101 | King peak bytecodes: 19606/20000
+[A: #1@126] Round 126 | Spawn blocked | Cheese: 105 | Spawn cost: 40 | Reserve: 1600
+[A: #1@128] Round 128 | Spawn blocked | Cheese: 121 | Spawn cost: 30 | Reserve: 1600
+[A: #1@129] Round 129 | Spawn blocked | Cheese: 119 | Spawn cost: 30 | Reserve: 1600
+[A: #1@132] Round 132 | Spawn blocked | Cheese: 108 | Spawn cost: 30 | Reserve: 1600
+[A: #1@132] Round 132 | King BC breakdown: total=19537 (T1=799, preT5=729, T5=7797, T4/tail=9948, nearby=6, mapInfos=64)
+[A: #1@133] Round 133 | BYTECODE OVERFLOW (RAT_KING #1): started r132 -> ended r133 | turn=132
+[A: #1@151] Round 151 | Spawn blocked | Cheese: 70 | Spawn cost: 10 | Reserve: 1600
+[A: #1@152] Round 152 | King BC breakdown: total=14661 (T1=831, preT5=258, T5=213, T4/tail=13095, nearby=3, mapInfos=64)
+[A: #1@153] Round 153 | Spawn blocked | Cheese: 61 | Spawn cost: 10 | Reserve: 1600
+[A: #1@154] Round 154 | Spawn blocked | Cheese: 59 | Spawn cost: 10 | Reserve: 1600
+[A: #1@155] Round 155 | Spawn blocked | Cheese: 57 | Spawn cost: 10 | Reserve: 1600
+[A: #1@156] Round 156 | Spawn blocked | Cheese: 55 | Spawn cost: 10 | Reserve: 1600
+[A: #1@156] Round 156 | King BC breakdown: total=14192 (T1=1054, preT5=941, T5=552, T4/tail=11381, nearby=4, mapInfos=63)
+[A: #1@157] Round 157 | Spawn blocked | Cheese: 53 | Spawn cost: 10 | Reserve: 1600
+[A: #1@158] Round 158 | Spawn blocked | Cheese: 51 | Spawn cost: 10 | Reserve: 1600
+[A: #1@159] Round 159 | Spawn blocked | Cheese: 49 | Spawn cost: 10 | Reserve: 1600
+[A: #1@160] Round 160 | Spawn blocked | Cheese: 47 | Spawn cost: 10 | Reserve: 1600
+[A: #1@160] Round 160 | King BC breakdown: total=14242 (T1=1041, preT5=1118, T5=235, T4/tail=11584, nearby=4, mapInfos=65)
+[A: #1@161] Round 161 | Spawn blocked | Cheese: 45 | Spawn cost: 10 | Reserve: 1600
+[A: #1@162] Round 162 | Spawn blocked | Cheese: 43 | Spawn cost: 10 | Reserve: 1600
+[A: #1@163] Round 163 | Spawn blocked | Cheese: 41 | Spawn cost: 10 | Reserve: 1600
+[A: #1@164] Round 164 | Spawn blocked | Cheese: 39 | Spawn cost: 10 | Reserve: 1600
+[A: #1@164] Round 164 | King BC breakdown: total=12906 (T1=1087, preT5=663, T5=552, T4/tail=10340, nearby=4, mapInfos=57)
+[A: #1@167] Round 167 | Spawn blocked | Cheese: 33 | Spawn cost: 10 | Reserve: 1600
+[A: #1@168] Round 168 | Spawn blocked | Cheese: 31 | Spawn cost: 10 | Reserve: 1600
+[A: #1@169] Round 169 | Spawn blocked | Cheese: 29 | Spawn cost: 10 | Reserve: 1600
+[A: #1@170] Round 170 | Spawn blocked | Cheese: 27 | Spawn cost: 10 | Reserve: 1600
+[A: #1@171] Round 171 | Spawn blocked | Cheese: 25 | Spawn cost: 10 | Reserve: 1600
+[A: #1@172] Round 172 | Spawn blocked | Cheese: 23 | Spawn cost: 10 | Reserve: 1600
+[A: #1@173] Round 173 | Spawn blocked | Cheese: 21 | Spawn cost: 10 | Reserve: 1600
+[A: #1@174] Round 174 | Spawn blocked | Cheese: 19 | Spawn cost: 10 | Reserve: 1600
+[A: #1@193] Round 193 | Spawn blocked | Cheese: 1 | Spawn cost: 10 | Reserve: 1600
+[A: #1@194] Round 194 | Spawn blocked | Cheese: 1 | Spawn cost: 10 | Reserve: 1600
+[A: #1@195] Round 195 | Spawn blocked | Cheese: 1 | Spawn cost: 10 | Reserve: 1600
+[A: #1@196] Round 196 | Spawn blocked | Cheese: 1 | Spawn cost: 10 | Reserve: 1600
+[A: #1@197] Round 197 | Spawn blocked | Cheese: 1 | Spawn cost: 10 | Reserve: 1600
+[A: #1@197] Round 197 | King BC breakdown: total=14324 (T1=1009, preT5=745, T5=505, T4/tail=11801, nearby=3, mapInfos=65)
+[A: #1@198] Round 198 | Spawn blocked | Cheese: 1 | Spawn cost: 10 | Reserve: 1600
+[A: #1@199] Round 199 | Spawn blocked | Cheese: 1 | Spawn cost: 10 | Reserve: 1600
+[A: #1@200] Round 200 | Spawn blocked | Cheese: 1 | Spawn cost: 10 | Reserve: 1600
+[A: #1@201] Round 201 | Spawn blocked | Cheese: 1 | Spawn cost: 10 | Reserve: 1600
+[A: #1@201] Round 201 | King BC breakdown: total=12244 (T1=1020, preT5=876, T5=505, T4/tail=9574, nearby=3, mapInfos=57)
+[A: #1@202] Round 202 | Spawn blocked | Cheese: 1 | Spawn cost: 10 | Reserve: 1600
+[A: #1@203] Round 203 | Spawn blocked | Cheese: 1 | Spawn cost: 10 | Reserve: 1600
+[A: #1@204] Round 204 | Spawn blocked | Cheese: 1 | Spawn cost: 10 | Reserve: 1600
+[A: #1@205] Round 205 | Spawn blocked | Cheese: 1 | Spawn cost: 10 | Reserve: 1600
+[A: #1@206] Round 206 | Spawn blocked | Cheese: 1 | Spawn cost: 10 | Reserve: 1600
+[A: #1@207] Round 207 | Spawn blocked | Cheese: 1 | Spawn cost: 10 | Reserve: 1600
+[A: #1@208] Round 208 | Spawn blocked | Cheese: 1 | Spawn cost: 10 | Reserve: 1600
+[A: #1@209] Round 209 | Spawn blocked | Cheese: 1 | Spawn cost: 10 | Reserve: 1600
+[A: #1@210] Round 210 | Spawn blocked | Cheese: 1 | Spawn cost: 10 | Reserve: 1600
+[A: #1@211] Round 211 | Spawn blocked | Cheese: 1 | Spawn cost: 10 | Reserve: 1600
+[A: #1@212] Round 212 | Spawn blocked | Cheese: 1 | Spawn cost: 10 | Reserve: 1600
+[A: #1@213] Round 213 | Spawn blocked | Cheese: 1 | Spawn cost: 10 | Reserve: 1600
+[A: #1@214] Round 214 | Spawn blocked | Cheese: 1 | Spawn cost: 10 | Reserve: 1600
+[server]                     uravt (B) wins (round 232)
+BUILD SUCCESSFUL in 33s
+
+===== evileye =====
+[A: #10404@12] Round 12 | BYTECODE OVERFLOW (BABY_RAT #10404): started r11 -> ended r12 | turn=9 | phase=upgrade site scan | navPhase=not called
+[A: #1@20] Round 20 | King BC breakdown: total=13367 (T1=2171, preT5=3883, T5=177, T4/tail=6872, nearby=17, mapInfos=81)
+[A: #1@20] Round 20 | King peak bytecodes: 14541/20000
+[A: #1@21] Round 21 | King BC breakdown: total=13025 (T1=2222, preT5=3452, T5=177, T4/tail=6910, nearby=18, mapInfos=81)
+[A: #1@22] Round 22 | Spawn blocked | Cheese: 1813 | Spawn cost: 60 | Reserve: 1600
+[A: #1@22] Round 22 | King BC breakdown: total=12614 (T1=2296, preT5=1406, T5=235, T4/tail=8413, nearby=19, mapInfos=81)
+[A: #1@23] Round 23 | Spawn blocked | Cheese: 1791 | Spawn cost: 60 | Reserve: 1600
+[A: #1@24] Round 24 | Spawn blocked | Cheese: 1799 | Spawn cost: 60 | Reserve: 1600
+[A: #1@52] Round 52 | Spawn blocked | Cheese: 98 | Spawn cost: 100 | Reserve: 1600
+[A: #1@52] Round 52 | King BC breakdown: total=19867 (T1=1605, preT5=1572, T5=8665, T4/tail=7761, nearby=25, mapInfos=80)
+[A: #1@53] Round 53 | BYTECODE OVERFLOW (RAT_KING #1): started r52 -> ended r53 | turn=52
+[A: #1@66] Round 66 | Spawn blocked | Cheese: 80 | Spawn cost: 70 | Reserve: 1600
+[A: #1@67] Round 67 | Spawn blocked | Cheese: 78 | Spawn cost: 70 | Reserve: 1600
+[A: #1@68] Round 68 | Spawn blocked | Cheese: 76 | Spawn cost: 70 | Reserve: 1600
+[A: #1@69] Round 69 | Spawn blocked | Cheese: 74 | Spawn cost: 70 | Reserve: 1600
+[A: #1@70] Round 70 | Spawn blocked | Cheese: 72 | Spawn cost: 70 | Reserve: 1600
+[A: #1@71] Round 71 | Spawn blocked | Cheese: 70 | Spawn cost: 70 | Reserve: 1600
+[A: #1@72] Round 72 | Spawn blocked | Cheese: 68 | Spawn cost: 70 | Reserve: 1600
+[A: #1@73] Round 73 | Spawn blocked | Cheese: 66 | Spawn cost: 60 | Reserve: 1600
+[A: #1@74] Round 74 | Spawn blocked | Cheese: 64 | Spawn cost: 60 | Reserve: 1600
+[A: #1@74] Round 74 | King BC breakdown: total=12686 (T1=845, preT5=856, T5=723, T4/tail=9998, nearby=8, mapInfos=80)
+[A: #1@75] Round 75 | Spawn blocked | Cheese: 62 | Spawn cost: 50 | Reserve: 1600
+[A: #1@76] Round 76 | Spawn blocked | Cheese: 80 | Spawn cost: 50 | Reserve: 1600
+[A: #1@77] Round 77 | Spawn blocked | Cheese: 78 | Spawn cost: 50 | Reserve: 1600
+[A: #1@78] Round 78 | Spawn blocked | Cheese: 76 | Spawn cost: 50 | Reserve: 1600
+[A: #1@79] Round 79 | Spawn blocked | Cheese: 74 | Spawn cost: 50 | Reserve: 1600
+[A: #1@80] Round 80 | Spawn blocked | Cheese: 112 | Spawn cost: 50 | Reserve: 1600
+[A: #1@82] Round 82 | Spawn blocked | Cheese: 108 | Spawn cost: 40 | Reserve: 1600
+[A: #1@88] Round 88 | Spawn blocked | Cheese: 116 | Spawn cost: 40 | Reserve: 1600
+[A: #1@88] Round 88 | King BC breakdown: total=15686 (T1=1334, preT5=759, T5=797, T4/tail=12532, nearby=10, mapInfos=80)
+[A: #1@88] Round 88 | King peak bytecodes: 17092/20000
+[A: #1@89] Round 89 | Spawn blocked | Cheese: 114 | Spawn cost: 40 | Reserve: 1600
+[A: #1@90] Round 90 | Spawn blocked | Cheese: 112 | Spawn cost: 30 | Reserve: 1600
+[A: #1@91] Round 91 | Spawn blocked | Cheese: 110 | Spawn cost: 30 | Reserve: 1600
+[A: #1@92] Round 92 | King BC breakdown: total=15302 (T1=1320, preT5=372, T5=210, T4/tail=13136, nearby=7, mapInfos=73)
+[A: #1@95] Round 95 | Spawn blocked | Cheese: 102 | Spawn cost: 20 | Reserve: 1600
+[A: #1@96] Round 96 | King BC breakdown: total=16012 (T1=1536, preT5=388, T5=210, T4/tail=13614, nearby=8, mapInfos=79)
+[A: #1@96] Round 96 | King peak bytecodes: 17486/20000
+[A: #1@97] Round 97 | Spawn blocked | Cheese: 98 | Spawn cost: 10 | Reserve: 1600
+[A: #1@100] Round 100 | Spawn blocked | Cheese: 87 | Spawn cost: 10 | Reserve: 1600
+[A: #1@100] Round 100 | King BC breakdown: total=16471 (T1=1658, preT5=1231, T5=4339, T4/tail=8979, nearby=9, mapInfos=72)
+[A: #1@100] Round 100 | King peak bytecodes: 17985/20000
+[server]                     uravt (B) wins (round 104)
+BUILD SUCCESSFUL in 28s
+
+===== DefaultSmall =====
+[A: #13917@4] Round 4 | BYTECODE OVERFLOW (BABY_RAT #13917): started r3 -> ended r4 | turn=1 | phase=mine budget defer | navPhase=not called
+[A: #3@26] Round 26 | Spawn blocked | Cheese: 1495 | Spawn cost: 70 | Reserve: 1600
+[A: #3@27] Round 27 | BYTECODE OVERFLOW (RAT_KING #3): started r26 -> ended r27 | turn=26
+[A: #3@28] Round 28 | Spawn blocked | Cheese: 1476 | Spawn cost: 60 | Reserve: 1600
+[A: #3@28] Round 28 | King peak bytecodes: 10124/20000
+[A: #3@31] Round 31 | Spawn blocked | Cheese: 1470 | Spawn cost: 60 | Reserve: 1600
+[A: #3@31] Round 31 | King T5 rat trap at [8, 17] | cheese=1450 | traps=1
+[A: #3@32] Round 32 | BYTECODE OVERFLOW (RAT_KING #3): started r31 -> ended r32 | turn=30
+[A: #3@33] Round 33 | Spawn blocked | Cheese: 1441 | Spawn cost: 60 | Reserve: 1600
+[A: #3@35] Round 35 | Spawn blocked | Cheese: 1437 | Spawn cost: 50 | Reserve: 1600
+[A: #3@36] Round 36 | King peak bytecodes: 13038/20000
+[A: #3@38] Round 38 | Spawn blocked | Cheese: 1426 | Spawn cost: 50 | Reserve: 1600
+[A: #3@38] Round 38 | King T5 rat trap at [6, 17] | cheese=1406 | traps=1
+[A: #3@39] Round 39 | Spawn blocked | Cheese: 1404 | Spawn cost: 50 | Reserve: 1600
+[A: #3@40] Round 40 | King BC breakdown: total=12487 (T1=918, preT5=403, T5=213, T4/tail=10689, nearby=8, mapInfos=80)
+[A: #3@40] Round 40 | King peak bytecodes: 13904/20000
+[A: #3@42] Round 42 | Spawn blocked | Cheese: 1393 | Spawn cost: 40 | Reserve: 1600
+[A: #3@44] Round 44 | Spawn blocked | Cheese: 1384 | Spawn cost: 40 | Reserve: 1600
+[A: #3@44] Round 44 | King BC breakdown: total=15923 (T1=652, preT5=673, T5=4050, T4/tail=10284, nearby=3, mapInfos=73)
+[A: #3@44] Round 44 | King peak bytecodes: 17221/20000
+[A: #3@47] Round 47 | Spawn blocked | Cheese: 1378 | Spawn cost: 30 | Reserve: 1600
+[A: #3@47] Round 47 | King T5 rat trap at [4, 15] | cheese=1358 | traps=1
+[A: #3@48] Round 48 | Spawn blocked | Cheese: 1356 | Spawn cost: 30 | Reserve: 1600
+[A: #3@48] Round 48 | King BC breakdown: total=14990 (T1=496, preT5=513, T5=4102, T4/tail=9615, nearby=1, mapInfos=64)
+[A: #3@58] Round 58 | Spawn blocked | Cheese: 1106 | Spawn cost: 30 | Reserve: 1600
+[A: #3@59] Round 59 | Spawn blocked | Cheese: 1104 | Spawn cost: 30 | Reserve: 1600
+[A: #3@60] Round 60 | Spawn blocked | Cheese: 1102 | Spawn cost: 30 | Reserve: 1600
+[A: #3@60] Round 60 | King T5 rat trap at [0, 14] | cheese=1082 | traps=1
+[A: #3@61] Round 61 | Spawn blocked | Cheese: 1080 | Spawn cost: 30 | Reserve: 1600
+[A: #3@64] Round 64 | Spawn blocked | Cheese: 1069 | Spawn cost: 30 | Reserve: 1600
+[A: #3@66] Round 66 | King BC breakdown: total=13668 (T1=781, preT5=677, T5=171, T4/tail=11775, nearby=5, mapInfos=73)
+[A: #3@67] Round 67 | Spawn blocked | Cheese: 1063 | Spawn cost: 20 | Reserve: 1600
+[A: #3@67] Round 67 | King T5 rat trap at [3, 15] | cheese=1043 | traps=2
+[A: #3@78] Round 78 | King BC breakdown: total=13836 (T1=698, preT5=2522, T5=171, T4/tail=10181, nearby=4, mapInfos=81)
+[server]                     uravt (B) wins (round 79)
+BUILD SUCCESSFUL in 23s
+
+===== DefaultMedium =====
+[A: #13184@4] Round 4 | BYTECODE OVERFLOW (BABY_RAT #13184): started r3 -> ended r4 | turn=1 | phase=mine exploration | navPhase=not called
+[A: #10865@7] Round 7 | BYTECODE OVERFLOW (BABY_RAT #10865): started r6 -> ended r7 | turn=5 | phase=mine exploration | navPhase=not called
+[A: #10865@11] Round 11 | BYTECODE OVERFLOW (BABY_RAT #10865): started r10 -> ended r11 | turn=8 | phase=upgrade site scan | navPhase=not called
+[A: #13184@12] Round 12 | BYTECODE OVERFLOW (BABY_RAT #13184): started r11 -> ended r12 | turn=8 | phase=mine exploration | navPhase=not called
+[A: #13184@16] Round 16 | BYTECODE OVERFLOW (BABY_RAT #13184): started r15 -> ended r16 | turn=11 | phase=upgrade site scan | navPhase=not called
+[A: #3@26] Round 26 | Spawn blocked | Cheese: 1535 | Spawn cost: 70 | Reserve: 1600
+[A: #3@26] Round 26 | King peak bytecodes: 9081/20000
+[A: #3@28] Round 28 | Spawn blocked | Cheese: 1531 | Spawn cost: 70 | Reserve: 1600
+[A: #3@28] Round 28 | King T5 rat trap at [25, 31] | cheese=1511 | traps=1
+[A: #3@29] Round 29 | King peak bytecodes: 12472/20000
+[A: #3@35] Round 35 | Spawn blocked | Cheese: 1127 | Spawn cost: 80 | Reserve: 1600
+[A: #3@36] Round 36 | Spawn blocked | Cheese: 1125 | Spawn cost: 80 | Reserve: 1600
+[A: #3@36] Round 36 | King T5 rat trap at [25, 31] | cheese=1105 | traps=1
+[A: #3@37] Round 37 | Spawn blocked | Cheese: 1103 | Spawn cost: 80 | Reserve: 1600
+[A: #3@42] Round 42 | Spawn blocked | Cheese: 763 | Spawn cost: 80 | Reserve: 1600
+[A: #3@42] Round 42 | King T5 rat trap at [27, 31] | cheese=743 | traps=1
+[A: #3@43] Round 43 | Spawn blocked | Cheese: 741 | Spawn cost: 80 | Reserve: 1600
+[A: #3@44] Round 44 | Spawn blocked | Cheese: 739 | Spawn cost: 80 | Reserve: 1600
+[A: #3@45] Round 45 | Spawn blocked | Cheese: 737 | Spawn cost: 80 | Reserve: 1600
+[A: #3@46] Round 46 | Spawn blocked | Cheese: 735 | Spawn cost: 80 | Reserve: 1600
+[A: #3@46] Round 46 | King BC breakdown: total=12302 (T1=536, preT5=611, T5=325, T4/tail=10566, nearby=2, mapInfos=81)
+[A: #3@46] Round 46 | King peak bytecodes: 13533/20000
+[A: #3@47] Round 47 | Spawn blocked | Cheese: 733 | Spawn cost: 80 | Reserve: 1600
+[A: #3@47] Round 47 | King T5 rat trap at [25, 33] | cheese=713 | traps=1
+[A: #3@79] Round 79 | Spawn blocked | Cheese: 99 | Spawn cost: 90 | Reserve: 1600
+[A: #3@80] Round 80 | Spawn blocked | Cheese: 97 | Spawn cost: 90 | Reserve: 1600
+[A: #3@82] Round 82 | Spawn blocked | Cheese: 88 | Spawn cost: 90 | Reserve: 1600
+[A: #3@83] Round 83 | Spawn blocked | Cheese: 86 | Spawn cost: 90 | Reserve: 1600
+[A: #3@84] Round 84 | Spawn blocked | Cheese: 79 | Spawn cost: 90 | Reserve: 1600
+[A: #3@85] Round 85 | Spawn blocked | Cheese: 77 | Spawn cost: 90 | Reserve: 1600
+[A: #3@86] Round 86 | Spawn blocked | Cheese: 75 | Spawn cost: 90 | Reserve: 1600
+[A: #3@86] Round 86 | King BC breakdown: total=14933 (T1=580, preT5=554, T5=4518, T4/tail=9017, nearby=2, mapInfos=81)
+[A: #3@86] Round 86 | King peak bytecodes: 16188/20000
+[A: #3@88] Round 88 | Spawn blocked | Cheese: 61 | Spawn cost: 90 | Reserve: 1600
+[A: #3@89] Round 89 | Spawn blocked | Cheese: 49 | Spawn cost: 90 | Reserve: 1600
+[A: #3@90] Round 90 | Spawn blocked | Cheese: 47 | Spawn cost: 90 | Reserve: 1600
+[A: #3@90] Round 90 | King BC breakdown: total=13094 (T1=489, preT5=505, T5=436, T4/tail=11400, nearby=1, mapInfos=81)
+[A: #3@92] Round 92 | Spawn blocked | Cheese: 28 | Spawn cost: 90 | Reserve: 1600
+[A: #3@93] Round 93 | Spawn blocked | Cheese: 26 | Spawn cost: 90 | Reserve: 1600
+[A: #3@94] Round 94 | Spawn blocked | Cheese: 24 | Spawn cost: 90 | Reserve: 1600
+[A: #3@94] Round 94 | King BC breakdown: total=14221 (T1=616, preT5=593, T5=517, T4/tail=12231, nearby=3, mapInfos=81)
+[A: #3@95] Round 95 | Spawn blocked | Cheese: 22 | Spawn cost: 90 | Reserve: 1600
+[A: #3@96] Round 96 | Spawn blocked | Cheese: 20 | Spawn cost: 80 | Reserve: 1600
+[A: #3@97] Round 97 | Spawn blocked | Cheese: 18 | Spawn cost: 80 | Reserve: 1600
+[A: #3@98] Round 98 | Spawn blocked | Cheese: 16 | Spawn cost: 80 | Reserve: 1600
+[A: #3@98] Round 98 | King BC breakdown: total=12269 (T1=738, preT5=743, T5=593, T4/tail=9931, nearby=5, mapInfos=81)
+[A: #3@99] Round 99 | Spawn blocked | Cheese: 14 | Spawn cost: 80 | Reserve: 1600
+[A: #3@100] Round 100 | Spawn blocked | Cheese: 12 | Spawn cost: 80 | Reserve: 1600
+[A: #3@101] Round 101 | Spawn blocked | Cheese: 10 | Spawn cost: 80 | Reserve: 1600
+[A: #3@102] Round 102 | Spawn blocked | Cheese: 8 | Spawn cost: 80 | Reserve: 1600
+[A: #3@102] Round 102 | King BC breakdown: total=15782 (T1=837, preT5=759, T5=4427, T4/tail=9495, nearby=7, mapInfos=81)
+[A: #3@102] Round 102 | King peak bytecodes: 17157/20000
+[A: #3@104] Round 104 | Spawn blocked | Cheese: 4 | Spawn cost: 80 | Reserve: 1600
+[A: #3@106] Round 106 | King BC breakdown: total=15388 (T1=867, preT5=404, T5=210, T4/tail=13643, nearby=8, mapInfos=81)
+[A: #3@107] Round 107 | Spawn blocked | Cheese: 0 | Spawn cost: 80 | Reserve: 1600
+[A: #3@108] Round 108 | Spawn blocked | Cheese: 0 | Spawn cost: 80 | Reserve: 1600
+[A: #3@109] Round 109 | Spawn blocked | Cheese: 0 | Spawn cost: 80 | Reserve: 1600
+[A: #3@110] Round 110 | Spawn blocked | Cheese: 0 | Spawn cost: 80 | Reserve: 1600
+[A: #3@110] Round 110 | King BC breakdown: total=14040 (T1=890, preT5=918, T5=721, T4/tail=11247, nearby=8, mapInfos=81)
+[A: #3@111] Round 111 | Spawn blocked | Cheese: 0 | Spawn cost: 80 | Reserve: 1600
+[A: #3@116] Round 116 | Spawn blocked | Cheese: 0 | Spawn cost: 80 | Reserve: 1600
+[A: #3@118] Round 118 | Spawn blocked | Cheese: 0 | Spawn cost: 80 | Reserve: 1600
+[A: #3@118] Round 118 | King BC breakdown: total=13875 (T1=677, preT5=662, T5=599, T4/tail=11673, nearby=5, mapInfos=81)
+[A: #3@119] Round 119 | Spawn blocked | Cheese: 0 | Spawn cost: 80 | Reserve: 1600
+[A: #3@120] Round 120 | Spawn blocked | Cheese: 0 | Spawn cost: 80 | Reserve: 1600
+[server]                     uravt (B) wins (round 120)
+BUILD SUCCESSFUL in 29s
+
+===== DefaultLarge =====
+[A: #10708@4] Round 4 | BYTECODE OVERFLOW (BABY_RAT #10708): started r3 -> ended r4 | turn=1 | phase=mine exploration | navPhase=not called
+[A: #13547@7] Round 7 | BYTECODE OVERFLOW (BABY_RAT #13547): started r6 -> ended r7 | turn=5 | phase=upgrade site scan | navPhase=not called
+[A: #10708@8] Round 8 | BYTECODE OVERFLOW (BABY_RAT #10708): started r7 -> ended r8 | turn=4 | phase=mine exploration | navPhase=not called
+[A: #5@69] Round 69 | Spawn blocked | Cheese: 134 | Spawn cost: 100 | Reserve: 1600
+[A: #5@70] Round 70 | Spawn blocked | Cheese: 132 | Spawn cost: 100 | Reserve: 1600
+[A: #5@71] Round 71 | Spawn blocked | Cheese: 120 | Spawn cost: 100 | Reserve: 1600
+[A: #5@72] Round 72 | Spawn blocked | Cheese: 118 | Spawn cost: 100 | Reserve: 1600
+[A: #5@73] Round 73 | Spawn blocked | Cheese: 116 | Spawn cost: 100 | Reserve: 1600
+[A: #5@73] Round 73 | King peak bytecodes: 12999/20000
+[A: #5@74] Round 74 | Spawn blocked | Cheese: 114 | Spawn cost: 100 | Reserve: 1600
+[A: #5@76] Round 76 | Spawn blocked | Cheese: 105 | Spawn cost: 100 | Reserve: 1600
+[A: #5@77] Round 77 | Spawn blocked | Cheese: 103 | Spawn cost: 100 | Reserve: 1600
+[A: #5@78] Round 78 | Spawn blocked | Cheese: 101 | Spawn cost: 100 | Reserve: 1600
+[A: #5@80] Round 80 | Spawn blocked | Cheese: 92 | Spawn cost: 100 | Reserve: 1600
+[A: #5@81] Round 81 | Spawn blocked | Cheese: 90 | Spawn cost: 100 | Reserve: 1600
+[A: #5@81] Round 81 | King BC breakdown: total=12944 (T1=1227, preT5=1807, T5=316, T4/tail=9330, nearby=17, mapInfos=81)
+[A: #5@81] Round 81 | King peak bytecodes: 14451/20000
+[A: #5@83] Round 83 | Spawn blocked | Cheese: 86 | Spawn cost: 100 | Reserve: 1600
+[A: #5@84] Round 84 | Spawn blocked | Cheese: 84 | Spawn cost: 100 | Reserve: 1600
+[A: #5@86] Round 86 | Spawn blocked | Cheese: 75 | Spawn cost: 100 | Reserve: 1600
+[A: #5@86] Round 86 | King BC breakdown: total=14070 (T1=1006, preT5=1518, T5=898, T4/tail=10384, nearby=12, mapInfos=81)
+[A: #5@86] Round 86 | King peak bytecodes: 15326/20000
+[A: #5@89] Round 89 | Spawn blocked | Cheese: 34 | Spawn cost: 100 | Reserve: 1600
+[A: #5@91] Round 91 | Spawn blocked | Cheese: 90 | Spawn cost: 100 | Reserve: 1600
+[A: #5@91] Round 91 | King BC breakdown: total=16238 (T1=1058, preT5=1467, T5=5043, T4/tail=8406, nearby=13, mapInfos=81)
+[A: #5@91] Round 91 | King peak bytecodes: 17696/20000
+[A: #5@94] Round 94 | Spawn blocked | Cheese: 84 | Spawn cost: 100 | Reserve: 1600
+[A: #5@96] Round 96 | Spawn blocked | Cheese: 75 | Spawn cost: 100 | Reserve: 1600
+[A: #5@99] Round 99 | Spawn blocked | Cheese: 44 | Spawn cost: 90 | Reserve: 1600
+[A: #5@99] Round 99 | King BC breakdown: total=16973 (T1=1071, preT5=1528, T5=5489, T4/tail=8621, nearby=14, mapInfos=81)
+[A: #5@99] Round 99 | King peak bytecodes: 18419/20000
+[A: #5@102] Round 102 | Spawn blocked | Cheese: 18 | Spawn cost: 90 | Reserve: 1600
+[A: #5@102] Round 102 | King BC breakdown: total=17702 (T1=1437, preT5=3301, T5=8970, T4/tail=3730, nearby=16, mapInfos=81)
+[A: #5@102] Round 102 | King peak bytecodes: 18570/20000
+[A: #5@103] Round 103 | King BC breakdown: total=13851 (T1=1449, preT5=301, T5=210, T4/tail=11627, nearby=17, mapInfos=81)
+[A: #5@104] Round 104 | Spawn blocked | Cheese: 1 | Spawn cost: 80 | Reserve: 1600
+[A: #5@105] Round 105 | Spawn blocked | Cheese: 1 | Spawn cost: 80 | Reserve: 1600
+[A: #5@106] Round 106 | Spawn blocked | Cheese: 1 | Spawn cost: 80 | Reserve: 1600
+[A: #5@111] Round 111 | Spawn blocked | Cheese: 1 | Spawn cost: 80 | Reserve: 1600
+[A: #5@111] Round 111 | King BC breakdown: total=13721 (T1=1463, preT5=1515, T5=235, T4/tail=10244, nearby=14, mapInfos=81)
+[A: #5@113] Round 113 | Spawn blocked | Cheese: 1 | Spawn cost: 80 | Reserve: 1600
+[A: #5@114] Round 114 | Spawn blocked | Cheese: 1 | Spawn cost: 70 | Reserve: 1600
+[A: #5@115] Round 115 | Spawn blocked | Cheese: 1 | Spawn cost: 70 | Reserve: 1600
+[A: #5@116] Round 116 | Spawn blocked | Cheese: 1 | Spawn cost: 70 | Reserve: 1600
+[A: #5@118] Round 118 | Spawn blocked | Cheese: 1 | Spawn cost: 60 | Reserve: 1600
+[A: #5@119] Round 119 | Spawn blocked | Cheese: 1 | Spawn cost: 60 | Reserve: 1600
+[A: #5@119] Round 119 | King BC breakdown: total=16043 (T1=1101, preT5=1350, T5=4648, T4/tail=8680, nearby=9, mapInfos=81)
+[A: #5@121] Round 121 | Spawn blocked | Cheese: 1 | Spawn cost: 50 | Reserve: 1600
+[A: #5@123] Round 123 | Spawn blocked | Cheese: 54 | Spawn cost: 40 | Reserve: 1600
+[A: #5@123] Round 123 | King BC breakdown: total=13207 (T1=1153, preT5=922, T5=633, T4/tail=10235, nearby=6, mapInfos=81)
+[A: #5@125] Round 125 | Spawn blocked | Cheese: 45 | Spawn cost: 40 | Reserve: 1600
+[A: #5@125] Round 125 | King BC breakdown: total=13500 (T1=1265, preT5=623, T5=7799, T4/tail=3549, nearby=7, mapInfos=81)
+[A: #5@127] Round 127 | King BC breakdown: total=16706 (T1=1522, preT5=658, T5=171, T4/tail=14091, nearby=8, mapInfos=81)
+[A: #5@128] Round 128 | Spawn blocked | Cheese: 34 | Spawn cost: 40 | Reserve: 1600
+[A: #5@128] Round 128 | King BC breakdown: total=15633 (T1=961, preT5=750, T5=13071, T4/tail=587, nearby=5, mapInfos=81)
+[A: #5@130] Round 130 | Spawn blocked | Cheese: 25 | Spawn cost: 40 | Reserve: 1600
+[A: #5@131] Round 131 | King BC breakdown: total=13413 (T1=1077, preT5=257, T5=213, T4/tail=11602, nearby=7, mapInfos=81)
+[server]                     uravt (B) wins (round 132)
+BUILD SUCCESSFUL in 45s
+
+===== dirtfulcat =====
+[A: #13633@7] Round 7 | BYTECODE OVERFLOW (BABY_RAT #13633): started r6 -> ended r7 | turn=5 | phase=mine exploration | navPhase=not called
+[A: #13633@15] Round 15 | BYTECODE OVERFLOW (BABY_RAT #13633): started r14 -> ended r15 | turn=12 | phase=upgrade site scan | navPhase=not called
+[A: #1@26] Round 26 | Spawn blocked | Cheese: 1540 | Spawn cost: 60 | Reserve: 1600
+[A: #12600@28] Round 28 | BYTECODE OVERFLOW (BABY_RAT #12600): started r27 -> ended r28 | turn=25 | phase=upgrade site scan | navPhase=not called
+[A: #1@29] Round 29 | Spawn blocked | Cheese: 1474 | Spawn cost: 50 | Reserve: 1600
+[A: #1@29] Round 29 | King T5 rat trap at [11, 9] | cheese=1454 | traps=1
+[A: #1@29] Round 29 | King BC breakdown: total=16952 (T1=641, preT5=833, T5=8374, T4/tail=6840, nearby=4, mapInfos=81)
+[A: #1@29] Round 29 | King peak bytecodes: 18218/20000
+[A: #1@32] Round 32 | Spawn blocked | Cheese: 1393 | Spawn cost: 60 | Reserve: 1600
+[A: #1@33] Round 33 | Spawn blocked | Cheese: 1391 | Spawn cost: 60 | Reserve: 1600
+[A: #1@36] Round 36 | Spawn blocked | Cheese: 1300 | Spawn cost: 50 | Reserve: 1600
+[A: #1@50] Round 50 | Spawn blocked | Cheese: 562 | Spawn cost: 60 | Reserve: 1600
+[A: #1@50] Round 50 | King BC breakdown: total=17189 (T1=1542, preT5=1156, T5=4303, T4/tail=9924, nearby=10, mapInfos=81)
+[A: #1@52] Round 52 | Spawn blocked | Cheese: 558 | Spawn cost: 60 | Reserve: 1600
+[A: #1@54] Round 54 | King BC breakdown: total=12003 (T1=964, preT5=723, T5=210, T4/tail=9842, nearby=11, mapInfos=81)
+[A: #1@55] Round 55 | Spawn blocked | Cheese: 552 | Spawn cost: 60 | Reserve: 1600
+[A: #1@55] Round 55 | King T5 rat trap at [6, 10] | cheese=532 | traps=1
+[A: #1@56] Round 56 | Spawn blocked | Cheese: 530 | Spawn cost: 50 | Reserve: 1600
+[A: #1@56] Round 56 | King BC breakdown: total=13858 (T1=1172, preT5=1289, T5=7803, T4/tail=3330, nearby=14, mapInfos=81)
+[A: #1@59] Round 59 | Spawn blocked | Cheese: 514 | Spawn cost: 50 | Reserve: 1600
+[A: #1@61] Round 61 | Spawn blocked | Cheese: 510 | Spawn cost: 40 | Reserve: 1600
+[A: #1@61] Round 61 | King T5 rat trap at [6, 9] | cheese=490 | traps=1
+[A: #1@61] Round 61 | King BC breakdown: total=12797 (T1=997, preT5=1124, T5=9745, T4/tail=667, nearby=11, mapInfos=81)
+[A: #1@63] Round 63 | Spawn blocked | Cheese: 486 | Spawn cost: 40 | Reserve: 1600
+[A: #1@65] Round 65 | Spawn blocked | Cheese: 477 | Spawn cost: 40 | Reserve: 1600
+[A: #1@68] Round 68 | Spawn blocked | Cheese: 471 | Spawn cost: 40 | Reserve: 1600
+[A: #1@68] Round 68 | King T5 rat trap at [5, 9] | cheese=451 | traps=1
+[A: #1@69] Round 69 | Spawn blocked | Cheese: 449 | Spawn cost: 40 | Reserve: 1600
+[A: #1@72] Round 72 | Spawn blocked | Cheese: 438 | Spawn cost: 40 | Reserve: 1600
+[A: #1@73] Round 73 | Spawn blocked | Cheese: 436 | Spawn cost: 40 | Reserve: 1600
+[A: #1@74] Round 74 | Spawn blocked | Cheese: 434 | Spawn cost: 30 | Reserve: 1600
+[A: #1@74] Round 74 | King T5 rat trap at [5, 7] | cheese=414 | traps=1
+[A: #1@75] Round 75 | Spawn blocked | Cheese: 412 | Spawn cost: 30 | Reserve: 1600
+[A: #1@91] Round 91 | Spawn blocked | Cheese: 150 | Spawn cost: 30 | Reserve: 1600
+[A: #1@93] Round 93 | Spawn blocked | Cheese: 146 | Spawn cost: 30 | Reserve: 1600
+[A: #1@94] Round 94 | King BC breakdown: total=15492 (T1=739, preT5=486, T5=210, T4/tail=13793, nearby=5, mapInfos=81)
+[A: #1@96] Round 96 | Spawn blocked | Cheese: 140 | Spawn cost: 20 | Reserve: 1600
+[A: #1@97] Round 97 | Spawn blocked | Cheese: 138 | Spawn cost: 20 | Reserve: 1600
+[A: #1@98] Round 98 | King BC breakdown: total=16396 (T1=612, preT5=422, T5=210, T4/tail=14888, nearby=3, mapInfos=81)
+[A: #1@99] Round 99 | Spawn blocked | Cheese: 134 | Spawn cost: 20 | Reserve: 1600
+[A: #1@100] Round 100 | Spawn blocked | Cheese: 132 | Spawn cost: 20 | Reserve: 1600
+[A: #1@101] Round 101 | Spawn blocked | Cheese: 130 | Spawn cost: 20 | Reserve: 1600
+[A: #1@102] Round 102 | Spawn blocked | Cheese: 128 | Spawn cost: 20 | Reserve: 1600
+[A: #1@103] Round 103 | Spawn blocked | Cheese: 126 | Spawn cost: 20 | Reserve: 1600
+[A: #1@105] Round 105 | Spawn blocked | Cheese: 117 | Spawn cost: 20 | Reserve: 1600
+[A: #1@108] Round 108 | Spawn blocked | Cheese: 106 | Spawn cost: 10 | Reserve: 1600
+[A: #1@109] Round 109 | Spawn blocked | Cheese: 104 | Spawn cost: 10 | Reserve: 1600
+[A: #1@110] Round 110 | Spawn blocked | Cheese: 102 | Spawn cost: 10 | Reserve: 1600
+[A: #1@110] Round 110 | King BC breakdown: total=14311 (T1=560, preT5=716, T5=471, T4/tail=12300, nearby=2, mapInfos=81)
+[A: #1@112] Round 112 | Spawn blocked | Cheese: 98 | Spawn cost: 10 | Reserve: 1600
+[A: #1@113] Round 113 | Spawn blocked | Cheese: 96 | Spawn cost: 10 | Reserve: 1600
+[A: #1@116] Round 116 | Spawn blocked | Cheese: 90 | Spawn cost: 10 | Reserve: 1600
+[A: #1@121] Round 121 | Spawn blocked | Cheese: 80 | Spawn cost: 10 | Reserve: 1600
+[A: #1@125] Round 125 | Spawn blocked | Cheese: 72 | Spawn cost: 10 | Reserve: 1600
+[A: #1@126] Round 126 | Spawn blocked | Cheese: 70 | Spawn cost: 10 | Reserve: 1600
+[A: #1@127] Round 127 | Spawn blocked | Cheese: 68 | Spawn cost: 10 | Reserve: 1600
+[server]                     uravt (B) wins (round 127)
+BUILD SUCCESSFUL in 25s
+
+===== rift =====
+[A: #11809@7] Round 7 | BYTECODE OVERFLOW (BABY_RAT #11809): started r6 -> ended r7 | turn=5 | phase=mine exploration | navPhase=not called
+[A: #1@13] Round 13 | King peak bytecodes: 8238/20000
+[A: #11086@16] Round 16 | BYTECODE OVERFLOW (BABY_RAT #11086): started r15 -> ended r16 | turn=13 | phase=mine exploration | navPhase=not called
+[A: #12983@182] Round 182 | BYTECODE OVERFLOW (BABY_RAT #12983): started r181 -> ended r182 | turn=3 | phase=mine exploration | navPhase=not called
+[A: #1@197] Round 197 | King peak bytecodes: 8416/20000
+[A: #1@198] Round 198 | King peak bytecodes: 8742/20000
+[A: #11086@348] Round 348 | BYTECODE OVERFLOW (BABY_RAT #11086): started r347 -> ended r348 | turn=344 | phase=upgrade site scan | navPhase=not called
+[A: #12983@348] Round 348 | BYTECODE OVERFLOW (BABY_RAT #12983): started r347 -> ended r348 | turn=168 | phase=mine exploration | navPhase=not called
+[A: #12983@352] Round 352 | BYTECODE OVERFLOW (BABY_RAT #12983): started r351 -> ended r352 | turn=171 | phase=mine exploration | navPhase=not called
+[A: #12983@512] Round 512 | BYTECODE OVERFLOW (BABY_RAT #12983): started r511 -> ended r512 | turn=330 | phase=mine exploration | navPhase=not called
+[A: #11973@530] Round 530 | BYTECODE OVERFLOW (BABY_RAT #11973): started r529 -> ended r530 | turn=1 | phase=mine exploration | navPhase=not called
+[A: #11973@534] Round 534 | BYTECODE OVERFLOW (BABY_RAT #11973): started r533 -> ended r534 | turn=4 | phase=mine exploration | navPhase=not called
+[A: #12983@544] Round 544 | BYTECODE OVERFLOW (BABY_RAT #12983): started r543 -> ended r544 | turn=361 | phase=mine budget defer | navPhase=not called
+[A: #11086@545] Round 545 | BYTECODE OVERFLOW (BABY_RAT #11086): started r544 -> ended r545 | turn=540 | phase=mine budget defer | navPhase=not called
+[A: #12983@548] Round 548 | BYTECODE OVERFLOW (BABY_RAT #12983): started r547 -> ended r548 | turn=364 | phase=mine exploration | navPhase=not called
+[A: #11086@561] Round 561 | BYTECODE OVERFLOW (BABY_RAT #11086): started r560 -> ended r561 | turn=555 | phase=upgrade site scan | navPhase=not called
+[A: #11973@570] Round 570 | BYTECODE OVERFLOW (BABY_RAT #11973): started r569 -> ended r570 | turn=39 | phase=mine exploration | navPhase=not called
+[A: #11973@574] Round 574 | BYTECODE OVERFLOW (BABY_RAT #11973): started r573 -> ended r574 | turn=42 | phase=mine exploration | navPhase=not called
+[A: #11973@726] Round 726 | BYTECODE OVERFLOW (BABY_RAT #11973): started r725 -> ended r726 | turn=193 | phase=mine exploration | navPhase=not called
+[A: #11973@730] Round 730 | BYTECODE OVERFLOW (BABY_RAT #11973): started r729 -> ended r730 | turn=196 | phase=upgrade site scan | navPhase=not called
+[A: #12995@910] Round 910 | BYTECODE OVERFLOW (BABY_RAT #12995): started r909 -> ended r910 | turn=42 | phase=mine budget defer | navPhase=not called
+[A: #12995@914] Round 914 | BYTECODE OVERFLOW (BABY_RAT #12995): started r913 -> ended r914 | turn=45 | phase=mine budget defer | navPhase=not called
+[A: #12995@918] Round 918 | BYTECODE OVERFLOW (BABY_RAT #12995): started r917 -> ended r918 | turn=48 | phase=upgrade site scan | navPhase=not called
+[A: #10025@1074] Round 1074 | BYTECODE OVERFLOW (BABY_RAT #10025): started r1073 -> ended r1074 | turn=36 | phase=mine exploration | navPhase=not called
+[A: #12995@1075] Round 1075 | BYTECODE OVERFLOW (BABY_RAT #12995): started r1074 -> ended r1075 | turn=204 | phase=upgrade site scan | navPhase=not called
+[A: #10025@1078] Round 1078 | BYTECODE OVERFLOW (BABY_RAT #10025): started r1077 -> ended r1078 | turn=39 | phase=upgrade site scan | navPhase=not called
+[A: #1@1119] Round 1119 | Spawn blocked | Cheese: 44 | Spawn cost: 30 | Reserve: 1600
+[A: #1@1172] Round 1172 | Spawn blocked | Cheese: 133 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1173] Round 1173 | Spawn blocked | Cheese: 131 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1173] Round 1173 | King peak bytecodes: 12961/20000
+[A: #1@1174] Round 1174 | Spawn blocked | Cheese: 129 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1175] Round 1175 | Spawn blocked | Cheese: 127 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1176] Round 1176 | Spawn blocked | Cheese: 125 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1177] Round 1177 | Spawn blocked | Cheese: 123 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1178] Round 1178 | Spawn blocked | Cheese: 121 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1179] Round 1179 | Spawn blocked | Cheese: 119 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1180] Round 1180 | Spawn blocked | Cheese: 117 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1181] Round 1181 | Spawn blocked | Cheese: 115 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1182] Round 1182 | Spawn blocked | Cheese: 113 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1183] Round 1183 | Spawn blocked | Cheese: 111 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1184] Round 1184 | Spawn blocked | Cheese: 109 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1185] Round 1185 | Spawn blocked | Cheese: 107 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1186] Round 1186 | Spawn blocked | Cheese: 105 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1187] Round 1187 | Spawn blocked | Cheese: 103 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1188] Round 1188 | Spawn blocked | Cheese: 101 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1189] Round 1189 | Spawn blocked | Cheese: 99 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1189] Round 1189 | King BC breakdown: total=12858 (T1=723, preT5=779, T5=551, T4/tail=10541, nearby=4, mapInfos=81)
+[A: #1@1189] Round 1189 | King peak bytecodes: 14212/20000
+[A: #1@1190] Round 1190 | Spawn blocked | Cheese: 97 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1191] Round 1191 | Spawn blocked | Cheese: 95 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1192] Round 1192 | Spawn blocked | Cheese: 93 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1195] Round 1195 | Spawn blocked | Cheese: 87 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1197] Round 1197 | Spawn blocked | Cheese: 83 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1198] Round 1198 | Spawn blocked | Cheese: 81 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1199] Round 1199 | Spawn blocked | Cheese: 79 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1200] Round 1200 | Spawn blocked | Cheese: 77 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1201] Round 1201 | Spawn blocked | Cheese: 75 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1202] Round 1202 | Spawn blocked | Cheese: 73 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1203] Round 1203 | Spawn blocked | Cheese: 71 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1204] Round 1204 | Spawn blocked | Cheese: 69 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1205] Round 1205 | Spawn blocked | Cheese: 67 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1206] Round 1206 | Spawn blocked | Cheese: 65 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1207] Round 1207 | Spawn blocked | Cheese: 63 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1208] Round 1208 | Spawn blocked | Cheese: 61 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1209] Round 1209 | Spawn blocked | Cheese: 59 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1210] Round 1210 | Spawn blocked | Cheese: 57 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1211] Round 1211 | Spawn blocked | Cheese: 55 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1212] Round 1212 | Spawn blocked | Cheese: 53 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1213] Round 1213 | Spawn blocked | Cheese: 51 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1214] Round 1214 | Spawn blocked | Cheese: 49 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1215] Round 1215 | Spawn blocked | Cheese: 47 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1216] Round 1216 | Spawn blocked | Cheese: 45 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1219] Round 1219 | Spawn blocked | Cheese: 39 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1220] Round 1220 | Spawn blocked | Cheese: 37 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1221] Round 1221 | Spawn blocked | Cheese: 35 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1225] Round 1225 | Spawn blocked | Cheese: 27 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1226] Round 1226 | Spawn blocked | Cheese: 25 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1227] Round 1227 | Spawn blocked | Cheese: 23 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1228] Round 1228 | Spawn blocked | Cheese: 21 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1229] Round 1229 | Spawn blocked | Cheese: 19 | Spawn cost: 20 | Reserve: 1600
+[A: #1@1231] Round 1231 | Spawn blocked | Cheese: 15 | Spawn cost: 10 | Reserve: 1600
+[A: #1@1232] Round 1232 | Spawn blocked | Cheese: 13 | Spawn cost: 10 | Reserve: 1600
+[A: #1@1233] Round 1233 | King BC breakdown: total=12366 (T1=1140, preT5=781, T5=174, T4/tail=10007, nearby=5, mapInfos=81)
+[A: #1@1234] Round 1234 | Spawn blocked | Cheese: 49 | Spawn cost: 10 | Reserve: 1600
+[A: #1@1235] Round 1235 | Spawn blocked | Cheese: 42 | Spawn cost: 10 | Reserve: 1600
+[A: #1@1237] Round 1237 | Spawn blocked | Cheese: 33 | Spawn cost: 10 | Reserve: 1600
+[A: #1@1237] Round 1237 | King BC breakdown: total=17480 (T1=1220, preT5=760, T5=577, T4/tail=14659, nearby=5, mapInfos=81)
+[A: #1@1237] Round 1237 | King peak bytecodes: 18349/20000
+[A: #1@1238] Round 1238 | Spawn blocked | Cheese: 31 | Spawn cost: 10 | Reserve: 1600
+[A: #1@1239] Round 1239 | Spawn blocked | Cheese: 29 | Spawn cost: 10 | Reserve: 1600
+[A: #1@1240] Round 1240 | Spawn blocked | Cheese: 22 | Spawn cost: 10 | Reserve: 1600
+[A: #1@1241] Round 1241 | King BC breakdown: total=13390 (T1=1506, preT5=679, T5=174, T4/tail=10767, nearby=8, mapInfos=81)
+[A: #1@1242] Round 1242 | Spawn blocked | Cheese: 18 | Spawn cost: 10 | Reserve: 1600
+[A: #1@1244] Round 1244 | Spawn blocked | Cheese: 14 | Spawn cost: 10 | Reserve: 1600
+[A: #1@1245] Round 1245 | Spawn blocked | Cheese: 12 | Spawn cost: 10 | Reserve: 1600
+[A: #1@1245] Round 1245 | King BC breakdown: total=17076 (T1=1292, preT5=908, T5=618, T4/tail=13994, nearby=6, mapInfos=81)
+[A: #1@1245] Round 1245 | King peak bytecodes: 18461/20000
+[A: #1@1246] Round 1246 | Spawn blocked | Cheese: 10 | Spawn cost: 10 | Reserve: 1600
+[A: #1@1247] Round 1247 | Spawn blocked | Cheese: 8 | Spawn cost: 10 | Reserve: 1600
+[A: #1@1249] Round 1249 | Spawn blocked | Cheese: 24 | Spawn cost: 10 | Reserve: 1600
+[A: #1@1249] Round 1249 | King BC breakdown: total=16421 (T1=1543, preT5=1056, T5=701, T4/tail=12857, nearby=8, mapInfos=81)
+[A: #1@1250] Round 1250 | Spawn blocked | Cheese: 22 | Spawn cost: 10 | Reserve: 1600
+[A: #1@1251] Round 1251 | Spawn blocked | Cheese: 40 | Spawn cost: 10 | Reserve: 1600
+[A: #1@1252] Round 1252 | Spawn blocked | Cheese: 38 | Spawn cost: 10 | Reserve: 1600
+[A: #1@1253] Round 1253 | Spawn blocked | Cheese: 36 | Spawn cost: 10 | Reserve: 1600
+[A: #1@1254] Round 1254 | Spawn blocked | Cheese: 34 | Spawn cost: 10 | Reserve: 1600
+[A: #1@1255] Round 1255 | Spawn blocked | Cheese: 32 | Spawn cost: 10 | Reserve: 1600
+[A: #1@1256] Round 1256 | Spawn blocked | Cheese: 30 | Spawn cost: 10 | Reserve: 1600
+[A: #1@1257] Round 1257 | Spawn blocked | Cheese: 28 | Spawn cost: 10 | Reserve: 1600
+[server]                     uravt (B) wins (round 1257)
+BUILD SUCCESSFUL in 2m 3s
+
+===== arrows =====
+[A: #13544@3] Round 3 | BYTECODE OVERFLOW (BABY_RAT #13544): started r2 -> ended r3 | turn=1 | phase=mine exploration | navPhase=not called
+[A: #13544@11] Round 11 | BYTECODE OVERFLOW (BABY_RAT #13544): started r10 -> ended r11 | turn=8 | phase=mine exploration | navPhase=not called
+[A: #11487@12] Round 12 | BYTECODE OVERFLOW (BABY_RAT #11487): started r11 -> ended r12 | turn=9 | phase=upgrade site scan | navPhase=not called
+[A: #1@91] Round 91 | Spawn blocked | Cheese: 130 | Spawn cost: 10 | Reserve: 1600
+[A: #1@92] Round 92 | Spawn blocked | Cheese: 128 | Spawn cost: 10 | Reserve: 1600
+[A: #1@93] Round 93 | Spawn blocked | Cheese: 126 | Spawn cost: 10 | Reserve: 1600
+[A: #1@94] Round 94 | Spawn blocked | Cheese: 124 | Spawn cost: 10 | Reserve: 1600
+[A: #1@94] Round 94 | King peak bytecodes: 11229/20000
+[A: #1@95] Round 95 | Spawn blocked | Cheese: 122 | Spawn cost: 10 | Reserve: 1600
+[A: #1@96] Round 96 | Spawn blocked | Cheese: 120 | Spawn cost: 10 | Reserve: 1600
+[A: #1@97] Round 97 | Spawn blocked | Cheese: 118 | Spawn cost: 10 | Reserve: 1600
+[A: #1@98] Round 98 | Spawn blocked | Cheese: 116 | Spawn cost: 10 | Reserve: 1600
+[A: #1@98] Round 98 | King peak bytecodes: 12473/20000
+[A: #1@99] Round 99 | Spawn blocked | Cheese: 114 | Spawn cost: 10 | Reserve: 1600
+[A: #1@100] Round 100 | Spawn blocked | Cheese: 112 | Spawn cost: 10 | Reserve: 1600
+[A: #1@101] Round 101 | Spawn blocked | Cheese: 110 | Spawn cost: 10 | Reserve: 1600
+[A: #1@102] Round 102 | Spawn blocked | Cheese: 108 | Spawn cost: 10 | Reserve: 1600
+[A: #1@103] Round 103 | Spawn blocked | Cheese: 106 | Spawn cost: 10 | Reserve: 1600
+[A: #1@104] Round 104 | Spawn blocked | Cheese: 104 | Spawn cost: 10 | Reserve: 1600
+[A: #1@105] Round 105 | Spawn blocked | Cheese: 102 | Spawn cost: 10 | Reserve: 1600
+[A: #1@106] Round 106 | Spawn blocked | Cheese: 100 | Spawn cost: 10 | Reserve: 1600
+[A: #1@107] Round 107 | Spawn blocked | Cheese: 98 | Spawn cost: 10 | Reserve: 1600
+[A: #1@108] Round 108 | Spawn blocked | Cheese: 116 | Spawn cost: 10 | Reserve: 1600
+[A: #1@109] Round 109 | Spawn blocked | Cheese: 114 | Spawn cost: 10 | Reserve: 1600
+[A: #1@110] Round 110 | Spawn blocked | Cheese: 112 | Spawn cost: 10 | Reserve: 1600
+[server]                     uravt (B) wins (round 211)
+BUILD SUCCESSFUL in 38s
+
+===== TheHeist =====
+[A: #12301@19] Round 19 | BYTECODE OVERFLOW (BABY_RAT #12301): started r18 -> ended r19 | turn=17 | phase=mine exploration | navPhase=not called
+[A: #12853@20] Round 20 | BYTECODE OVERFLOW (BABY_RAT #12853): started r19 -> ended r20 | turn=17 | phase=mine exploration | navPhase=not called
+[A: #12301@27] Round 27 | BYTECODE OVERFLOW (BABY_RAT #12301): started r26 -> ended r27 | turn=24 | phase=mine exploration | navPhase=not called
+[A: #3@123] Round 123 | King peak bytecodes: 9170/20000
+[A: #3@129] Round 129 | King peak bytecodes: 9400/20000
+[A: #12301@206] Round 206 | BYTECODE OVERFLOW (BABY_RAT #12301): started r205 -> ended r206 | turn=202 | phase=upgrade site scan | navPhase=not called
+[A: #12853@206] Round 206 | BYTECODE OVERFLOW (BABY_RAT #12853): started r205 -> ended r206 | turn=202 | phase=upgrade site scan | navPhase=not called
+[A: #12301@370] Round 370 | BYTECODE OVERFLOW (BABY_RAT #12301): started r369 -> ended r370 | turn=365 | phase=upgrade site scan | navPhase=not called
+[server]                     uravt (B) wins (round 422)
+BUILD SUCCESSFUL in 48s
+
+===== hatefullattice =====
+[A: #1@55] Round 55 | Spawn blocked | Cheese: 162 | Spawn cost: 80 | Reserve: 1600
+[A: #1@56] Round 56 | Spawn blocked | Cheese: 160 | Spawn cost: 80 | Reserve: 1600
+[A: #1@57] Round 57 | Spawn blocked | Cheese: 158 | Spawn cost: 80 | Reserve: 1600
+[A: #1@57] Round 57 | King BC breakdown: total=14755 (T1=742, preT5=789, T5=313, T4/tail=12647, nearby=7, mapInfos=73)
+[A: #1@57] Round 57 | King peak bytecodes: 16069/20000
+[A: #1@58] Round 58 | Spawn blocked | Cheese: 156 | Spawn cost: 80 | Reserve: 1600
+[A: #1@59] Round 59 | Spawn blocked | Cheese: 154 | Spawn cost: 80 | Reserve: 1600
+[A: #1@60] Round 60 | Spawn blocked | Cheese: 152 | Spawn cost: 80 | Reserve: 1600
+[A: #1@61] Round 61 | Spawn blocked | Cheese: 150 | Spawn cost: 80 | Reserve: 1600
+[A: #1@62] Round 62 | Spawn blocked | Cheese: 148 | Spawn cost: 80 | Reserve: 1600
+[A: #1@63] Round 63 | Spawn blocked | Cheese: 146 | Spawn cost: 70 | Reserve: 1600
+[A: #1@64] Round 64 | Spawn blocked | Cheese: 144 | Spawn cost: 70 | Reserve: 1600
+[A: #1@66] Round 66 | Spawn blocked | Cheese: 160 | Spawn cost: 70 | Reserve: 1600
+[A: #1@66] Round 66 | King BC breakdown: total=16445 (T1=990, preT5=1375, T5=313, T4/tail=13471, nearby=11, mapInfos=73)
+[A: #1@66] Round 66 | King peak bytecodes: 17832/20000
+[A: #1@83] Round 83 | Spawn blocked | Cheese: 156 | Spawn cost: 50 | Reserve: 1600
+[A: #1@84] Round 84 | Spawn blocked | Cheese: 154 | Spawn cost: 50 | Reserve: 1600
+[A: #1@85] Round 85 | Spawn blocked | Cheese: 152 | Spawn cost: 50 | Reserve: 1600
+[A: #1@85] Round 85 | King T5 rat trap at [12, 5] | cheese=132 | traps=1
+[A: #1@85] Round 85 | King BC breakdown: total=15539 (T1=805, preT5=1140, T5=1792, T4/tail=11506, nearby=6, mapInfos=73)
+[A: #1@86] Round 86 | Spawn blocked | Cheese: 130 | Spawn cost: 50 | Reserve: 1600
+[A: #1@87] Round 87 | Spawn blocked | Cheese: 148 | Spawn cost: 50 | Reserve: 1600
+[A: #1@88] Round 88 | Spawn blocked | Cheese: 146 | Spawn cost: 50 | Reserve: 1600
+[A: #1@89] Round 89 | Spawn blocked | Cheese: 144 | Spawn cost: 50 | Reserve: 1600
+[A: #1@90] Round 90 | Spawn blocked | Cheese: 222 | Spawn cost: 50 | Reserve: 1600
+[A: #1@93] Round 93 | Spawn blocked | Cheese: 186 | Spawn cost: 50 | Reserve: 1600
+[A: #1@93] Round 93 | King T5 rat trap at [12, 5] | cheese=166 | traps=1
+[A: #1@94] Round 94 | Spawn blocked | Cheese: 164 | Spawn cost: 50 | Reserve: 1600
+[A: #1@95] Round 95 | Spawn blocked | Cheese: 162 | Spawn cost: 50 | Reserve: 1600
+[A: #1@96] Round 96 | Spawn blocked | Cheese: 160 | Spawn cost: 50 | Reserve: 1600
+[A: #1@97] Round 97 | Spawn blocked | Cheese: 158 | Spawn cost: 50 | Reserve: 1600
+[A: #1@98] Round 98 | Spawn blocked | Cheese: 156 | Spawn cost: 50 | Reserve: 1600
+[A: #1@98] Round 98 | King T5 rat trap at [10, 5] | cheese=136 | traps=1
+[A: #1@99] Round 99 | Spawn blocked | Cheese: 134 | Spawn cost: 50 | Reserve: 1600
+[A: #1@101] Round 101 | Spawn blocked | Cheese: 130 | Spawn cost: 40 | Reserve: 1600
+[A: #1@106] Round 106 | Spawn blocked | Cheese: 140 | Spawn cost: 40 | Reserve: 1600
+[A: #1@107] Round 107 | Spawn blocked | Cheese: 138 | Spawn cost: 40 | Reserve: 1600
+[A: #1@108] Round 108 | Spawn blocked | Cheese: 136 | Spawn cost: 30 | Reserve: 1600
+[A: #1@109] Round 109 | Spawn blocked | Cheese: 134 | Spawn cost: 30 | Reserve: 1600
+[A: #1@110] Round 110 | Spawn blocked | Cheese: 152 | Spawn cost: 30 | Reserve: 1600
+[A: #1@110] Round 110 | King T5 rat trap at [9, 4] | cheese=132 | traps=1
+[A: #1@110] Round 110 | King BC breakdown: total=12679 (T1=662, preT5=861, T5=1686, T4/tail=9206, nearby=4, mapInfos=73)
+[A: #1@111] Round 111 | Spawn blocked | Cheese: 130 | Spawn cost: 30 | Reserve: 1600
+[A: #1@112] Round 112 | Spawn blocked | Cheese: 128 | Spawn cost: 30 | Reserve: 1600
+[A: #1@113] Round 113 | Spawn blocked | Cheese: 126 | Spawn cost: 30 | Reserve: 1600
+[A: #1@114] Round 114 | Spawn blocked | Cheese: 124 | Spawn cost: 30 | Reserve: 1600
+[A: #1@115] Round 115 | Spawn blocked | Cheese: 142 | Spawn cost: 30 | Reserve: 1600
+[A: #1@116] Round 116 | Spawn blocked | Cheese: 140 | Spawn cost: 30 | Reserve: 1600
+[A: #1@117] Round 117 | Spawn blocked | Cheese: 138 | Spawn cost: 30 | Reserve: 1600
+[A: #1@118] Round 118 | Spawn blocked | Cheese: 136 | Spawn cost: 30 | Reserve: 1600
+[A: #1@119] Round 119 | Spawn blocked | Cheese: 134 | Spawn cost: 30 | Reserve: 1600
+[A: #1@120] Round 120 | Spawn blocked | Cheese: 132 | Spawn cost: 30 | Reserve: 1600
+[A: #1@121] Round 121 | Spawn blocked | Cheese: 130 | Spawn cost: 30 | Reserve: 1600
+[A: #1@122] Round 122 | Spawn blocked | Cheese: 128 | Spawn cost: 30 | Reserve: 1600
+[A: #1@123] Round 123 | Spawn blocked | Cheese: 126 | Spawn cost: 30 | Reserve: 1600
+[A: #1@124] Round 124 | Spawn blocked | Cheese: 124 | Spawn cost: 30 | Reserve: 1600
+[A: #1@125] Round 125 | Spawn blocked | Cheese: 122 | Spawn cost: 30 | Reserve: 1600
+[A: #1@127] Round 127 | Spawn blocked | Cheese: 158 | Spawn cost: 30 | Reserve: 1600
+[A: #1@127] Round 127 | King BC breakdown: total=14263 (T1=524, preT5=679, T5=313, T4/tail=12483, nearby=2, mapInfos=73)
+[A: #1@134] Round 134 | Spawn blocked | Cheese: 144 | Spawn cost: 20 | Reserve: 1600
+[A: #1@222] Round 222 | Spawn blocked | Cheese: 88 | Spawn cost: 10 | Reserve: 1600
+[A: #1@223] Round 223 | Spawn blocked | Cheese: 86 | Spawn cost: 10 | Reserve: 1600
+[A: #1@224] Round 224 | Spawn blocked | Cheese: 84 | Spawn cost: 10 | Reserve: 1600
+[A: #1@225] Round 225 | Spawn blocked | Cheese: 82 | Spawn cost: 10 | Reserve: 1600
+[A: #1@226] Round 226 | Spawn blocked | Cheese: 80 | Spawn cost: 10 | Reserve: 1600
+[A: #1@227] Round 227 | Spawn blocked | Cheese: 78 | Spawn cost: 10 | Reserve: 1600
+[A: #1@228] Round 228 | Spawn blocked | Cheese: 76 | Spawn cost: 10 | Reserve: 1600
+[A: #1@229] Round 229 | Spawn blocked | Cheese: 74 | Spawn cost: 10 | Reserve: 1600
+[A: #1@233] Round 233 | Spawn blocked | Cheese: 66 | Spawn cost: 10 | Reserve: 1600
+[A: #1@237] Round 237 | Spawn blocked | Cheese: 58 | Spawn cost: 10 | Reserve: 1600
+[A: #1@245] Round 245 | Spawn blocked | Cheese: 42 | Spawn cost: 10 | Reserve: 1600
+[A: #1@246] Round 246 | Spawn blocked | Cheese: 40 | Spawn cost: 10 | Reserve: 1600
+[A: #1@247] Round 247 | Spawn blocked | Cheese: 38 | Spawn cost: 10 | Reserve: 1600
+[server]                     uravt (B) wins (round 248)
+BUILD SUCCESSFUL in 38s
+
+===== pipes =====
+[A: #2@86] Round 86 | Spawn blocked | Cheese: 15 | Spawn cost: 100 | Reserve: 1600
+[A: #2@86] Round 86 | King BC breakdown: total=13586 (T1=806, preT5=1531, T5=7821, T4/tail=3164, nearby=8, mapInfos=73)
+[A: #2@86] Round 86 | King peak bytecodes: 14779/20000
+[A: #2@89] Round 89 | Spawn blocked | Cheese: 9 | Spawn cost: 100 | Reserve: 1600
+[A: #2@89] Round 89 | King BC breakdown: total=17116 (T1=759, preT5=740, T5=7738, T4/tail=7615, nearby=7, mapInfos=73)
+[A: #2@89] Round 89 | King peak bytecodes: 18435/20000
+[A: #2@90] Round 90 | Spawn blocked | Cheese: 7 | Spawn cost: 100 | Reserve: 1600
+[A: #2@90] Round 90 | King BC breakdown: total=14433 (T1=1140, preT5=1025, T5=8318, T4/tail=3686, nearby=15, mapInfos=80)
+[A: #2@91] Round 91 | Spawn blocked | Cheese: 5 | Spawn cost: 100 | Reserve: 1600
+[A: #2@91] Round 91 | King BC breakdown: total=14170 (T1=1071, preT5=986, T5=8242, T4/tail=3607, nearby=14, mapInfos=80)
+[A: #2@92] Round 92 | Spawn blocked | Cheese: 3 | Spawn cost: 100 | Reserve: 1600
+[A: #2@93] Round 93 | Spawn blocked | Cheese: 1 | Spawn cost: 100 | Reserve: 1600
+[A: #2@94] Round 94 | Spawn blocked | Cheese: 1 | Spawn cost: 100 | Reserve: 1600
+[A: #2@95] Round 95 | Spawn blocked | Cheese: 1 | Spawn cost: 100 | Reserve: 1600
+[A: #2@96] Round 96 | Spawn blocked | Cheese: 1 | Spawn cost: 100 | Reserve: 1600
+[A: #2@97] Round 97 | Spawn blocked | Cheese: 1 | Spawn cost: 100 | Reserve: 1600
+[A: #2@97] Round 97 | King BC breakdown: total=12469 (T1=865, preT5=818, T5=767, T4/tail=9755, nearby=9, mapInfos=81)
+[A: #2@98] Round 98 | Spawn blocked | Cheese: 1 | Spawn cost: 100 | Reserve: 1600
+[A: #2@99] Round 99 | Spawn blocked | Cheese: 1 | Spawn cost: 100 | Reserve: 1600
+[A: #2@100] Round 100 | Spawn blocked | Cheese: 1 | Spawn cost: 100 | Reserve: 1600
+[A: #2@101] Round 101 | Spawn blocked | Cheese: 1 | Spawn cost: 100 | Reserve: 1600
+[A: #2@101] Round 101 | King BC breakdown: total=16463 (T1=1194, preT5=1091, T5=1061, T4/tail=12853, nearby=16, mapInfos=81)
+[A: #2@102] Round 102 | Spawn blocked | Cheese: 1 | Spawn cost: 100 | Reserve: 1600
+[A: #2@103] Round 103 | Spawn blocked | Cheese: 1 | Spawn cost: 100 | Reserve: 1600
+[A: #2@104] Round 104 | Spawn blocked | Cheese: 1 | Spawn cost: 100 | Reserve: 1600
+[A: #2@105] Round 105 | Spawn blocked | Cheese: 1 | Spawn cost: 100 | Reserve: 1600
+[A: #2@105] Round 105 | King BC breakdown: total=13398 (T1=1147, preT5=1114, T5=1019, T4/tail=9854, nearby=15, mapInfos=80)
+[A: #2@106] Round 106 | Spawn blocked | Cheese: 1 | Spawn cost: 100 | Reserve: 1600
+[A: #2@107] Round 107 | Spawn blocked | Cheese: 1 | Spawn cost: 100 | Reserve: 1600
+[A: #2@108] Round 108 | Spawn blocked | Cheese: 1 | Spawn cost: 100 | Reserve: 1600
+[A: #2@109] Round 109 | Spawn blocked | Cheese: 1 | Spawn cost: 100 | Reserve: 1600
+[A: #2@109] Round 109 | King BC breakdown: total=13243 (T1=1147, preT5=1114, T5=1019, T4/tail=9699, nearby=15, mapInfos=73)
+[A: #2@110] Round 110 | Spawn blocked | Cheese: 1 | Spawn cost: 100 | Reserve: 1600
+[A: #2@111] Round 111 | Spawn blocked | Cheese: 1 | Spawn cost: 100 | Reserve: 1600
+[A: #2@112] Round 112 | Spawn blocked | Cheese: 1 | Spawn cost: 100 | Reserve: 1600
+[A: #2@113] Round 113 | Spawn blocked | Cheese: 1 | Spawn cost: 100 | Reserve: 1600
+[A: #2@114] Round 114 | Spawn blocked | Cheese: 1 | Spawn cost: 100 | Reserve: 1600
+[A: #2@115] Round 115 | Spawn blocked | Cheese: 1 | Spawn cost: 100 | Reserve: 1600
+[A: #2@116] Round 116 | Spawn blocked | Cheese: 1 | Spawn cost: 100 | Reserve: 1600
+[A: #2@117] Round 117 | Spawn blocked | Cheese: 1 | Spawn cost: 100 | Reserve: 1600
+[A: #2@117] Round 117 | King BC breakdown: total=13266 (T1=865, preT5=818, T5=767, T4/tail=10552, nearby=9, mapInfos=64)
+[server]                     uravt (B) wins (round 131)
+BUILD SUCCESSFUL in 33s
+
+===== mercifullattice =====
+[A: #1@107] Round 107 | Spawn blocked | Cheese: 143 | Spawn cost: 40 | Reserve: 1600
+[A: #1@107] Round 107 | King BC breakdown: total=15820 (T1=571, preT5=821, T5=6729, T4/tail=7435, nearby=3, mapInfos=73)
+[A: #1@107] Round 107 | King peak bytecodes: 17085/20000
+[A: #1@108] Round 108 | Spawn blocked | Cheese: 141 | Spawn cost: 40 | Reserve: 1600
+[A: #1@111] Round 111 | Spawn blocked | Cheese: 135 | Spawn cost: 40 | Reserve: 1600
+[A: #1@111] Round 111 | King BC breakdown: total=16008 (T1=594, preT5=778, T5=4003, T4/tail=10369, nearby=3, mapInfos=64)
+[A: #1@111] Round 111 | King peak bytecodes: 17256/20000
+[A: #1@113] Round 113 | Spawn blocked | Cheese: 131 | Spawn cost: 40 | Reserve: 1600
+[A: #1@115] Round 115 | Spawn blocked | Cheese: 127 | Spawn cost: 30 | Reserve: 1600
+[A: #1@116] Round 116 | Spawn blocked | Cheese: 125 | Spawn cost: 30 | Reserve: 1600
+[A: #1@118] Round 118 | Spawn blocked | Cheese: 116 | Spawn cost: 30 | Reserve: 1600
+[A: #1@121] Round 121 | Spawn blocked | Cheese: 110 | Spawn cost: 30 | Reserve: 1600
+[A: #1@123] Round 123 | Spawn blocked | Cheese: 101 | Spawn cost: 30 | Reserve: 1600
+[A: #1@124] Round 124 | Spawn blocked | Cheese: 119 | Spawn cost: 30 | Reserve: 1600
+[A: #1@127] Round 127 | Spawn blocked | Cheese: 108 | Spawn cost: 30 | Reserve: 1600
+[A: #1@128] Round 128 | Spawn blocked | Cheese: 106 | Spawn cost: 30 | Reserve: 1600
+[A: #1@129] Round 129 | Spawn blocked | Cheese: 104 | Spawn cost: 30 | Reserve: 1600
+[A: #1@130] Round 130 | Spawn blocked | Cheese: 102 | Spawn cost: 30 | Reserve: 1600
+[A: #1@131] Round 131 | Spawn blocked | Cheese: 100 | Spawn cost: 30 | Reserve: 1600
+[A: #1@132] Round 132 | Spawn blocked | Cheese: 98 | Spawn cost: 20 | Reserve: 1600
+[A: #1@133] Round 133 | Spawn blocked | Cheese: 116 | Spawn cost: 20 | Reserve: 1600
+[A: #1@134] Round 134 | Spawn blocked | Cheese: 114 | Spawn cost: 20 | Reserve: 1600
+[A: #1@135] Round 135 | Spawn blocked | Cheese: 112 | Spawn cost: 20 | Reserve: 1600
+[A: #1@136] Round 136 | Spawn blocked | Cheese: 110 | Spawn cost: 20 | Reserve: 1600
+[A: #1@137] Round 137 | Spawn blocked | Cheese: 108 | Spawn cost: 20 | Reserve: 1600
+[A: #1@138] Round 138 | Spawn blocked | Cheese: 106 | Spawn cost: 20 | Reserve: 1600
+[A: #1@139] Round 139 | Spawn blocked | Cheese: 104 | Spawn cost: 20 | Reserve: 1600
+[A: #1@140] Round 140 | Spawn blocked | Cheese: 102 | Spawn cost: 20 | Reserve: 1600
+[A: #1@141] Round 141 | Spawn blocked | Cheese: 100 | Spawn cost: 20 | Reserve: 1600
+[A: #1@142] Round 142 | Spawn blocked | Cheese: 118 | Spawn cost: 20 | Reserve: 1600
+[server]                     uravt (B) wins (round 250)
+BUILD SUCCESSFUL in 45s
+
+===== corridorofdoomanddespair =====
+[A: #13574@3] Round 3 | BYTECODE OVERFLOW (BABY_RAT #13574): started r2 -> ended r3 | turn=1 | phase=mine exploration | navPhase=not called
+[A: #13574@7] Round 7 | BYTECODE OVERFLOW (BABY_RAT #13574): started r6 -> ended r7 | turn=4 | phase=mine exploration | navPhase=not called
+[A: #10565@8] Round 8 | BYTECODE OVERFLOW (BABY_RAT #10565): started r7 -> ended r8 | turn=5 | phase=upgrade site scan | navPhase=not called
+[A: #1@97] Round 97 | Spawn blocked | Cheese: 8 | Spawn cost: 90 | Reserve: 1600
+[A: #1@97] Round 97 | King BC breakdown: total=15979 (T1=994, preT5=1221, T5=320, T4/tail=13180, nearby=12, mapInfos=64)
+[A: #1@97] Round 97 | King peak bytecodes: 17406/20000
+[A: #1@98] Round 98 | Spawn blocked | Cheese: 6 | Spawn cost: 90 | Reserve: 1600
+[A: #1@118] Round 118 | Spawn blocked | Cheese: 90 | Spawn cost: 80 | Reserve: 1600
+[A: #1@124] Round 124 | Spawn blocked | Cheese: 88 | Spawn cost: 80 | Reserve: 1600
+[A: #1@124] Round 124 | King BC breakdown: total=15488 (T1=853, preT5=1018, T5=313, T4/tail=13040, nearby=9, mapInfos=81)
+[A: #1@125] Round 125 | Spawn blocked | Cheese: 86 | Spawn cost: 80 | Reserve: 1600
+[A: #1@126] Round 126 | Spawn blocked | Cheese: 84 | Spawn cost: 80 | Reserve: 1600
+[A: #1@127] Round 127 | Spawn blocked | Cheese: 82 | Spawn cost: 80 | Reserve: 1600
+[A: #1@128] Round 128 | Spawn blocked | Cheese: 80 | Spawn cost: 80 | Reserve: 1600
+[A: #1@129] Round 129 | Spawn blocked | Cheese: 78 | Spawn cost: 80 | Reserve: 1600
+[A: #1@130] Round 130 | Spawn blocked | Cheese: 76 | Spawn cost: 80 | Reserve: 1600
+[A: #1@131] Round 131 | Spawn blocked | Cheese: 74 | Spawn cost: 80 | Reserve: 1600
+[A: #1@132] Round 132 | Spawn blocked | Cheese: 72 | Spawn cost: 80 | Reserve: 1600
+[A: #1@132] Round 132 | King BC breakdown: total=12069 (T1=944, preT5=1123, T5=316, T4/tail=9422, nearby=11, mapInfos=81)
+[A: #1@140] Round 140 | Spawn blocked | Cheese: 96 | Spawn cost: 60 | Reserve: 1600
+[A: #1@149] Round 149 | Spawn blocked | Cheese: 98 | Spawn cost: 60 | Reserve: 1600
+[A: #1@150] Round 150 | Spawn blocked | Cheese: 96 | Spawn cost: 50 | Reserve: 1600
+[A: #1@151] Round 151 | Spawn blocked | Cheese: 94 | Spawn cost: 50 | Reserve: 1600
+[A: #1@153] Round 153 | Spawn blocked | Cheese: 90 | Spawn cost: 50 | Reserve: 1600
+[A: #1@154] Round 154 | Spawn blocked | Cheese: 88 | Spawn cost: 50 | Reserve: 1600
+[A: #1@155] Round 155 | Spawn blocked | Cheese: 86 | Spawn cost: 50 | Reserve: 1600
+[A: #1@156] Round 156 | Spawn blocked | Cheese: 84 | Spawn cost: 50 | Reserve: 1600
+[A: #1@157] Round 157 | Spawn blocked | Cheese: 82 | Spawn cost: 40 | Reserve: 1600
+[A: #1@157] Round 157 | King BC breakdown: total=15838 (T1=930, preT5=1198, T5=758, T4/tail=12688, nearby=9, mapInfos=81)
+[A: #1@158] Round 158 | Spawn blocked | Cheese: 80 | Spawn cost: 40 | Reserve: 1600
+[A: #1@159] Round 159 | Spawn blocked | Cheese: 78 | Spawn cost: 40 | Reserve: 1600
+[A: #1@160] Round 160 | Spawn blocked | Cheese: 76 | Spawn cost: 40 | Reserve: 1600
+[A: #1@161] Round 161 | Spawn blocked | Cheese: 74 | Spawn cost: 40 | Reserve: 1600
+[A: #1@162] Round 162 | Spawn blocked | Cheese: 72 | Spawn cost: 40 | Reserve: 1600
+[A: #1@163] Round 163 | Spawn blocked | Cheese: 70 | Spawn cost: 40 | Reserve: 1600
+[A: #1@164] Round 164 | Spawn blocked | Cheese: 68 | Spawn cost: 30 | Reserve: 1600
+[A: #10565@164] Round 164 | BYTECODE OVERFLOW (BABY_RAT #10565): started r163 -> ended r164 | turn=160 | phase=mine exploration | navPhase=not called
+[A: #1@165] Round 165 | Spawn blocked | Cheese: 66 | Spawn cost: 30 | Reserve: 1600
+[A: #1@165] Round 165 | King BC breakdown: total=15973 (T1=873, preT5=1194, T5=681, T4/tail=12961, nearby=7, mapInfos=81)
+[A: #1@166] Round 166 | Spawn blocked | Cheese: 64 | Spawn cost: 30 | Reserve: 1600
+[A: #1@167] Round 167 | Spawn blocked | Cheese: 62 | Spawn cost: 20 | Reserve: 1600
+[A: #1@168] Round 168 | Spawn blocked | Cheese: 60 | Spawn cost: 20 | Reserve: 1600
+[A: #10565@168] Round 168 | BYTECODE OVERFLOW (BABY_RAT #10565): started r167 -> ended r168 | turn=163 | phase=upgrade site scan | navPhase=not called
+[A: #1@169] Round 169 | Spawn blocked | Cheese: 58 | Spawn cost: 20 | Reserve: 1600
+[A: #1@169] Round 169 | King BC breakdown: total=15139 (T1=771, preT5=893, T5=600, T4/tail=12611, nearby=5, mapInfos=80)
+[A: #1@170] Round 170 | Spawn blocked | Cheese: 56 | Spawn cost: 10 | Reserve: 1600
+[A: #1@171] Round 171 | Spawn blocked | Cheese: 54 | Spawn cost: 10 | Reserve: 1600
+[A: #1@172] Round 172 | Spawn blocked | Cheese: 52 | Spawn cost: 10 | Reserve: 1600
+[A: #1@173] Round 173 | Spawn blocked | Cheese: 50 | Spawn cost: 10 | Reserve: 1600
+[A: #1@174] Round 174 | Spawn blocked | Cheese: 48 | Spawn cost: 10 | Reserve: 1600
+[A: #1@175] Round 175 | Spawn blocked | Cheese: 46 | Spawn cost: 10 | Reserve: 1600
+[A: #1@176] Round 176 | Spawn blocked | Cheese: 44 | Spawn cost: 10 | Reserve: 1600
+[A: #1@177] Round 177 | Spawn blocked | Cheese: 42 | Spawn cost: 10 | Reserve: 1600
+[A: #1@178] Round 178 | Spawn blocked | Cheese: 40 | Spawn cost: 10 | Reserve: 1600
+[A: #1@179] Round 179 | Spawn blocked | Cheese: 38 | Spawn cost: 10 | Reserve: 1600
+[A: #1@180] Round 180 | Spawn blocked | Cheese: 36 | Spawn cost: 10 | Reserve: 1600
+[A: #1@181] Round 181 | Spawn blocked | Cheese: 34 | Spawn cost: 10 | Reserve: 1600
+[A: #1@184] Round 184 | Spawn blocked | Cheese: 28 | Spawn cost: 10 | Reserve: 1600
+[A: #1@192] Round 192 | Spawn blocked | Cheese: 12 | Spawn cost: 10 | Reserve: 1600
+[A: #1@193] Round 193 | Spawn blocked | Cheese: 10 | Spawn cost: 10 | Reserve: 1600
+[server]                     uravt (B) wins (round 194)
+BUILD SUCCESSFUL in 36s
+
+===== starvation =====
+[A: #10092@3] Round 3 | BYTECODE OVERFLOW (BABY_RAT #10092): started r2 -> ended r3 | turn=1 | phase=mine budget defer | navPhase=not called
+[A: #11335@4] Round 4 | BYTECODE OVERFLOW (BABY_RAT #11335): started r3 -> ended r4 | turn=1 | phase=mine exploration | navPhase=not called
+[A: #1@28] Round 28 | Spawn blocked | Cheese: 1361 | Spawn cost: 70 | Reserve: 1600
+[A: #1@33] Round 33 | Spawn blocked | Cheese: 1071 | Spawn cost: 70 | Reserve: 1600
+[A: #1@33] Round 33 | King BC breakdown: total=14123 (T1=618, preT5=671, T5=3702, T4/tail=8868, nearby=4, mapInfos=55)
+[A: #1@33] Round 33 | King peak bytecodes: 15388/20000
+[A: #1@38] Round 38 | Spawn blocked | Cheese: 826 | Spawn cost: 80 | Reserve: 1600
+[A: #1@38] Round 38 | King BC breakdown: total=19274 (T1=917, preT5=886, T5=7773, T4/tail=9434, nearby=9, mapInfos=64)
+[A: #1@39] Round 39 | BYTECODE OVERFLOW (RAT_KING #1): started r38 -> ended r39 | turn=38
+[A: #1@41] Round 41 | Spawn blocked | Cheese: 820 | Spawn cost: 70 | Reserve: 1600
+[A: #1@42] Round 42 | Spawn blocked | Cheese: 818 | Spawn cost: 70 | Reserve: 1600
+[A: #1@42] Round 42 | King BC breakdown: total=15078 (T1=772, preT5=725, T5=3790, T4/tail=9527, nearby=6, mapInfos=55)
+[A: #1@42] Round 42 | King peak bytecodes: 16274/20000
+[A: #1@44] Round 44 | Spawn blocked | Cheese: 814 | Spawn cost: 70 | Reserve: 1600
+[A: #1@44] Round 44 | King T5 rat trap at [11, 2] | cheese=794 | traps=1
+[A: #1@46] Round 46 | Spawn blocked | Cheese: 790 | Spawn cost: 70 | Reserve: 1600
+[A: #1@48] Round 48 | Spawn blocked | Cheese: 781 | Spawn cost: 60 | Reserve: 1600
+[A: #1@51] Round 51 | Spawn blocked | Cheese: 775 | Spawn cost: 60 | Reserve: 1600
+[A: #1@51] Round 51 | King T5 rat trap at [10, 3] | cheese=755 | traps=1
+[A: #1@52] Round 52 | Spawn blocked | Cheese: 753 | Spawn cost: 60 | Reserve: 1600
+[A: #1@55] Round 55 | Spawn blocked | Cheese: 742 | Spawn cost: 50 | Reserve: 1600
+[A: #1@55] Round 55 | King BC breakdown: total=15376 (T1=804, preT5=854, T5=4114, T4/tail=9340, nearby=6, mapInfos=64)
+[A: #1@55] Round 55 | King peak bytecodes: 16729/20000
+[A: #1@57] Round 57 | Spawn blocked | Cheese: 738 | Spawn cost: 40 | Reserve: 1600
+[A: #1@57] Round 57 | King T5 rat trap at [8, 2] | cheese=718 | traps=1
+[A: #1@59] Round 59 | Spawn blocked | Cheese: 714 | Spawn cost: 40 | Reserve: 1600
+[A: #1@61] Round 61 | Spawn blocked | Cheese: 680 | Spawn cost: 40 | Reserve: 1600
+[A: #1@62] Round 62 | Spawn blocked | Cheese: 678 | Spawn cost: 30 | Reserve: 1600
+[A: #1@62] Round 62 | King T5 rat trap at [7, 2] | cheese=658 | traps=1
+[A: #1@64] Round 64 | Spawn blocked | Cheese: 624 | Spawn cost: 30 | Reserve: 1600
+[A: #1@65] Round 65 | Spawn blocked | Cheese: 622 | Spawn cost: 30 | Reserve: 1600
+[A: #1@66] Round 66 | Spawn blocked | Cheese: 620 | Spawn cost: 30 | Reserve: 1600
+[A: #1@67] Round 67 | Spawn blocked | Cheese: 618 | Spawn cost: 30 | Reserve: 1600
+[A: #1@68] Round 68 | Spawn blocked | Cheese: 616 | Spawn cost: 30 | Reserve: 1600
+[A: #1@68] Round 68 | King BC breakdown: total=15439 (T1=554, preT5=591, T5=313, T4/tail=13717, nearby=3, mapInfos=63)
+[A: #1@77] Round 77 | Spawn blocked | Cheese: 348 | Spawn cost: 30 | Reserve: 1600
+[A: #1@77] Round 77 | King BC breakdown: total=12471 (T1=571, preT5=591, T5=313, T4/tail=10732, nearby=3, mapInfos=55)
+[A: #1@78] Round 78 | Spawn blocked | Cheese: 346 | Spawn cost: 30 | Reserve: 1600
+[A: #1@78] Round 78 | King T5 rat trap at [5, 4] | cheese=326 | traps=1
+[A: #1@79] Round 79 | Spawn blocked | Cheese: 324 | Spawn cost: 30 | Reserve: 1600
+[A: #1@80] Round 80 | Spawn blocked | Cheese: 322 | Spawn cost: 30 | Reserve: 1600
+[A: #1@81] Round 81 | Spawn blocked | Cheese: 320 | Spawn cost: 30 | Reserve: 1600
+[A: #1@81] Round 81 | King BC breakdown: total=15939 (T1=926, preT5=952, T5=322, T4/tail=13475, nearby=8, mapInfos=64)
+[A: #1@81] Round 81 | King peak bytecodes: 17358/20000
+[A: #1@82] Round 82 | Spawn blocked | Cheese: 318 | Spawn cost: 20 | Reserve: 1600
+[A: #1@83] Round 83 | Spawn blocked | Cheese: 316 | Spawn cost: 20 | Reserve: 1600
+[A: #1@83] Round 83 | King T5 rat trap at [4, 3] | cheese=296 | traps=1
+[A: #1@84] Round 84 | Spawn blocked | Cheese: 294 | Spawn cost: 20 | Reserve: 1600
+[server]                     uravt (B) wins (round 88)
+BUILD SUCCESSFUL in 27s
+
+===== trapped =====
+[A: #13654@19] Round 19 | BYTECODE OVERFLOW (BABY_RAT #13654): started r18 -> ended r19 | turn=17 | phase=mine exploration | navPhase=not called
+[A: #13166@41] Round 41 | BYTECODE OVERFLOW (BABY_RAT #13166): started r40 -> ended r41 | turn=38 | phase=mine exploration | navPhase=not called
+[A: #1@94] Round 94 | Spawn blocked | Cheese: 0 | Spawn cost: 60 | Reserve: 1600
+[A: #1@95] Round 95 | Spawn blocked | Cheese: 0 | Spawn cost: 60 | Reserve: 1600
+[A: #1@96] Round 96 | Spawn blocked | Cheese: 0 | Spawn cost: 60 | Reserve: 1600
+[A: #1@97] Round 97 | Spawn blocked | Cheese: 0 | Spawn cost: 60 | Reserve: 1600
+[A: #1@97] Round 97 | King peak bytecodes: 11701/20000
+[A: #1@98] Round 98 | Spawn blocked | Cheese: 0 | Spawn cost: 60 | Reserve: 1600
+[A: #1@99] Round 99 | Spawn blocked | Cheese: 0 | Spawn cost: 60 | Reserve: 1600
+[A: #1@100] Round 100 | Spawn blocked | Cheese: 0 | Spawn cost: 60 | Reserve: 1600
+[A: #1@101] Round 101 | Spawn blocked | Cheese: 0 | Spawn cost: 50 | Reserve: 1600
+[A: #1@101] Round 101 | King peak bytecodes: 13159/20000
+[A: #1@102] Round 102 | Spawn blocked | Cheese: 0 | Spawn cost: 50 | Reserve: 1600
+[A: #1@103] Round 103 | Spawn blocked | Cheese: 0 | Spawn cost: 50 | Reserve: 1600
+[A: #1@105] Round 105 | Spawn blocked | Cheese: 0 | Spawn cost: 50 | Reserve: 1600
+[A: #1@105] Round 105 | King BC breakdown: total=12281 (T1=583, preT5=584, T5=515, T4/tail=10335, nearby=3, mapInfos=81)
+[A: #1@105] Round 105 | King peak bytecodes: 13535/20000
+[A: #1@106] Round 106 | Spawn blocked | Cheese: 0 | Spawn cost: 50 | Reserve: 1600
+[A: #1@107] Round 107 | Spawn blocked | Cheese: 0 | Spawn cost: 50 | Reserve: 1600
+[A: #1@109] Round 109 | Spawn blocked | Cheese: 0 | Spawn cost: 40 | Reserve: 1600
+[A: #1@109] Round 109 | King BC breakdown: total=13424 (T1=677, preT5=662, T5=599, T4/tail=11222, nearby=5, mapInfos=81)
+[A: #1@109] Round 109 | King peak bytecodes: 14714/20000
+[A: #1@110] Round 110 | Spawn blocked | Cheese: 0 | Spawn cost: 40 | Reserve: 1600
+[A: #1@111] Round 111 | Spawn blocked | Cheese: 0 | Spawn cost: 40 | Reserve: 1600
+[server]                     uravt (B) wins (round 113)
+BUILD SUCCESSFUL in 31s
+
+===== sittingducks =====
+[A: #11@1] Round 1 | King peak bytecodes: 11403/20000
+[A: #12705@20] Round 20 | BYTECODE OVERFLOW (BABY_RAT #12705): started r19 -> ended r20 | turn=13 | phase=mine exploration | navPhase=not called
+[A: #11@43] Round 43 | Spawn blocked | Cheese: 431 | Spawn cost: 90 | Reserve: 1600
+[A: #11@43] Round 43 | King BC breakdown: total=15134 (T1=1041, preT5=1729, T5=8815, T4/tail=3285, nearby=13, mapInfos=80)
+[A: #11@43] Round 43 | King peak bytecodes: 16417/20000
+[A: #11@44] Round 44 | King BC breakdown: total=12603 (T1=977, preT5=510, T5=210, T4/tail=10642, nearby=12, mapInfos=80)
+[A: #11@50] Round 50 | Spawn blocked | Cheese: 162 | Spawn cost: 100 | Reserve: 1600
+[A: #11@50] Round 50 | King BC breakdown: total=16792 (T1=1577, preT5=883, T5=5441, T4/tail=8627, nearby=11, mapInfos=80)
+[A: #11@50] Round 50 | King peak bytecodes: 18183/20000
+[A: #11@58] Round 58 | Spawn blocked | Cheese: 151 | Spawn cost: 90 | Reserve: 1600
+[A: #11@60] Round 60 | Spawn blocked | Cheese: 137 | Spawn cost: 90 | Reserve: 1600
+[A: #11@60] Round 60 | King BC breakdown: total=18651 (T1=1355, preT5=856, T5=8458, T4/tail=7718, nearby=8, mapInfos=81)
+[A: #11@60] Round 60 | King peak bytecodes: 19348/20000
+[A: #11@61] Round 61 | Spawn blocked | Cheese: 130 | Spawn cost: 90 | Reserve: 1600
+[A: #11@61] Round 61 | King BC breakdown: total=15808 (T1=1271, preT5=817, T5=5045, T4/tail=8411, nearby=7, mapInfos=81)
+[A: #11@65] Round 65 | Spawn blocked | Cheese: 102 | Spawn cost: 80 | Reserve: 1600
+[A: #11@65] Round 65 | King BC breakdown: total=18628 (T1=865, preT5=823, T5=8530, T4/tail=8146, nearby=9, mapInfos=80)
+[A: #11@66] Round 66 | Spawn blocked | Cheese: 95 | Spawn cost: 80 | Reserve: 1600
+[A: #11@66] Round 66 | King BC breakdown: total=15312 (T1=843, preT5=823, T5=4966, T4/tail=8416, nearby=9, mapInfos=80)
+[A: #11@68] Round 68 | Spawn blocked | Cheese: 106 | Spawn cost: 80 | Reserve: 1600
+[A: #11@72] Round 72 | Spawn blocked | Cheese: 83 | Spawn cost: 80 | Reserve: 1600
+[A: #11@72] Round 72 | King BC breakdown: total=18814 (T1=994, preT5=4631, T5=8798, T4/tail=4127, nearby=12, mapInfos=81)
+[A: #11@72] Round 72 | King peak bytecodes: 19511/20000
+[A: #11@101] Round 101 | Spawn blocked | Cheese: 30 | Spawn cost: 30 | Reserve: 1600
+[A: #11@101] Round 101 | King BC breakdown: total=12620 (T1=571, preT5=565, T5=8480, T4/tail=2740, nearby=3, mapInfos=81)
+[A: #11@103] Round 103 | Spawn blocked | Cheese: 26 | Spawn cost: 30 | Reserve: 1600
+[A: #11@103] Round 103 | King BC breakdown: total=15587 (T1=727, preT5=672, T5=4655, T4/tail=9269, nearby=5, mapInfos=81)
+[A: #11@105] Round 105 | Spawn blocked | Cheese: 22 | Spawn cost: 30 | Reserve: 1600
+[A: #11@106] Round 106 | Spawn blocked | Cheese: 20 | Spawn cost: 30 | Reserve: 1600
+[A: #11@107] Round 107 | Spawn blocked | Cheese: 38 | Spawn cost: 30 | Reserve: 1600
+[A: #11@107] Round 107 | King BC breakdown: total=12281 (T1=629, preT5=3380, T5=562, T4/tail=7446, nearby=4, mapInfos=80)
+[A: #11@109] Round 109 | Spawn blocked | Cheese: 29 | Spawn cost: 30 | Reserve: 1600
+[A: #11@111] Round 111 | Spawn blocked | Cheese: 25 | Spawn cost: 30 | Reserve: 1600
+[A: #11@113] Round 113 | Spawn blocked | Cheese: 16 | Spawn cost: 20 | Reserve: 1600
+[A: #11@114] Round 114 | Spawn blocked | Cheese: 14 | Spawn cost: 20 | Reserve: 1600
+[A: #11@115] Round 115 | Spawn blocked | Cheese: 12 | Spawn cost: 20 | Reserve: 1600
+[A: #11@116] Round 116 | Spawn blocked | Cheese: 10 | Spawn cost: 20 | Reserve: 1600
+[A: #11@117] Round 117 | Spawn blocked | Cheese: 8 | Spawn cost: 20 | Reserve: 1600
+[A: #11@118] Round 118 | Spawn blocked | Cheese: 6 | Spawn cost: 20 | Reserve: 1600
+[A: #11@119] Round 119 | Spawn blocked | Cheese: 4 | Spawn cost: 20 | Reserve: 1600
+[A: #11@120] Round 120 | Spawn blocked | Cheese: 2 | Spawn cost: 20 | Reserve: 1600
+[A: #11@121] Round 121 | Spawn blocked | Cheese: 0 | Spawn cost: 20 | Reserve: 1600
+[A: #11@122] Round 122 | Spawn blocked | Cheese: 0 | Spawn cost: 20 | Reserve: 1600
+[A: #11@123] Round 123 | Spawn blocked | Cheese: 0 | Spawn cost: 20 | Reserve: 1600
+[A: #11@124] Round 124 | Spawn blocked | Cheese: 0 | Spawn cost: 20 | Reserve: 1600
+[A: #11@125] Round 125 | Spawn blocked | Cheese: 0 | Spawn cost: 20 | Reserve: 1600
+[A: #11@125] Round 125 | King BC breakdown: total=13057 (T1=575, preT5=4211, T5=476, T4/tail=7531, nearby=2, mapInfos=80)
+[A: #11@126] Round 126 | Spawn blocked | Cheese: 0 | Spawn cost: 20 | Reserve: 1600
+[A: #11@127] Round 127 | Spawn blocked | Cheese: 0 | Spawn cost: 20 | Reserve: 1600
+[A: #11@128] Round 128 | Spawn blocked | Cheese: 0 | Spawn cost: 20 | Reserve: 1600
+[A: #11@129] Round 129 | Spawn blocked | Cheese: 0 | Spawn cost: 20 | Reserve: 1600
+[A: #11@132] Round 132 | Spawn blocked | Cheese: 0 | Spawn cost: 20 | Reserve: 1600
+[A: #11@134] Round 134 | Spawn blocked | Cheese: 0 | Spawn cost: 20 | Reserve: 1600
+[A: #11@135] Round 135 | Spawn blocked | Cheese: 0 | Spawn cost: 20 | Reserve: 1600
+[A: #11@137] Round 137 | Spawn blocked | Cheese: 0 | Spawn cost: 20 | Reserve: 1600
+[A: #11@138] Round 138 | Spawn blocked | Cheese: 0 | Spawn cost: 20 | Reserve: 1600
+[server]                     uravt (B) wins (round 138)
+BUILD SUCCESSFUL in 26s
+
+===== popthecork =====
+[A: #10858@4] Round 4 | BYTECODE OVERFLOW (BABY_RAT #10858): started r3 -> ended r4 | turn=1 | phase=mine budget defer | navPhase=not called
+[A: #11837@7] Round 7 | BYTECODE OVERFLOW (BABY_RAT #11837): started r6 -> ended r7 | turn=5 | phase=mine exploration | navPhase=not called
+[A: #10858@12] Round 12 | BYTECODE OVERFLOW (BABY_RAT #10858): started r11 -> ended r12 | turn=8 | phase=mine exploration | navPhase=not called
+[A: #5@30] Round 30 | King peak bytecodes: 8013/20000
+[A: #5@79] Round 79 | Spawn blocked | Cheese: 89 | Spawn cost: 30 | Reserve: 1600
+[A: #5@80] Round 80 | Spawn blocked | Cheese: 87 | Spawn cost: 30 | Reserve: 1600
+[A: #5@81] Round 81 | Spawn blocked | Cheese: 85 | Spawn cost: 30 | Reserve: 1600
+[A: #5@81] Round 81 | King BC breakdown: total=13758 (T1=697, preT5=993, T5=552, T4/tail=11252, nearby=4, mapInfos=64)
+[A: #5@81] Round 81 | King peak bytecodes: 15085/20000
+[A: #5@82] Round 82 | Spawn blocked | Cheese: 83 | Spawn cost: 20 | Reserve: 1600
+[A: #5@83] Round 83 | Spawn blocked | Cheese: 81 | Spawn cost: 20 | Reserve: 1600
+[A: #5@84] Round 84 | Spawn blocked | Cheese: 79 | Spawn cost: 20 | Reserve: 1600
+[A: #5@85] Round 85 | Spawn blocked | Cheese: 77 | Spawn cost: 20 | Reserve: 1600
+[A: #5@86] Round 86 | Spawn blocked | Cheese: 75 | Spawn cost: 20 | Reserve: 1600
+[A: #5@87] Round 87 | Spawn blocked | Cheese: 73 | Spawn cost: 20 | Reserve: 1600
+[A: #5@88] Round 88 | Spawn blocked | Cheese: 71 | Spawn cost: 20 | Reserve: 1600
+[A: #5@89] Round 89 | Spawn blocked | Cheese: 69 | Spawn cost: 20 | Reserve: 1600
+[A: #5@90] Round 90 | Spawn blocked | Cheese: 67 | Spawn cost: 20 | Reserve: 1600
+[A: #5@91] Round 91 | Spawn blocked | Cheese: 65 | Spawn cost: 20 | Reserve: 1600
+[A: #5@92] Round 92 | Spawn blocked | Cheese: 63 | Spawn cost: 20 | Reserve: 1600
+[A: #5@93] Round 93 | Spawn blocked | Cheese: 61 | Spawn cost: 20 | Reserve: 1600
+[A: #5@94] Round 94 | Spawn blocked | Cheese: 49 | Spawn cost: 20 | Reserve: 1600
+[A: #5@95] Round 95 | Spawn blocked | Cheese: 47 | Spawn cost: 20 | Reserve: 1600
+[A: #5@96] Round 96 | Spawn blocked | Cheese: 35 | Spawn cost: 20 | Reserve: 1600
+[A: #5@97] Round 97 | Spawn blocked | Cheese: 33 | Spawn cost: 20 | Reserve: 1600
+[A: #5@98] Round 98 | Spawn blocked | Cheese: 31 | Spawn cost: 20 | Reserve: 1600
+[A: #5@102] Round 102 | Spawn blocked | Cheese: 23 | Spawn cost: 20 | Reserve: 1600
+[A: #5@105] Round 105 | Spawn blocked | Cheese: 7 | Spawn cost: 20 | Reserve: 1600
+[A: #5@105] Round 105 | King BC breakdown: total=12188 (T1=736, preT5=769, T5=560, T4/tail=9859, nearby=4, mapInfos=64)
+[A: #5@106] Round 106 | Spawn blocked | Cheese: 5 | Spawn cost: 10 | Reserve: 1600
+[server]                     uravt (B) wins (round 107)
+BUILD SUCCESSFUL in 24s
+
+===== minimaze =====
+[A: #11823@3] Round 3 | BYTECODE OVERFLOW (BABY_RAT #11823): started r2 -> ended r3 | turn=1 | phase=mine exploration | navPhase=not called
+[A: #11473@4] Round 4 | BYTECODE OVERFLOW (BABY_RAT #11473): started r3 -> ended r4 | turn=1 | phase=mine exploration | navPhase=not called
+[A: #5@5] Round 5 | King peak bytecodes: 8742/20000
+[A: #11473@246] Round 246 | BYTECODE OVERFLOW (BABY_RAT #11473): started r245 -> ended r246 | turn=242 | phase=mine budget defer | navPhase=not called
+[A: #11473@270] Round 270 | BYTECODE OVERFLOW (BABY_RAT #11473): started r269 -> ended r270 | turn=265 | phase=mine exploration | navPhase=not called
+[A: #11473@278] Round 278 | BYTECODE OVERFLOW (BABY_RAT #11473): started r277 -> ended r278 | turn=272 | phase=mine exploration | navPhase=not called
+[A: #11473@286] Round 286 | BYTECODE OVERFLOW (BABY_RAT #11473): started r285 -> ended r286 | turn=279 | phase=mine exploration | navPhase=not called
+[A: #11473@298] Round 298 | BYTECODE OVERFLOW (BABY_RAT #11473): started r297 -> ended r298 | turn=290 | phase=upgrade site scan | navPhase=not called
+[A: #5@319] Round 319 | King peak bytecodes: 8864/20000
+[server]                     uravt (B) wins (round 514)
+BUILD SUCCESSFUL in 39s
+
+===== canyoudig =====
+[A: #11746@8] Round 8 | BYTECODE OVERFLOW (BABY_RAT #11746): started r7 -> ended r8 | turn=5 | phase=mine exploration | navPhase=not called
+[A: #1@29] Round 29 | King BC breakdown: total=12260 (T1=1589, preT5=4698, T5=177, T4/tail=5532, nearby=13, mapInfos=55)
+[A: #1@29] Round 29 | King peak bytecodes: 13362/20000
+[A: #1@54] Round 54 | Spawn blocked | Cheese: 144 | Spawn cost: 70 | Reserve: 1600
+[A: #1@55] Round 55 | Spawn blocked | Cheese: 142 | Spawn cost: 70 | Reserve: 1600
+[A: #1@55] Round 55 | King BC breakdown: total=14810 (T1=1509, preT5=3666, T5=1262, T4/tail=8109, nearby=21, mapInfos=55)
+[A: #1@55] Round 55 | King peak bytecodes: 16317/20000
+[A: #1@56] Round 56 | King BC breakdown: total=12049 (T1=1584, preT5=3987, T5=213, T4/tail=6001, nearby=22, mapInfos=55)
+[A: #1@57] Round 57 | Spawn blocked | Cheese: 133 | Spawn cost: 70 | Reserve: 1600
+[A: #1@57] Round 57 | King BC breakdown: total=15913 (T1=1543, preT5=4669, T5=1252, T4/tail=8185, nearby=21, mapInfos=55)
+[A: #1@57] Round 57 | King peak bytecodes: 17434/20000
+[A: #1@60] Round 60 | Spawn blocked | Cheese: 107 | Spawn cost: 70 | Reserve: 1600
+[A: #1@60] Round 60 | King BC breakdown: total=13352 (T1=1295, preT5=3352, T5=1094, T4/tail=7347, nearby=17, mapInfos=55)
+[A: #1@62] Round 62 | Spawn blocked | Cheese: 98 | Spawn cost: 70 | Reserve: 1600
+[A: #1@62] Round 62 | King BC breakdown: total=14378 (T1=1281, preT5=4434, T5=1049, T4/tail=7350, nearby=16, mapInfos=55)
+[A: #1@65] Round 65 | Spawn blocked | Cheese: 47 | Spawn cost: 60 | Reserve: 1600
+[A: #1@67] Round 67 | Spawn blocked | Cheese: 28 | Spawn cost: 60 | Reserve: 1600
+[A: #1@68] Round 68 | King BC breakdown: total=12795 (T1=1403, preT5=2839, T5=210, T4/tail=8079, nearby=19, mapInfos=54)
+[A: #1@69] Round 69 | King BC breakdown: total=15175 (T1=1468, preT5=667, T5=210, T4/tail=12566, nearby=19, mapInfos=54)
+[A: #1@70] Round 70 | Spawn blocked | Cheese: 22 | Spawn cost: 60 | Reserve: 1600
+[A: #1@71] Round 71 | BYTECODE OVERFLOW (RAT_KING #1): started r70 -> ended r71 | turn=70
+[A: #1@72] Round 72 | Spawn blocked | Cheese: 0 | Spawn cost: 50 | Reserve: 1600
+[A: #1@72] Round 72 | King BC breakdown: total=19754 (T1=1503, preT5=3666, T5=7880, T4/tail=6441, nearby=19, mapInfos=54)
+[A: #1@73] Round 73 | BYTECODE OVERFLOW (RAT_KING #1): started r72 -> ended r73 | turn=71
+[A: #1@74] Round 74 | Spawn blocked | Cheese: 0 | Spawn cost: 50 | Reserve: 1600
+[A: #1@74] Round 74 | King BC breakdown: total=19230 (T1=1507, preT5=3749, T5=11089, T4/tail=2621, nearby=19, mapInfos=54)
+[A: #1@74] Round 74 | King peak bytecodes: 19927/20000
+[A: #1@75] Round 75 | Spawn blocked | Cheese: 0 | Spawn cost: 50 | Reserve: 1600
+[A: #1@76] Round 76 | BYTECODE OVERFLOW (RAT_KING #1): started r75 -> ended r76 | turn=73
+[server]                     uravt (B) wins (round 78)
+BUILD SUCCESSFUL in 23s
+
+===== whatsthecatdoin =====
+[A: #12356@3] Round 3 | BYTECODE OVERFLOW (BABY_RAT #12356): started r2 -> ended r3 | turn=1 | phase=mine budget defer | navPhase=not called
+[A: #13156@12] Round 12 | BYTECODE OVERFLOW (BABY_RAT #13156): started r11 -> ended r12 | turn=9 | phase=upgrade site scan | navPhase=not called
+[A: #5@83] Round 83 | Spawn blocked | Cheese: 81 | Spawn cost: 100 | Reserve: 1600
+[A: #5@179] Round 179 | Spawn blocked | Cheese: 13 | Spawn cost: 90 | Reserve: 1600
+[A: #5@181] Round 181 | Spawn blocked | Cheese: 9 | Spawn cost: 90 | Reserve: 1600
+[A: #5@182] Round 182 | Spawn blocked | Cheese: 7 | Spawn cost: 90 | Reserve: 1600
+[server]                     uravt (B) wins (round 182)
+BUILD SUCCESSFUL in 28s
+Finished 11/29/2026 18:58:26

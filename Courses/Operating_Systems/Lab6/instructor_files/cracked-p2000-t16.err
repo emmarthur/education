@@ -1,0 +1,17 @@
+thread: 13   378.19 sec  cracked:     117    failed:      15   total:     132
+thread:  5   378.33 sec  cracked:     103    failed:      23   total:     126
+thread: 15   378.68 sec  cracked:     111    failed:      21   total:     132
+thread: 10   378.77 sec  cracked:      94    failed:      26   total:     120
+thread:  4   379.08 sec  cracked:      96    failed:      20   total:     116
+thread:  1   379.11 sec  cracked:      83    failed:      29   total:     112
+thread:  9   379.22 sec  cracked:     107    failed:      21   total:     128
+thread: 12   380.01 sec  cracked:     115    failed:      18   total:     133
+thread: 11   380.26 sec  cracked:     100    failed:      24   total:     124
+thread:  8   380.71 sec  cracked:     102    failed:      24   total:     126
+thread:  6   380.75 sec  cracked:     105    failed:      24   total:     129
+thread:  7   381.08 sec  cracked:      96    failed:      27   total:     123
+thread: 14   381.15 sec  cracked:      98    failed:      23   total:     121
+thread:  0   383.08 sec  cracked:     104    failed:      22   total:     126
+thread:  2   383.67 sec  cracked:     106    failed:      23   total:     129
+thread:  3   383.84 sec  cracked:      98    failed:      25   total:     123
+total:  16   383.84 sec  cracked:    1635    failed:     365   total:    2000

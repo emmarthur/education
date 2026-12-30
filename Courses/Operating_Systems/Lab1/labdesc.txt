@@ -1,0 +1,99 @@
+might be some things in here that make it easier to complete. 
+This is an individual assignment. 
+Submit a single gzipped tar file to Canvas. If you don’t know how to create a gzipped tar file, 
+you need to learn before you submit this assignment. Do not just tar up all the junk in your 
+development directory and submit that into Canvas. Look to see if there is a helpful target in 
+the Makefile. It will be a 20% deduction if I see a bunch of junk like .o files, executable 
+files, revision control files, or editor droppings in the tar file you submit. 
+Memory allocator – vikalloc 
+You know you’ve been itching to do this, so finally, here is your opportunity. Write you own 
+malloc() replacement. You are going to write functions called vikalloc(),  vikfree(), 
+vikcalloc(), vikrealloc(), and vikstrdup(). Your code must not make any use 
+of any of the malloc() functions. You can use brk() and sbrk() for requesting or 
+returning portions of the heap. You will manage the memory that is allocated. You will be using 
+a doubly linked list to manage memory. You’ll get a lot of practice with that and accounting for 
+every byte of memory allocated. 
+You may notice this line in the man page for brk()/sbrk(): 
+Avoid using brk() and sbrk(): the malloc(3) memory allocation package is the 
+portable and comfortable way of allocating memory. 
+Ha!!! As an accomplished C developer and kernel hacker, you are empowered to use brk() 
+and sbrk() system functions to write your own luxuriously comfortable heap manager. 
+There are a lot of various examples of malloc() source code out there. I encourage you to 
+not rely on those and learn this on your own. 
+Your implementation of vikalloc() (and the other functions) must be done in a file called 
+vikalloc.c. You must put your main() in a separate file. I have provided files 
+vikalloc.h, vikalloc.c, vikalloc_dump.c, main.c, and Makefile. Read the 
+comments in those files. 
+Anytime you call sbrk() to request more memory from the kernel for your code, you must 
+call sbrk() with a multiple of min_sbrk_size (it’s a variable defined in vikalloc.c) 
+bytes. Use the smallest multiple of min_sbrk_size that will hold the number of bytes 
+requested by the user (plus any overhead from heap management data structure). Avoid 
+making extra calls to brk() and sbrk(). Each call to either of those functions requires your 
+process to switch into kernel mode and then back to user mode, which slows it down. My 
+vikalloc code has exactly one call to brk() and exactly 1 call to sbrk(). The testing code 
+is exempt from this (testing is expected to be slow).  
+Fall 2025 
+Page 1 of 5 
+R. Jesse Chaney 
+CS 532 Op Sys Fundamentals 
+Lab 1  
+You must have a Makefile that builds your project. I have placed a sample Makefile, the 
+vikalloc.h, vikalloc_dump.c, vikalloc.c, and main.c in the following directory 
+on babbage: 
+~rchaney/Classes/cs532/Labs/Lab1 
+You can make whatever changes for debugging you want to the vikalloc.h , 
+vikalloc_dump.c, or main.c files, but know that I will replace them when I run the tests 
+for your grade. So, if you do make changes, make sure your code works with the original files 
+before you submit into Canvas. The Makefile from the Lab1 directory should work for you 
+without modification. Don’t remove any of the gcc diagnostic flags, I’ll deduct 5% for each one 
+that is missing. 
+Be sure to test your code. The main.c file has a few tests in it, and it may evolve as I generate 
+more tests. The file main.c may be updated with more tests when I grade your assignment. 
+You can check back with it. Just because a test does not fail (seg-fault), it is not a guarantee that 
+the result is correct. You need to actually look at the output your code produces from 
+vikalloc_dump2(). 
+Functions you’ll need to write are: 
+void *vikalloc(size_t size); 
+void *vikcalloc(size_t, size_t); 
+void *vikrealloc(void *, size_t);  
+void vikfree(void *ptr); 
+void vikalloc_reset(void); 
+void *vikstrdup(const char *s); 
+Look in the vikalloc.h file, in the Lab1 directory on babbage, for descriptions of the 
+above functions. The file vikalloc.c gives you the empty functions to begin writing the 
+code. 
+You’ll notice that the vikalloc.c gives you a couple extra functions: init_streams(), 
+vikalloc_set_verbose(), vikalloc_set_log(), and vikalloc_dump2(). The 
+init_streams() and vikalloc_set_log() work together so you can specify an 
+output stream for all diagnostic output from your code. All diagnostic output must be written 
+to the stream vikalloc_log_stream. This defaults to stderr but can be changed with a 
+call to  vikalloc_set_log(), as is done in the getopt() code in main.c. The output 
+from the vikalloc_dump2() function is the primary way that I will use to check the 
+correctness of your code. You should not make changes to it. The actual code for 
+vikalloc_dump2() lives in the vikalloc_dump.c file. The vikalloc_set_min() 
+function allows you (or me) to change the multiple for size of memory allocated when you call 
+sbrk(). You should always call sbrk() with a multiple of the min_sbrk_size variable. 
+Fall 2025 
+Page 2 of 5 
+R. Jesse Chaney 
+CS 532 Op Sys Fundamentals 
+Lab 1  
+There are a couple module level variables and macros at the top of the vikalloc.c  file to 
+guide your start. Read them; they may be very helpful. 
+You must use the data structure heap_block_t exactly as shown in the viklloc.h file. Do 
+not make any changes to the structure. 
+You won’t be able to make any calls to the regular malloc() functions in your code. If you do, 
+you will see some U-G-L-Y seg-faults. 
+You must use the following gcc command line options (with gcc as your compiler) in your 
+Makefile when compiling your code (which are already in the provided Makefile, so this 
+should be easy): -g -Wall  -Wshadow  -Wunreachable-code  -Wredundant-decls  -Wextra  -Wmissing-declarations  -Wold-style-definition  -Wmissing-prototypes  -Wdeclaration-after-statement -Wunsafe-loop-optimizations 
+Be sure your code does not generate any errors or warnings when compiled. Hunt down and 
+fix all warnings in your code. Warnings from compilation of your code will be a 20% deduction. 
+I recommend you add -Werror into your list of CFLAGS. This will force all compiler warning 
+to be elevated to error and stop compilation, forcing you to address the issue immediately. 
+Testing your code will be done with the vikalloc_test.bash script. It is still in early 
+stages of development, so I recommend you make a symbolic link to it. That way, if I change to 
+fix something in it, you’ll get the new script. It is a pretty boring script, you are welcome to look 
+at it. The good thing about the testing script is that it is quick and easy to run and see how you 
+are doing. On the other hand, for some of you, it will thwart your creativity. The objective is to 
+get a good grade on the assignment. Be creative afterward.

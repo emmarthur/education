@@ -1,0 +1,1032 @@
+﻿Started 12/01/2026 16:42:22 | finalsbot (A) vs uravt (B)
+===== DefaultLarge (1/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on DefaultLarge
+[A: #12688@96] BYTECODE EXCEEDED LAST TURN
+[A: #10998@97] BYTECODE EXCEEDED LAST TURN
+[A: #10647@137] BYTECODE EXCEEDED LAST TURN
+[A: #10722@139] BYTECODE EXCEEDED LAST TURN
+[A: #11809@140] BYTECODE EXCEEDED LAST TURN
+[A: #10555@141] BYTECODE EXCEEDED LAST TURN
+[A: #10602@142] BYTECODE EXCEEDED LAST TURN
+[A: #13404@143] BYTECODE EXCEEDED LAST TURN
+[A: #10239@144] BYTECODE EXCEEDED LAST TURN
+[A: #13283@145] BYTECODE EXCEEDED LAST TURN
+[A: #13656@146] BYTECODE EXCEEDED LAST TURN
+[A: #10239@147] BYTECODE EXCEEDED LAST TURN
+[A: #11638@200] BYTECODE EXCEEDED LAST TURN
+[A: #13449@224] BYTECODE EXCEEDED LAST TURN
+[server]                     uravt (B) wins (round 228)
+[server] Reason: The winning team destroyed all of the enemy team's rat kings.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 1m 1s
+2 actionable tasks: 1 executed, 1 up-to-date
+===== DefaultMedium (2/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on DefaultMedium
+[server]                     uravt (B) wins (round 223)
+[server] Reason: The winning team destroyed all of the enemy team's rat kings.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 44s
+2 actionable tasks: 1 executed, 1 up-to-date
+===== DefaultSmall (3/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on DefaultSmall
+[A: #13206@25] BYTECODE EXCEEDED LAST TURN
+[A: #10447@87] BYTECODE EXCEEDED LAST TURN
+[A: #10447@93] BYTECODE EXCEEDED LAST TURN
+[server]                     uravt (B) wins (round 204)
+[server] Reason: The winning team destroyed all of the enemy team's rat kings.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 29s
+2 actionable tasks: 1 executed, 1 up-to-date
+===== EscapeTheNight (4/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on EscapeTheNight
+[A: #12699@275] BYTECODE EXCEEDED LAST TURN
+[A: #10129@352] BYTECODE EXCEEDED LAST TURN
+[server]                   finalsbot (A) wins (round 579)
+[server] Reason: The winning team destroyed all of the enemy team's rat kings.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 48s
+2 actionable tasks: 1 executed, 1 up-to-date
+===== Meow (5/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on Meow
+[A: #11442@170] BYTECODE EXCEEDED LAST TURN
+[server]                     uravt (B) wins (round 657)
+[server] Reason: The winning team destroyed all of the enemy team's rat kings.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 41s
+2 actionable tasks: 1 executed, 1 up-to-date
+===== Nofreecheese (6/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on Nofreecheese
+[A: #10446@61] BYTECODE EXCEEDED LAST TURN
+[A: #11137@66] BYTECODE EXCEEDED LAST TURN
+[A: #12531@346] BYTECODE EXCEEDED LAST TURN
+[A: #12531@351] BYTECODE EXCEEDED LAST TURN
+[A: #10371@396] BYTECODE EXCEEDED LAST TURN
+[A: #13727@403] BYTECODE EXCEEDED LAST TURN
+[server]                     uravt (B) wins (round 441)
+[server] Reason: The winning team destroyed all of the enemy team's rat kings.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 51s
+2 actionable tasks: 1 executed, 1 up-to-date
+===== TheHeist (7/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on TheHeist
+[A: #10858@864] BYTECODE EXCEEDED LAST TURN
+[A: #3@865] BYTECODE EXCEEDED LAST TURN
+[server]                   finalsbot (A) wins (round 878)
+[server] Reason: The winning team had more points at the end of the game.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 57s
+2 actionable tasks: 1 executed, 1 up-to-date
+===== ZeroDay (8/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on ZeroDay
+[A: #13283@374] BYTECODE EXCEEDED LAST TURN
+[A: #12167@525] BYTECODE EXCEEDED LAST TURN
+[server]                     uravt (B) wins (round 608)
+[server] Reason: The winning team destroyed all of the enemy team's rat kings.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 44s
+2 actionable tasks: 1 executed, 1 up-to-date
+===== arrows (9/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on arrows
+[server]                     uravt (B) wins (round 455)
+[server] Reason: The winning team destroyed all of the enemy team's rat kings.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 32s
+2 actionable tasks: 1 executed, 1 up-to-date
+===== averyfineline (10/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on averyfineline
+[A: #10548@63] BYTECODE EXCEEDED LAST TURN
+[A: #14081@82] BYTECODE EXCEEDED LAST TURN
+[A: #11047@88] BYTECODE EXCEEDED LAST TURN
+[A: #11047@92] BYTECODE EXCEEDED LAST TURN
+[server]                     uravt (B) wins (round 208)
+[server] Reason: The winning team destroyed all of the enemy team's rat kings.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 27s
+2 actionable tasks: 1 executed, 1 up-to-date
+===== averystrangespace (11/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on averystrangespace
+[server]                     uravt (B) wins (round 2000)
+[server] Reason: The winning team had more points at the end of the game.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 1m 40s
+2 actionable tasks: 1 executed, 1 up-to-date
+===== canyoudig (12/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on canyoudig
+[server]                     uravt (B) wins (round 155)
+[server] Reason: The winning team destroyed all of the enemy team's rat kings.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 30s
+2 actionable tasks: 1 executed, 1 up-to-date
+===== cheesebottles (13/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on cheesebottles
+[server]                   finalsbot (A) wins (round 944)
+[server] Reason: The winning team destroyed all of the enemy team's rat kings.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 53s
+2 actionable tasks: 1 executed, 1 up-to-date
+===== cheesefarm (14/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on cheesefarm
+[A: #12511@121] BYTECODE EXCEEDED LAST TURN
+[A: #12511@123] BYTECODE EXCEEDED LAST TURN
+[A: #11711@254] BYTECODE EXCEEDED LAST TURN
+[A: #12946@372] BYTECODE EXCEEDED LAST TURN
+[B: #11826@525] GameActionException
+[B: #11826@525] battlecode.common.GameActionException: Can only move to locations on the map; [18, 30] is not on the map. Currently at location [17, 29]
+[B: #11826@525] 	at battlecode.world.RobotControllerImpl.assertCanMove(RobotControllerImpl.java:816)
+[B: #11826@525] 	at battlecode.world.RobotControllerImpl.move(RobotControllerImpl.java:883)
+[B: #11826@525] 	at uravt.Pathfinding.Pathfinding.attemptMove(Pathfinding.java:119)
+[B: #11826@525] 	at uravt.BabyRatBehaviors.BRScavengeRatPickup.execute(BRScavengeRatPickup.java:126)
+[B: #11826@525] 	at uravt.BabyRat.runBabyRat(BabyRat.java:177)
+[B: #11826@525] 	at uravt.RobotPlayer.run(RobotPlayer.java:93)
+[B: #11826@525] 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+[B: #11826@525] 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+[B: #11826@525] 	at battlecode.instrumenter.SandboxedRobotPlayer.loadAndRunPlayerJava(SandboxedRobotPlayer.java:306)
+[B: #11826@525] 	at battlecode.instrumenter.SandboxedRobotPlayer.loadAndRunPlayer(SandboxedRobotPlayer.java:268)
+[B: #11826@525] 	at battlecode.instrumenter.SandboxedRobotPlayer.lambda$new$2(SandboxedRobotPlayer.java:202)
+[B: #11826@525] 	at java.base/java.lang.Thread.run(Thread.java:1583)
+[server]                     uravt (B) wins (round 526)
+[server] Reason: The winning team destroyed all of the enemy team's rat kings.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 45s
+2 actionable tasks: 1 executed, 1 up-to-date
+===== cheeseguardians (15/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on cheeseguardians
+[A: #14024@565] BYTECODE EXCEEDED LAST TURN
+[A: #10733@588] BYTECODE EXCEEDED LAST TURN
+[A: #10656@628] BYTECODE EXCEEDED LAST TURN
+[A: #11893@631] BYTECODE EXCEEDED LAST TURN
+[server]                     uravt (B) wins (round 718)
+[server] Reason: The winning team destroyed all of the enemy team's rat kings.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 1m 44s
+2 actionable tasks: 1 executed, 1 up-to-date
+===== closeup (16/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on closeup
+[server]                     uravt (B) wins (round 685)
+[server] Reason: The winning team destroyed all of the enemy team's rat kings.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 41s
+2 actionable tasks: 1 executed, 1 up-to-date
+===== corridorofdoomanddespair (17/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on corridorofdoomanddespair
+[server]                     uravt (B) wins (round 224)
+[server] Reason: The winning team destroyed all of the enemy team's rat kings.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 28s
+2 actionable tasks: 1 executed, 1 up-to-date
+===== dirtfulcat (18/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on dirtfulcat
+[server]                     uravt (B) wins (round 517)
+[server] Reason: The winning team destroyed all of the enemy team's rat kings.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 40s
+2 actionable tasks: 1 executed, 1 up-to-date
+===== dirtpassageway (19/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on dirtpassageway
+[A: #11465@124] BYTECODE EXCEEDED LAST TURN
+[A: #13104@129] BYTECODE EXCEEDED LAST TURN
+[A: #11424@157] BYTECODE EXCEEDED LAST TURN
+[server]                     uravt (B) wins (round 303)
+[server] Reason: The winning team destroyed all of the enemy team's rat kings.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 54s
+2 actionable tasks: 1 executed, 1 up-to-date
+===== evileye (20/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on evileye
+[A: #12093@124] BYTECODE EXCEEDED LAST TURN
+[server]                     uravt (B) wins (round 164)
+[server] Reason: The winning team destroyed all of the enemy team's rat kings.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 31s
+2 actionable tasks: 1 executed, 1 up-to-date
+===== hatefullattice (21/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on hatefullattice
+[A: #10018@149] BYTECODE EXCEEDED LAST TURN
+[A: #13526@854] BYTECODE EXCEEDED LAST TURN
+[A: #10379@951] BYTECODE EXCEEDED LAST TURN
+[A: #10754@952] BYTECODE EXCEEDED LAST TURN
+[A: #10162@953] BYTECODE EXCEEDED LAST TURN
+[A: #10569@955] BYTECODE EXCEEDED LAST TURN
+[A: #10569@968] BYTECODE EXCEEDED LAST TURN
+[A: #10162@974] BYTECODE EXCEEDED LAST TURN
+[A: #10152@990] BYTECODE EXCEEDED LAST TURN
+[A: #10206@1023] BYTECODE EXCEEDED LAST TURN
+[A: #10903@1035] BYTECODE EXCEEDED LAST TURN
+[A: #10642@1082] BYTECODE EXCEEDED LAST TURN
+[A: #13293@1186] BYTECODE EXCEEDED LAST TURN
+[A: #12069@1191] BYTECODE EXCEEDED LAST TURN
+[A: #13263@1199] BYTECODE EXCEEDED LAST TURN
+[A: #13967@1307] BYTECODE EXCEEDED LAST TURN
+[A: #11175@1367] BYTECODE EXCEEDED LAST TURN
+[A: #10530@1402] BYTECODE EXCEEDED LAST TURN
+[A: #13396@1417] BYTECODE EXCEEDED LAST TURN
+[A: #10652@1427] BYTECODE EXCEEDED LAST TURN
+[A: #12787@1431] BYTECODE EXCEEDED LAST TURN
+[A: #11681@1567] BYTECODE EXCEEDED LAST TURN
+[A: #11681@1569] BYTECODE EXCEEDED LAST TURN
+[A: #13559@1575] BYTECODE EXCEEDED LAST TURN
+[server]                     uravt (B) wins (round 1597)
+[server] Reason: The winning team destroyed all of the enemy team's rat kings.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 1m 42s
+2 actionable tasks: 1 executed, 1 up-to-date
+===== jail (22/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on jail
+[server]                     uravt (B) wins (round 650)
+[server] Reason: The winning team destroyed all of the enemy team's rat kings.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 40s
+2 actionable tasks: 1 executed, 1 up-to-date
+===== keepout (23/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on keepout
+[A: #11393@98] BYTECODE EXCEEDED LAST TURN
+[A: #13694@335] BYTECODE EXCEEDED LAST TURN
+[A: #10151@493] BYTECODE EXCEEDED LAST TURN
+[A: #12218@504] BYTECODE EXCEEDED LAST TURN
+[A: #10287@510] BYTECODE EXCEEDED LAST TURN
+[A: #11147@513] BYTECODE EXCEEDED LAST TURN
+[A: #11711@662] BYTECODE EXCEEDED LAST TURN
+[A: #12092@664] BYTECODE EXCEEDED LAST TURN
+[A: #11772@920] BYTECODE EXCEEDED LAST TURN
+[A: #11322@922] BYTECODE EXCEEDED LAST TURN
+[server]                     uravt (B) wins (round 1036)
+[server] Reason: The winning team destroyed all of the enemy team's rat kings.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 1m 22s
+2 actionable tasks: 1 executed, 1 up-to-date
+===== knifefight (24/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on knifefight
+[A: #11952@11] BYTECODE EXCEEDED LAST TURN
+[server]                     uravt (B) wins (round 128)
+[server] Reason: The winning team destroyed all of the enemy team's rat kings.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 28s
+2 actionable tasks: 1 executed, 1 up-to-date
+===== mercifullattice (25/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on mercifullattice
+[A: #10019@264] BYTECODE EXCEEDED LAST TURN
+[server]                     uravt (B) wins (round 724)
+[server] Reason: The winning team destroyed all of the enemy team's rat kings.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 44s
+2 actionable tasks: 1 executed, 1 up-to-date
+===== minimaze (26/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on minimaze
+[B: #12051@176] GameActionException
+[B: #12051@176] battlecode.common.GameActionException: Can only move to locations on the map; [18, 46] is not on the map. Currently at location [17, 45]
+[B: #12051@176] 	at battlecode.world.RobotControllerImpl.assertCanMove(RobotControllerImpl.java:816)
+[B: #12051@176] 	at battlecode.world.RobotControllerImpl.move(RobotControllerImpl.java:883)
+[B: #12051@176] 	at uravt.Pathfinding.Pathfinding.attemptMove(Pathfinding.java:119)
+[B: #12051@176] 	at uravt.BabyRatBehaviors.BRScavengeRatPickup.execute(BRScavengeRatPickup.java:104)
+[B: #12051@176] 	at uravt.BabyRat.runBabyRat(BabyRat.java:177)
+[B: #12051@176] 	at uravt.RobotPlayer.run(RobotPlayer.java:93)
+[B: #12051@176] 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+[B: #12051@176] 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+[B: #12051@176] 	at battlecode.instrumenter.SandboxedRobotPlayer.loadAndRunPlayerJava(SandboxedRobotPlayer.java:306)
+[B: #12051@176] 	at battlecode.instrumenter.SandboxedRobotPlayer.loadAndRunPlayer(SandboxedRobotPlayer.java:268)
+[B: #12051@176] 	at battlecode.instrumenter.SandboxedRobotPlayer.lambda$new$2(SandboxedRobotPlayer.java:202)
+[B: #12051@176] 	at java.base/java.lang.Thread.run(Thread.java:1583)
+[A: #13968@366] BYTECODE EXCEEDED LAST TURN
+[A: #10389@373] BYTECODE EXCEEDED LAST TURN
+[B: #13865@456] GameActionException
+[B: #13865@456] battlecode.common.GameActionException: Can only move to locations on the map; [18, 46] is not on the map. Currently at location [17, 45]
+[B: #13865@456] 	at battlecode.world.RobotControllerImpl.assertCanMove(RobotControllerImpl.java:816)
+[B: #13865@456] 	at battlecode.world.RobotControllerImpl.move(RobotControllerImpl.java:883)
+[B: #13865@456] 	at uravt.Pathfinding.Pathfinding.attemptMove(Pathfinding.java:115)
+[B: #13865@456] 	at uravt.BabyRatBehaviors.BRScavengeRatPickup.execute(BRScavengeRatPickup.java:104)
+[B: #13865@456] 	at uravt.BabyRat.runBabyRat(BabyRat.java:177)
+[B: #13865@456] 	at uravt.RobotPlayer.run(RobotPlayer.java:93)
+[B: #13865@456] 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+[B: #13865@456] 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+[B: #13865@456] 	at battlecode.instrumenter.SandboxedRobotPlayer.loadAndRunPlayerJava(SandboxedRobotPlayer.java:306)
+[B: #13865@456] 	at battlecode.instrumenter.SandboxedRobotPlayer.loadAndRunPlayer(SandboxedRobotPlayer.java:268)
+[B: #13865@456] 	at battlecode.instrumenter.SandboxedRobotPlayer.lambda$new$2(SandboxedRobotPlayer.java:202)
+[B: #13865@456] 	at java.base/java.lang.Thread.run(Thread.java:1583)
+[B: #13576@1106] GameActionException
+[B: #13576@1106] battlecode.common.GameActionException: Can only move to locations on the map; [20, 46] is not on the map. Currently at location [21, 45]
+[B: #13576@1106] 	at battlecode.world.RobotControllerImpl.assertCanMove(RobotControllerImpl.java:816)
+[B: #13576@1106] 	at battlecode.world.RobotControllerImpl.move(RobotControllerImpl.java:883)
+[B: #13576@1106] 	at uravt.Pathfinding.Pathfinding.attemptMove(Pathfinding.java:115)
+[B: #13576@1106] 	at uravt.BabyRatBehaviors.BRScavengeRatPickup.execute(BRScavengeRatPickup.java:126)
+[B: #13576@1106] 	at uravt.BabyRat.runBabyRat(BabyRat.java:177)
+[B: #13576@1106] 	at uravt.RobotPlayer.run(RobotPlayer.java:93)
+[B: #13576@1106] 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+[B: #13576@1106] 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+[B: #13576@1106] 	at battlecode.instrumenter.SandboxedRobotPlayer.loadAndRunPlayerJava(SandboxedRobotPlayer.java:306)
+[B: #13576@1106] 	at battlecode.instrumenter.SandboxedRobotPlayer.loadAndRunPlayer(SandboxedRobotPlayer.java:268)
+[B: #13576@1106] 	at battlecode.instrumenter.SandboxedRobotPlayer.lambda$new$2(SandboxedRobotPlayer.java:202)
+[B: #13576@1106] 	at java.base/java.lang.Thread.run(Thread.java:1583)
+[server]                     uravt (B) wins (round 2000)
+[server] Reason: The winning team had more points at the end of the game.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 1m 28s
+2 actionable tasks: 1 executed, 1 up-to-date
+===== peaceinourtime (27/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on peaceinourtime
+[server]                     uravt (B) wins (round 562)
+[server] Reason: The winning team had more points at the end of the game.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 34s
+2 actionable tasks: 1 executed, 1 up-to-date
+===== pipes (28/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on pipes
+[B: #11499@238] Exception
+[B: #11499@238] java.lang.NullPointerException: Cannot read field "team" because the return value of "battlecode.common.RobotController.senseRobotAtLocation(battlecode.common.MapLocation)" is null
+[B: #11499@238] 	at uravt.BabyRatBehaviors.BRThrownCarried.execute(BRThrownCarried.java:45)
+[B: #11499@238] 	at uravt.BabyRat.runBabyRat(BabyRat.java:177)
+[B: #11499@238] 	at uravt.RobotPlayer.run(RobotPlayer.java:93)
+[B: #11499@238] 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+[B: #11499@238] 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+[B: #11499@238] 	at battlecode.instrumenter.SandboxedRobotPlayer.loadAndRunPlayerJava(SandboxedRobotPlayer.java:306)
+[B: #11499@238] 	at battlecode.instrumenter.SandboxedRobotPlayer.loadAndRunPlayer(SandboxedRobotPlayer.java:268)
+[B: #11499@238] 	at battlecode.instrumenter.SandboxedRobotPlayer.lambda$new$2(SandboxedRobotPlayer.java:202)
+[B: #11499@238] 	at java.base/java.lang.Thread.run(Thread.java:1583)
+[B: #12260@415] GameActionException
+[B: #12260@415] battlecode.common.GameActionException: Can only move to locations on the map; [14, 34] is not on the map. Currently at location [15, 33]
+[B: #12260@415] 	at battlecode.world.RobotControllerImpl.assertCanMove(RobotControllerImpl.java:816)
+[B: #12260@415] 	at battlecode.world.RobotControllerImpl.move(RobotControllerImpl.java:883)
+[B: #12260@415] 	at uravt.Pathfinding.Pathfinding.attemptMove(Pathfinding.java:115)
+[B: #12260@415] 	at uravt.BabyRatBehaviors.BRScavengeRatPickup.execute(BRScavengeRatPickup.java:104)
+[B: #12260@415] 	at uravt.BabyRat.runBabyRat(BabyRat.java:177)
+[B: #12260@415] 	at uravt.RobotPlayer.run(RobotPlayer.java:93)
+[B: #12260@415] 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+[B: #12260@415] 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+[B: #12260@415] 	at battlecode.instrumenter.SandboxedRobotPlayer.loadAndRunPlayerJava(SandboxedRobotPlayer.java:306)
+[B: #12260@415] 	at battlecode.instrumenter.SandboxedRobotPlayer.loadAndRunPlayer(SandboxedRobotPlayer.java:268)
+[B: #12260@415] 	at battlecode.instrumenter.SandboxedRobotPlayer.lambda$new$2(SandboxedRobotPlayer.java:202)
+[B: #12260@415] 	at java.base/java.lang.Thread.run(Thread.java:1583)
+[B: #12553@647] GameActionException
+[B: #12553@647] battlecode.common.GameActionException: Can only move to locations on the map; [13, 34] is not on the map. Currently at location [12, 33]
+[B: #12553@647] 	at battlecode.world.RobotControllerImpl.assertCanMove(RobotControllerImpl.java:816)
+[B: #12553@647] 	at battlecode.world.RobotControllerImpl.move(RobotControllerImpl.java:883)
+[B: #12553@647] 	at uravt.Pathfinding.Pathfinding.attemptMove(Pathfinding.java:119)
+[B: #12553@647] 	at uravt.BabyRatBehaviors.BRScavengeRatPickup.execute(BRScavengeRatPickup.java:126)
+[B: #12553@647] 	at uravt.BabyRat.runBabyRat(BabyRat.java:177)
+[B: #12553@647] 	at uravt.RobotPlayer.run(RobotPlayer.java:93)
+[B: #12553@647] 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+[B: #12553@647] 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+[B: #12553@647] 	at battlecode.instrumenter.SandboxedRobotPlayer.loadAndRunPlayerJava(SandboxedRobotPlayer.java:306)
+[B: #12553@647] 	at battlecode.instrumenter.SandboxedRobotPlayer.loadAndRunPlayer(SandboxedRobotPlayer.java:268)
+[B: #12553@647] 	at battlecode.instrumenter.SandboxedRobotPlayer.lambda$new$2(SandboxedRobotPlayer.java:202)
+[B: #12553@647] 	at java.base/java.lang.Thread.run(Thread.java:1583)
+[A: #10564@1060] BYTECODE EXCEEDED LAST TURN
+[A: #13296@1120] BYTECODE EXCEEDED LAST TURN
+[B: #10870@1417] GameActionException
+[B: #10870@1417] battlecode.common.GameActionException: Can only move to locations on the map; [13, 34] is not on the map. Currently at location [14, 33]
+[B: #10870@1417] 	at battlecode.world.RobotControllerImpl.assertCanMove(RobotControllerImpl.java:816)
+[B: #10870@1417] 	at battlecode.world.RobotControllerImpl.move(RobotControllerImpl.java:883)
+[B: #10870@1417] 	at uravt.Pathfinding.Pathfinding.attemptMove(Pathfinding.java:115)
+[B: #10870@1417] 	at uravt.BabyRatBehaviors.BRScavengeRatPickup.execute(BRScavengeRatPickup.java:104)
+[B: #10870@1417] 	at uravt.BabyRat.runBabyRat(BabyRat.java:177)
+[B: #10870@1417] 	at uravt.RobotPlayer.run(RobotPlayer.java:93)
+[B: #10870@1417] 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+[B: #10870@1417] 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+[B: #10870@1417] 	at battlecode.instrumenter.SandboxedRobotPlayer.loadAndRunPlayerJava(SandboxedRobotPlayer.java:306)
+[B: #10870@1417] 	at battlecode.instrumenter.SandboxedRobotPlayer.loadAndRunPlayer(SandboxedRobotPlayer.java:268)
+[B: #10870@1417] 	at battlecode.instrumenter.SandboxedRobotPlayer.lambda$new$2(SandboxedRobotPlayer.java:202)
+[B: #10870@1417] 	at java.base/java.lang.Thread.run(Thread.java:1583)
+[B: #12287@1489] GameActionException
+[B: #12287@1489] battlecode.common.GameActionException: Can only move to locations on the map; [13, 34] is not on the map. Currently at location [12, 33]
+[B: #12287@1489] 	at battlecode.world.RobotControllerImpl.assertCanMove(RobotControllerImpl.java:816)
+[B: #12287@1489] 	at battlecode.world.RobotControllerImpl.move(RobotControllerImpl.java:883)
+[B: #12287@1489] 	at uravt.Pathfinding.Pathfinding.attemptMove(Pathfinding.java:119)
+[B: #12287@1489] 	at uravt.BabyRatBehaviors.BRScavengeRatPickup.execute(BRScavengeRatPickup.java:126)
+[B: #12287@1489] 	at uravt.BabyRat.runBabyRat(BabyRat.java:177)
+[B: #12287@1489] 	at uravt.RobotPlayer.run(RobotPlayer.java:93)
+[B: #12287@1489] 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+[B: #12287@1489] 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+[B: #12287@1489] 	at battlecode.instrumenter.SandboxedRobotPlayer.loadAndRunPlayerJava(SandboxedRobotPlayer.java:306)
+[B: #12287@1489] 	at battlecode.instrumenter.SandboxedRobotPlayer.loadAndRunPlayer(SandboxedRobotPlayer.java:268)
+[B: #12287@1489] 	at battlecode.instrumenter.SandboxedRobotPlayer.lambda$new$2(SandboxedRobotPlayer.java:202)
+[B: #12287@1489] 	at java.base/java.lang.Thread.run(Thread.java:1583)
+[server]                     uravt (B) wins (round 1652)
+[server] Reason: The winning team destroyed all of the enemy team's rat kings.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 1m 22s
+2 actionable tasks: 1 executed, 1 up-to-date
+===== popthecork (29/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on popthecork
+[server]                     uravt (B) wins (round 410)
+[server] Reason: The winning team destroyed all of the enemy team's rat kings.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 38s
+2 actionable tasks: 1 executed, 1 up-to-date
+===== rift (30/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on rift
+[server]                     uravt (B) wins (round 2000)
+[server] Reason: The winning team had more points at the end of the game.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 2m 2s
+2 actionable tasks: 1 executed, 1 up-to-date
+===== safelycontained (31/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on safelycontained
+[A: #11297@287] BYTECODE EXCEEDED LAST TURN
+[A: #12281@289] BYTECODE EXCEEDED LAST TURN
+[A: #10447@326] BYTECODE EXCEEDED LAST TURN
+[A: #12517@327] BYTECODE EXCEEDED LAST TURN
+[A: #10969@379] BYTECODE EXCEEDED LAST TURN
+[A: #10872@382] BYTECODE EXCEEDED LAST TURN
+[A: #12518@388] BYTECODE EXCEEDED LAST TURN
+[A: #10727@389] BYTECODE EXCEEDED LAST TURN
+[A: #12304@412] BYTECODE EXCEEDED LAST TURN
+[A: #11379@413] BYTECODE EXCEEDED LAST TURN
+[A: #10805@443] BYTECODE EXCEEDED LAST TURN
+[A: #12779@445] BYTECODE EXCEEDED LAST TURN
+[A: #12054@464] BYTECODE EXCEEDED LAST TURN
+[A: #10976@488] BYTECODE EXCEEDED LAST TURN
+[A: #14061@515] BYTECODE EXCEEDED LAST TURN
+[A: #13066@546] BYTECODE EXCEEDED LAST TURN
+[A: #11694@583] BYTECODE EXCEEDED LAST TURN
+[A: #12306@587] BYTECODE EXCEEDED LAST TURN
+[A: #11736@589] BYTECODE EXCEEDED LAST TURN
+[server]                     uravt (B) wins (round 599)
+[server] Reason: The winning team destroyed all of the enemy team's rat kings.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 1m 6s
+2 actionable tasks: 1 executed, 1 up-to-date
+===== sittingducks (32/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on sittingducks
+[server]                     uravt (B) wins (round 803)
+[server] Reason: The winning team destroyed all of the enemy team's rat kings.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 54s
+2 actionable tasks: 1 executed, 1 up-to-date
+===== starvation (33/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on starvation
+[A: #11520@113] BYTECODE EXCEEDED LAST TURN
+[A: #11104@136] GameActionException
+[A: #11104@136] battlecode.common.GameActionException: Can't place trap on an occupied tile!
+[A: #11104@136] 	at battlecode.world.RobotControllerImpl.assertCanPlaceTrap(RobotControllerImpl.java:353)
+[A: #11104@136] 	at battlecode.world.RobotControllerImpl.placeRatTrap(RobotControllerImpl.java:391)
+[A: #11104@136] 	at finalsbot.RobotPlayer.handleTrapPlacement(RobotPlayer.java:411)
+[A: #11104@136] 	at finalsbot.RobotPlayer.runBabyRat(RobotPlayer.java:2373)
+[A: #11104@136] 	at finalsbot.RobotPlayer.run(RobotPlayer.java:2490)
+[A: #11104@136] 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+[A: #11104@136] 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+[A: #11104@136] 	at battlecode.instrumenter.SandboxedRobotPlayer.loadAndRunPlayerJava(SandboxedRobotPlayer.java:306)
+[A: #11104@136] 	at battlecode.instrumenter.SandboxedRobotPlayer.loadAndRunPlayer(SandboxedRobotPlayer.java:268)
+[A: #11104@136] 	at battlecode.instrumenter.SandboxedRobotPlayer.lambda$new$2(SandboxedRobotPlayer.java:202)
+[A: #11104@136] 	at java.base/java.lang.Thread.run(Thread.java:1583)
+[A: #11104@137] BYTECODE EXCEEDED LAST TURN
+[B: #11171@150] GameActionException
+[B: #11171@150] battlecode.common.GameActionException: Cannot turn to CENTER direction!
+[B: #11171@150] 	at battlecode.world.RobotControllerImpl.assertCanTurn(RobotControllerImpl.java:924)
+[B: #11171@150] 	at battlecode.world.RobotControllerImpl.turn(RobotControllerImpl.java:950)
+[B: #11171@150] 	at uravt.BabyRatBehaviors.BRScavengeRatPickup.execute(BRScavengeRatPickup.java:83)
+[B: #11171@150] 	at uravt.BabyRat.runBabyRat(BabyRat.java:177)
+[B: #11171@150] 	at uravt.RobotPlayer.run(RobotPlayer.java:93)
+[B: #11171@150] 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+[B: #11171@150] 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+[B: #11171@150] 	at battlecode.instrumenter.SandboxedRobotPlayer.loadAndRunPlayerJava(SandboxedRobotPlayer.java:306)
+[B: #11171@150] 	at battlecode.instrumenter.SandboxedRobotPlayer.loadAndRunPlayer(SandboxedRobotPlayer.java:268)
+[B: #11171@150] 	at battlecode.instrumenter.SandboxedRobotPlayer.lambda$new$2(SandboxedRobotPlayer.java:202)
+[B: #11171@150] 	at java.base/java.lang.Thread.run(Thread.java:1583)
+[server]                     uravt (B) wins (round 177)
+[server] Reason: The winning team destroyed all of the enemy team's rat kings.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 32s
+2 actionable tasks: 1 executed, 1 up-to-date
+===== streetsofnewyork (34/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on streetsofnewyork
+[A: #13588@254] BYTECODE EXCEEDED LAST TURN
+[A: #11693@336] BYTECODE EXCEEDED LAST TURN
+[A: #13420@337] BYTECODE EXCEEDED LAST TURN
+[A: #11027@356] BYTECODE EXCEEDED LAST TURN
+[server]                     uravt (B) wins (round 408)
+[server] Reason: The winning team destroyed all of the enemy team's rat kings.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 1m 6s
+2 actionable tasks: 1 executed, 1 up-to-date
+===== thunderdome (35/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on thunderdome
+[A: #11235@9] BYTECODE EXCEEDED LAST TURN
+[A: #12009@13] BYTECODE EXCEEDED LAST TURN
+[A: #12176@122] BYTECODE EXCEEDED LAST TURN
+[A: #13604@147] BYTECODE EXCEEDED LAST TURN
+[A: #11113@165] BYTECODE EXCEEDED LAST TURN
+[A: #11314@170] BYTECODE EXCEEDED LAST TURN
+[A: #12727@175] BYTECODE EXCEEDED LAST TURN
+[A: #13653@180] BYTECODE EXCEEDED LAST TURN
+[A: #12049@213] BYTECODE EXCEEDED LAST TURN
+[A: #12076@226] BYTECODE EXCEEDED LAST TURN
+[A: #11294@227] BYTECODE EXCEEDED LAST TURN
+[A: #10148@235] BYTECODE EXCEEDED LAST TURN
+[A: #12514@256] BYTECODE EXCEEDED LAST TURN
+[server]                     uravt (B) wins (round 271)
+[server] Reason: The winning team destroyed all of the enemy team's rat kings.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 36s
+2 actionable tasks: 1 executed, 1 up-to-date
+===== tiny (36/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on tiny
+[server]                     uravt (B) wins (round 140)
+[server] Reason: The winning team destroyed all of the enemy team's rat kings.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 25s
+2 actionable tasks: 1 executed, 1 up-to-date
+===== toomuchcheese (37/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on toomuchcheese
+[server]                     uravt (B) wins (round 1082)
+[server] Reason: The winning team destroyed all of the enemy team's rat kings.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 1m 13s
+2 actionable tasks: 1 executed, 1 up-to-date
+===== trapped (38/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on trapped
+[A: #12574@125] BYTECODE EXCEEDED LAST TURN
+[A: #14042@229] BYTECODE EXCEEDED LAST TURN
+[server]                     uravt (B) wins (round 246)
+[server] Reason: The winning team destroyed all of the enemy team's rat kings.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 46s
+2 actionable tasks: 1 executed, 1 up-to-date
+===== uneruesansfin (39/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on uneruesansfin
+[B: #10550@1030] Exception
+[B: #10550@1030] java.lang.NullPointerException: Cannot read field "dx" because "direction" is null
+[B: #10550@1030] 	at battlecode.common.MapLocation.add(MapLocation.java:282)
+[B: #10550@1030] 	at uravt.BabyRatBehaviors.BRThrownCarried.execute(BRThrownCarried.java:65)
+[B: #10550@1030] 	at uravt.BabyRat.runBabyRat(BabyRat.java:177)
+[B: #10550@1030] 	at uravt.RobotPlayer.run(RobotPlayer.java:93)
+[B: #10550@1030] 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+[B: #10550@1030] 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+[B: #10550@1030] 	at battlecode.instrumenter.SandboxedRobotPlayer.loadAndRunPlayerJava(SandboxedRobotPlayer.java:306)
+[B: #10550@1030] 	at battlecode.instrumenter.SandboxedRobotPlayer.loadAndRunPlayer(SandboxedRobotPlayer.java:268)
+[B: #10550@1030] 	at battlecode.instrumenter.SandboxedRobotPlayer.lambda$new$2(SandboxedRobotPlayer.java:202)
+[B: #10550@1030] 	at java.base/java.lang.Thread.run(Thread.java:1583)
+[B: #10550@1031] Exception
+[B: #10550@1031] java.lang.NullPointerException: Cannot read field "dx" because "direction" is null
+[B: #10550@1031] 	at battlecode.common.MapLocation.add(MapLocation.java:282)
+[B: #10550@1031] 	at uravt.BabyRatBehaviors.BRThrownCarried.execute(BRThrownCarried.java:65)
+[B: #10550@1031] 	at uravt.BabyRat.runBabyRat(BabyRat.java:177)
+[B: #10550@1031] 	at uravt.RobotPlayer.run(RobotPlayer.java:93)
+[B: #10550@1031] 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+[B: #10550@1031] 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+[B: #10550@1031] 	at battlecode.instrumenter.SandboxedRobotPlayer.loadAndRunPlayerJava(SandboxedRobotPlayer.java:306)
+[B: #10550@1031] 	at battlecode.instrumenter.SandboxedRobotPlayer.loadAndRunPlayer(SandboxedRobotPlayer.java:268)
+[B: #10550@1031] 	at battlecode.instrumenter.SandboxedRobotPlayer.lambda$new$2(SandboxedRobotPlayer.java:202)
+[B: #10550@1031] 	at java.base/java.lang.Thread.run(Thread.java:1583)
+[server]                     uravt (B) wins (round 2000)
+[server] Reason: The winning team had more points at the end of the game.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 1m 49s
+2 actionable tasks: 1 executed, 1 up-to-date
+===== wallsofparadis (40/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on wallsofparadis
+[A: #12026@803] BYTECODE EXCEEDED LAST TURN
+[A: #10484@804] BYTECODE EXCEEDED LAST TURN
+[A: #10942@832] BYTECODE EXCEEDED LAST TURN
+[A: #11018@892] BYTECODE EXCEEDED LAST TURN
+[A: #10088@896] BYTECODE EXCEEDED LAST TURN
+[A: #10933@899] BYTECODE EXCEEDED LAST TURN
+[A: #12383@900] BYTECODE EXCEEDED LAST TURN
+[A: #11914@902] BYTECODE EXCEEDED LAST TURN
+[A: #12511@903] BYTECODE EXCEEDED LAST TURN
+[A: #14044@1097] BYTECODE EXCEEDED LAST TURN
+[server]                     uravt (B) wins (round 1098)
+[server] Reason: The winning team destroyed all of the enemy team's rat kings.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 1m 24s
+2 actionable tasks: 1 executed, 1 up-to-date
+===== whatsthecatdoin (41/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on whatsthecatdoin
+[A: #10593@222] BYTECODE EXCEEDED LAST TURN
+[server]                     uravt (B) wins (round 240)
+[server] Reason: The winning team destroyed all of the enemy team's rat kings.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 34s
+2 actionable tasks: 1 executed, 1 up-to-date
+===== whereisthecheese (42/42) =====
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] finalsbot vs. uravt on whereisthecheese
+[A: #13200@119] BYTECODE EXCEEDED LAST TURN
+[A: #12023@122] BYTECODE EXCEEDED LAST TURN
+[A: #11418@132] BYTECODE EXCEEDED LAST TURN
+[A: #11788@133] BYTECODE EXCEEDED LAST TURN
+[A: #11788@137] BYTECODE EXCEEDED LAST TURN
+[A: #11858@140] BYTECODE EXCEEDED LAST TURN
+[A: #10355@164] BYTECODE EXCEEDED LAST TURN
+[A: #12059@225] BYTECODE EXCEEDED LAST TURN
+[server]                   finalsbot (A) wins (round 339)
+[server] Reason: The winning team destroyed all of the enemy team's rat kings.
+[server] -------------------- Match Finished --------------------
+
+> Task :runLocal
+
+BUILD SUCCESSFUL in 31s
+2 actionable tasks: 1 executed, 1 up-to-date
+Finished 12/01/2026 17:21:25

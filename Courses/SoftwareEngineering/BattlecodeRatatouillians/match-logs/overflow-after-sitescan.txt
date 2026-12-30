@@ -1,0 +1,210 @@
+Started 12/01/2026 08:50:25
+
+===== DefaultSmall =====
+[A: #10611@2] Baby rat 10611 is spawn #2 -> explorer
+[A: #13917@3] Baby rat 13917 is spawn #3 -> explorer
+[A: #14046@4] Baby rat 14046 is spawn #4 -> fighter (collects when no cat)
+[A: #13304@5] Baby rat 13304 is spawn #5 -> fighter (collects when no cat)
+[A: #11907@6] Baby rat 11907 is spawn #6 -> king hunter
+[A: #10125@7] Baby rat 10125 is spawn #7 -> king hunter
+[A: #13415@8] Baby rat 13415 is spawn #8 -> king hunter
+[A: #10169@9] Baby rat 10169 is spawn #9 -> king hunter
+[A: #11483@10] Baby rat 11483 is spawn #10 -> king hunter
+[A: #13796@11] Baby rat 13796 is spawn #11 -> king hunter
+[A: #13332@12] Baby rat 13332 is spawn #12 -> king hunter
+[A: #12382@13] Baby rat 12382 is spawn #13 -> king hunter
+[A: #10825@14] Baby rat 10825 is spawn #14 -> collector
+[A: #13206@15] Baby rat 13206 is spawn #15 -> collector
+[A: #11085@16] Baby rat 11085 is spawn #16 -> collector
+[A: #11309@17] Baby rat 11309 is spawn #17 -> collector
+[A: #13150@18] Baby rat 13150 is spawn #18 -> collector
+[A: #13471@19] Baby rat 13471 is spawn #19 -> collector
+[A: #13647@20] Baby rat 13647 is spawn #20 -> collector
+[A: #12791@21] Baby rat 12791 is spawn #21 -> collector
+[A: #11454@22] Baby rat 11454 is spawn #22 -> collector
+[A: #12188@23] Baby rat 12188 is spawn #23 -> collector
+[A: #10366@24] Baby rat 10366 is spawn #24 -> collector
+[A: #13181@25] Baby rat 13181 is spawn #25 -> collector
+[A: #10385@26] Baby rat 10385 is spawn #26 -> collector
+[A: #10706@27] Baby rat 10706 is spawn #27 -> collector
+[A: #10953@28] Baby rat 10953 is spawn #28 -> collector
+[A: #13113@29] Baby rat 13113 is spawn #29 -> collector
+[A: #10303@30] Baby rat 10303 is spawn #30 -> collector
+[A: #11633@31] Baby rat 11633 is spawn #31 -> collector
+[A: #12939@32] Baby rat 12939 is spawn #32 -> collector
+[A: #11650@33] Baby rat 11650 is spawn #33 -> collector
+[A: #10537@34] Baby rat 10537 is spawn #34 -> collector
+[A: #12482@35] Baby rat 12482 is spawn #35 -> collector
+[A: #10158@36] Baby rat 10158 is spawn #36 -> collector
+[A: #11804@37] Baby rat 11804 is spawn #37 -> collector
+[A: #12547@38] Baby rat 12547 is spawn #38 -> collector
+[A: #11455@39] Baby rat 11455 is spawn #38 -> collector
+[A: #11106@42] Baby rat 11106 is spawn #39 -> collector
+[A: #13399@76] Baby rat 13399 is spawn #41 -> collector
+[A: #11781@77] Baby rat 11781 is spawn #41 -> collector
+[server]                     uravt (B) wins (round 81)
+
+===== DefaultMedium =====
+[A: #10865@2] Baby rat 10865 is spawn #2 -> explorer
+[A: #13184@3] Baby rat 13184 is spawn #3 -> explorer
+[A: #11550@4] Baby rat 11550 is spawn #4 -> fighter (collects when no cat)
+[A: #12593@5] Baby rat 12593 is spawn #5 -> fighter (collects when no cat)
+[A: #13895@6] Baby rat 13895 is spawn #6 -> king hunter
+[A: #12861@7] Baby rat 12861 is spawn #7 -> king hunter
+[A: #11578@8] Baby rat 11578 is spawn #8 -> king hunter
+[A: #11217@9] Baby rat 11217 is spawn #9 -> king hunter
+[A: #12050@10] Baby rat 12050 is spawn #10 -> king hunter
+[A: #11129@11] Baby rat 11129 is spawn #11 -> king hunter
+[A: #11336@12] Baby rat 11336 is spawn #12 -> king hunter
+[A: #12336@13] Baby rat 12336 is spawn #13 -> king hunter
+[A: #10593@14] Baby rat 10593 is spawn #14 -> collector
+[A: #13433@15] Baby rat 13433 is spawn #15 -> collector
+[A: #14019@16] Baby rat 14019 is spawn #16 -> collector
+[A: #10931@17] Baby rat 10931 is spawn #17 -> collector
+[A: #12167@18] Baby rat 12167 is spawn #18 -> collector
+[A: #12398@19] Baby rat 12398 is spawn #19 -> collector
+[A: #13693@20] Baby rat 13693 is spawn #20 -> collector
+[A: #13561@21] Baby rat 13561 is spawn #21 -> collector
+[A: #10918@22] Baby rat 10918 is spawn #22 -> collector
+[A: #11403@23] Baby rat 11403 is spawn #23 -> collector
+[A: #10760@24] Baby rat 10760 is spawn #24 -> collector
+[A: #12804@25] Baby rat 12804 is spawn #25 -> collector
+[A: #10259@26] Baby rat 10259 is spawn #26 -> collector
+[A: #10666@27] Baby rat 10666 is spawn #27 -> collector
+[A: #12729@28] Baby rat 12729 is spawn #28 -> collector
+[A: #12274@29] Baby rat 12274 is spawn #29 -> collector
+[A: #10366@30] Baby rat 10366 is spawn #30 -> collector
+[A: #12646@31] Baby rat 12646 is spawn #31 -> collector
+[A: #10167@32] Baby rat 10167 is spawn #32 -> collector
+[A: #12866@33] Baby rat 12866 is spawn #33 -> collector
+[A: #13295@34] Baby rat 13295 is spawn #34 -> collector
+[A: #10914@35] Baby rat 10914 is spawn #35 -> collector
+[A: #10229@36] Baby rat 10229 is spawn #36 -> collector
+[A: #11001@37] Baby rat 11001 is spawn #37 -> collector
+[A: #11666@38] Baby rat 11666 is spawn #38 -> collector
+[A: #13996@39] Baby rat 13996 is spawn #38 -> collector
+[server]                     uravt (B) wins (round 65)
+
+===== DefaultLarge =====
+[A: #13547@2] Baby rat 13547 is spawn #2 -> explorer
+[A: #10708@3] Baby rat 10708 is spawn #3 -> explorer
+[A: #13127@4] Baby rat 13127 is spawn #4 -> fighter (collects when no cat)
+[A: #11472@5] Baby rat 11472 is spawn #5 -> fighter (collects when no cat)
+[A: #11566@6] Baby rat 11566 is spawn #6 -> king hunter
+[A: #12984@7] Baby rat 12984 is spawn #7 -> king hunter
+[A: #11891@8] Baby rat 11891 is spawn #8 -> king hunter
+[A: #11038@9] Baby rat 11038 is spawn #9 -> king hunter
+[A: #11389@10] Baby rat 11389 is spawn #10 -> king hunter
+[A: #10054@11] Baby rat 10054 is spawn #11 -> king hunter
+[A: #10108@12] Baby rat 10108 is spawn #12 -> king hunter
+[A: #10028@13] Baby rat 10028 is spawn #13 -> king hunter
+[A: #11015@14] Baby rat 11015 is spawn #14 -> collector
+[A: #14049@15] Baby rat 14049 is spawn #15 -> collector
+[A: #11336@16] Baby rat 11336 is spawn #16 -> collector
+[A: #12313@17] Baby rat 12313 is spawn #17 -> collector
+[A: #12797@18] Baby rat 12797 is spawn #18 -> collector
+[A: #10895@19] Baby rat 10895 is spawn #19 -> collector
+[A: #10227@20] Baby rat 10227 is spawn #20 -> collector
+[A: #13753@21] Baby rat 13753 is spawn #21 -> collector
+[A: #11671@22] Baby rat 11671 is spawn #22 -> collector
+[A: #13274@23] Baby rat 13274 is spawn #23 -> collector
+[A: #12227@24] Baby rat 12227 is spawn #24 -> collector
+[A: #11602@25] Baby rat 11602 is spawn #25 -> collector
+[A: #11147@26] Baby rat 11147 is spawn #26 -> collector
+[A: #13431@27] Baby rat 13431 is spawn #27 -> collector
+[A: #10760@28] Baby rat 10760 is spawn #28 -> collector
+[A: #10420@29] Baby rat 10420 is spawn #29 -> collector
+[A: #12585@30] Baby rat 12585 is spawn #30 -> collector
+[A: #13478@31] Baby rat 13478 is spawn #31 -> collector
+[A: #13908@32] Baby rat 13908 is spawn #32 -> collector
+[A: #13251@33] Baby rat 13251 is spawn #33 -> collector
+[A: #13107@34] Baby rat 13107 is spawn #34 -> collector
+[A: #10469@35] Baby rat 10469 is spawn #35 -> collector
+[A: #11988@36] Baby rat 11988 is spawn #36 -> collector
+[A: #11240@37] Baby rat 11240 is spawn #37 -> collector
+[A: #11578@38] Baby rat 11578 is spawn #37 -> collector
+[A: #11516@43] Baby rat 11516 is spawn #38 -> collector
+[server]                     uravt (B) wins (round 140)
+
+===== EscapeTheNight =====
+[A: #13499@2] Baby rat 13499 is spawn #2 -> explorer
+[A: #11727@3] Baby rat 11727 is spawn #3 -> explorer
+[A: #11502@4] Baby rat 11502 is spawn #4 -> fighter (collects when no cat)
+[A: #11704@5] Baby rat 11704 is spawn #5 -> fighter (collects when no cat)
+[A: #11542@6] Baby rat 11542 is spawn #6 -> king hunter
+[A: #11378@7] Baby rat 11378 is spawn #7 -> king hunter
+[A: #13250@8] Baby rat 13250 is spawn #8 -> king hunter
+[A: #10832@9] Baby rat 10832 is spawn #9 -> king hunter
+[A: #11175@10] Baby rat 11175 is spawn #10 -> king hunter
+[A: #13043@11] Baby rat 13043 is spawn #11 -> king hunter
+[A: #14042@12] Baby rat 14042 is spawn #12 -> king hunter
+[A: #12785@13] Baby rat 12785 is spawn #13 -> king hunter
+[A: #13591@14] Baby rat 13591 is spawn #14 -> collector
+[A: #10394@15] Baby rat 10394 is spawn #15 -> collector
+[A: #11605@16] Baby rat 11605 is spawn #16 -> collector
+[A: #12198@17] Baby rat 12198 is spawn #17 -> collector
+[A: #11458@18] Baby rat 11458 is spawn #18 -> collector
+[A: #10826@19] Baby rat 10826 is spawn #19 -> collector
+[A: #13393@20] Baby rat 13393 is spawn #20 -> collector
+[A: #10264@21] Baby rat 10264 is spawn #21 -> collector
+[A: #13925@22] Baby rat 13925 is spawn #22 -> collector
+[A: #11834@23] Baby rat 11834 is spawn #23 -> collector
+[A: #12363@24] Baby rat 12363 is spawn #24 -> collector
+[A: #10142@25] Baby rat 10142 is spawn #25 -> collector
+[A: #13604@26] Baby rat 13604 is spawn #26 -> collector
+[A: #13103@27] Baby rat 13103 is spawn #27 -> collector
+[A: #13439@28] Baby rat 13439 is spawn #28 -> collector
+[A: #11777@29] Baby rat 11777 is spawn #29 -> collector
+[A: #11575@30] Baby rat 11575 is spawn #30 -> collector
+[A: #11512@31] Baby rat 11512 is spawn #31 -> collector
+[A: #13324@32] Baby rat 13324 is spawn #32 -> collector
+[A: #10287@33] Baby rat 10287 is spawn #33 -> collector
+[A: #10460@34] Baby rat 10460 is spawn #34 -> collector
+[A: #12673@35] Baby rat 12673 is spawn #35 -> collector
+[A: #10561@36] Baby rat 10561 is spawn #36 -> collector
+[A: #11473@37] Baby rat 11473 is spawn #37 -> collector
+[A: #11983@38] Baby rat 11983 is spawn #37 -> collector
+[server]                     uravt (B) wins (round 265)
+
+===== Meow =====
+[A: #13017@2] Baby rat 13017 is spawn #2 -> explorer
+[A: #12952@3] Baby rat 12952 is spawn #3 -> explorer
+[A: #12510@4] Baby rat 12510 is spawn #4 -> fighter (collects when no cat)
+[A: #13562@5] Baby rat 13562 is spawn #5 -> fighter (collects when no cat)
+[A: #13472@6] Baby rat 13472 is spawn #6 -> king hunter
+[A: #10185@7] Baby rat 10185 is spawn #7 -> king hunter
+[A: #13859@8] Baby rat 13859 is spawn #8 -> king hunter
+[A: #12468@9] Baby rat 12468 is spawn #9 -> king hunter
+[A: #12720@10] Baby rat 12720 is spawn #10 -> king hunter
+[A: #10486@11] Baby rat 10486 is spawn #11 -> king hunter
+[A: #10208@12] Baby rat 10208 is spawn #12 -> king hunter
+[A: #13180@13] Baby rat 13180 is spawn #13 -> king hunter
+[A: #10978@14] Baby rat 10978 is spawn #14 -> collector
+[A: #10415@15] Baby rat 10415 is spawn #15 -> collector
+[A: #13313@16] Baby rat 13313 is spawn #16 -> collector
+[A: #13795@17] Baby rat 13795 is spawn #17 -> collector
+[A: #12339@18] Baby rat 12339 is spawn #18 -> collector
+[A: #10281@19] Baby rat 10281 is spawn #19 -> collector
+[A: #11487@20] Baby rat 11487 is spawn #20 -> collector
+[A: #13971@21] Baby rat 13971 is spawn #21 -> collector
+[A: #12220@22] Baby rat 12220 is spawn #22 -> collector
+[A: #13282@23] Baby rat 13282 is spawn #23 -> collector
+[A: #10832@24] Baby rat 10832 is spawn #24 -> collector
+[A: #11852@25] Baby rat 11852 is spawn #25 -> collector
+[A: #12541@26] Baby rat 12541 is spawn #26 -> collector
+[A: #13424@27] Baby rat 13424 is spawn #27 -> collector
+[A: #10632@28] Baby rat 10632 is spawn #28 -> collector
+[A: #12858@29] Baby rat 12858 is spawn #29 -> collector
+[A: #11250@30] Baby rat 11250 is spawn #30 -> collector
+[A: #12070@31] Baby rat 12070 is spawn #31 -> collector
+[A: #10262@32] Baby rat 10262 is spawn #32 -> collector
+[A: #13272@33] Baby rat 13272 is spawn #33 -> collector
+[A: #12322@34] Baby rat 12322 is spawn #34 -> collector
+[A: #11698@35] Baby rat 11698 is spawn #35 -> collector
+[A: #13465@36] Baby rat 13465 is spawn #36 -> collector
+[A: #13666@37] Baby rat 13666 is spawn #37 -> collector
+[A: #13867@38] Baby rat 13867 is spawn #38 -> collector
+[A: #13246@39] Baby rat 13246 is spawn #39 -> collector
+[A: #13221@40] Baby rat 13221 is spawn #39 -> collector
+[server]                     uravt (B) wins (round 125)
+Finished 12/01/2026 08:53:07

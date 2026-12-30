@@ -1,0 +1,447 @@
+> Task :compileJava UP-TO-DATE
+> Task :compileScala NO-SOURCE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+
+> Task :runJavaLocal
+[server] -------------------- Match Starting --------------------
+[server] ratatouillians vs. finalsbot on DefaultMedium
+[A: #3@1] RAT| I'm alive
+[A: #3@1] RAT| SPEND round=1 robot=3 type=RAT_KING kind=SPAWN cost=10 bank=2490 at=[32, 42]
+[A: #3@1] RAT| SUCCESS: Rat King spawned a Baby Rat at [32, 42] | Remaining cheese: 2490
+[A: #3@2] RAT| SPEND round=2 robot=3 type=RAT_KING kind=SPAWN cost=10 bank=2478 at=[31, 41]
+[A: #3@2] RAT| SUCCESS: Rat King spawned a Baby Rat at [31, 41] | Remaining cheese: 2478
+[A: #10865@2] RAT| I'm alive
+[A: #10865@2] RAT| Baby rat 10865 is spawn #2 -> explorer
+[A: #3@3] RAT| SPEND round=3 robot=3 type=RAT_KING kind=SPAWN cost=10 bank=2466 at=[33, 41]
+[A: #3@3] RAT| SUCCESS: Rat King spawned a Baby Rat at [33, 41] | Remaining cheese: 2466
+[A: #13184@3] RAT| I'm alive
+[A: #13184@3] RAT| Baby rat 13184 is spawn #3 -> explorer
+[A: #13184@3] RAT| Explorer 13184 found 3x3 upgrade area at [32, 42]
+[A: #3@4] RAT| SPEND round=4 robot=3 type=RAT_KING kind=SPAWN cost=10 bank=2454 at=[33, 39]
+[A: #3@4] RAT| SUCCESS: Rat King spawned a Baby Rat at [33, 39] | Remaining cheese: 2454
+[A: #11550@4] RAT| I'm alive
+[A: #11550@4] RAT| Baby rat 11550 is spawn #4 -> fighter (collects when no cat)
+[A: #11550@4] RAT| Explorer 11550 found 3x3 upgrade area at [34, 42]
+[A: #3@5] RAT| Round 5 | King threat: CAT_DANGER | at [31, 39] | hp: 600
+[A: #3@5] RAT| SPEND round=5 robot=3 type=RAT_KING kind=DANGER_SPAWN cost=20 bank=2432 at=[29, 41]
+[A: #3@5] RAT| SUCCESS: Rat King spawned a Baby Rat at [29, 41] | Remaining cheese: 2432
+[A: #3@5] RAT| Round 5 | King T11 block spawn at [29, 41]
+[A: #3@5] RAT| Round 5 | King T6 alarm ON (CAT) hp=600 at [30, 38]
+[A: #12593@5] RAT| I'm alive
+[A: #12593@5] RAT| Baby rat 12593 is spawn #5 -> fighter (collects when no cat)
+[A: #12593@5] RAT| Explorer 12593 found 3x3 upgrade area at [34, 40]
+[A: #12593@5] RAT| Round 5 | BabyRat #12593 high bytecodes: 14045/17500
+[A: #3@6] RAT| SPEND round=6 robot=3 type=RAT_KING kind=DANGER_SPAWN cost=20 bank=2410 at=[30, 40]
+[A: #3@6] RAT| SUCCESS: Rat King spawned a Baby Rat at [30, 40] | Remaining cheese: 2410
+[A: #3@6] RAT| Round 6 | King T11 block spawn at [30, 40]
+[A: #13895@6] RAT| I'm alive
+[A: #13895@6] RAT| Baby rat 13895 is spawn #6 -> king hunter
+[A: #3@7] RAT| SPEND round=7 robot=3 type=RAT_KING kind=DANGER_SPAWN cost=20 bank=2388 at=[32, 38]
+[A: #3@7] RAT| SUCCESS: Rat King spawned a Baby Rat at [32, 38] | Remaining cheese: 2388
+[A: #3@7] RAT| Round 7 | King T11 block spawn at [32, 38]
+[A: #3@7] RAT| Round 7 | King peak bytecodes: 8623/20000
+[A: #13184@7] RAT| [upgrade] rat 13184 round 7 (center) leaves site [32, 42]: site no longer valid: a cat is near
+[A: #12593@7] RAT| BABY_STATUS round=7 rat=12593 role=fighter (collects when no cat) spawn=5 at=[33, 39] hp=100 raw=0 bank=2386 kingDistSq=10 lastPhase=upgrade center movement knownMine=null collectorMine=null lowCheese=false budgetDefers=0 mineSearchSkips=0 spottedMine=null
+[A: #13895@7] RAT| LOW_CHEESE on spare=-1602 (king hunters go back to collecting)
+[A: #12861@7] RAT| I'm alive
+[A: #12861@7] RAT| Baby rat 12861 is spawn #7 -> king hunter
+[A: #3@8] RAT| SPEND round=8 robot=3 type=RAT_KING kind=DANGER_SPAWN cost=20 bank=2366 at=[30, 40]
+[A: #3@8] RAT| SUCCESS: Rat King spawned a Baby Rat at [30, 40] | Remaining cheese: 2366
+[A: #3@8] RAT| Round 8 | King T11 block spawn at [30, 40]
+[A: #3@8] RAT| Round 8 | King peak bytecodes: 9307/20000
+[A: #13184@8] RAT| Explorer 13184 found 3x3 upgrade area at [29, 43]
+[A: #12861@8] RAT| Explorer 12861 found 3x3 upgrade area at [27, 40]
+[A: #12861@8] RAT| Round 8 | BabyRat #12861 high bytecodes: 15162/17500
+[A: #11578@8] RAT| I'm alive
+[A: #11578@8] RAT| Baby rat 11578 is spawn #8 -> king hunter
+[A: #3@9] RAT| SPEND round=9 robot=3 type=RAT_KING kind=DANGER_SPAWN cost=30 bank=2334 at=[32, 38]
+[A: #3@9] RAT| SUCCESS: Rat King spawned a Baby Rat at [32, 38] | Remaining cheese: 2334
+[A: #3@9] RAT| Round 9 | King T11 block spawn at [32, 38]
+[A: #3@9] RAT| Round 9 | King peak bytecodes: 11417/20000
+[A: #10865@9] RAT| [upgrade] joiner 10865 round 9 at [38, 40] site [34, 42] cheb=4 committed=0 centerTaken=false moveReady=true facing=SOUTHEAST
+[A: #13184@9] RAT| [upgrade] rat 13184 round 9 (center) leaves site [29, 43]: another site was published: [34, 42]
+[A: #12593@9] RAT| [upgrade] rat 12593 round 9 (center) leaves site [34, 40]: another site was published: [34, 42]
+[A: #12593@9] RAT| Baby rat 12593 is a fighter
+[A: #13895@9] RAT| [upgrade] joiner 13895 round 9 at [27, 43] site [34, 42] cheb=7 committed=0 centerTaken=true moveReady=true facing=NORTHWEST
+[A: #12861@9] RAT| [upgrade] rat 12861 round 9 (center) leaves site [27, 40]: another site was published: [34, 42]
+[A: #12861@9] RAT| LOW_CHEESE on spare=-1652 (king hunters go back to collecting)
+[A: #11578@9] RAT| [upgrade] joiner 11578 round 9 at [32, 37] site [34, 42] cheb=5 committed=0 centerTaken=true moveReady=true facing=SOUTH
+[A: #11217@9] RAT| I'm alive
+[A: #11217@9] RAT| Baby rat 11217 is spawn #9 -> king hunter
+[A: #3@10] RAT| SPEND round=10 robot=3 type=RAT_KING kind=SPAWN cost=30 bank=2302 at=[29, 39]
+[A: #3@10] RAT| SUCCESS: Rat King spawned a Baby Rat at [29, 39] | Remaining cheese: 2302
+[A: #10865@10] RAT| BABY_STATUS round=10 rat=10865 role=explorer spawn=2 at=[37, 41] hp=100 raw=0 bank=2300 kingDistSq=80 lastPhase=upgrade site joining knownMine=null collectorMine=null lowCheese=false budgetDefers=0 mineSearchSkips=1 spottedMine=null
+[A: #13184@10] RAT| [upgrade] joiner 13184 round 10 at [29, 43] site [34, 42] cheb=5 committed=0 centerTaken=true moveReady=true facing=NORTHWEST
+[A: #12593@10] RAT| [upgrade] joiner 12593 round 10 at [34, 40] site [34, 42] cheb=2 committed=1 centerTaken=true moveReady=true facing=NORTHEAST
+[A: #11217@10] RAT| [upgrade] joiner 11217 round 10 at [30, 40] site [34, 42] cheb=4 committed=1 centerTaken=true moveReady=true facing=NORTHEAST
+[A: #12050@10] RAT| I'm alive
+[A: #12050@10] RAT| Baby rat 12050 is spawn #10 -> king hunter
+[A: #12050@10] RAT| [upgrade] joiner 12050 round 10 at [32, 38] site [34, 42] cheb=4 committed=1 centerTaken=true moveReady=true facing=NORTHEAST
+[A: #3@11] RAT| SPEND round=11 robot=3 type=RAT_KING kind=SPAWN cost=30 bank=2270 at=[31, 39]
+[A: #3@11] RAT| SUCCESS: Rat King spawned a Baby Rat at [31, 39] | Remaining cheese: 2270
+[A: #11550@11] RAT| [upgrade] center [34, 42] round 11: rats on ring=0, cheese=2268, canBecomeRatKing=false
+[A: #12861@11] RAT| [upgrade] joiner 12861 round 11 at [29, 40] site [34, 42] cheb=5 committed=0 centerTaken=true moveReady=true facing=SOUTHWEST
+[A: #11129@11] RAT| I'm alive
+[A: #11129@11] RAT| Baby rat 11129 is spawn #11 -> king hunter
+[A: #11129@11] RAT| [upgrade] joiner 11129 round 11 at [29, 39] site [34, 42] cheb=5 committed=0 centerTaken=false moveReady=true facing=NORTHEAST
+[A: #3@12] RAT| SPEND round=12 robot=3 type=RAT_KING kind=SPAWN cost=30 bank=2238 at=[29, 39]
+[A: #3@12] RAT| SUCCESS: Rat King spawned a Baby Rat at [29, 39] | Remaining cheese: 2238
+[A: #11336@12] RAT| I'm alive
+[A: #11336@12] RAT| Baby rat 11336 is spawn #12 -> king hunter
+[A: #3@13] RAT| SPEND round=13 robot=3 type=RAT_KING kind=SPAWN cost=40 bank=2196 at=[31, 35]
+[A: #3@13] RAT| SUCCESS: Rat King spawned a Baby Rat at [31, 35] | Remaining cheese: 2196
+[A: #11336@13] RAT| [upgrade] joiner 11336 round 13 at [31, 39] site [34, 42] cheb=3 committed=2 centerTaken=true moveReady=true facing=NORTHEAST
+[A: #12336@13] RAT| I'm alive
+[A: #12336@13] RAT| Baby rat 12336 is spawn #13 -> king hunter
+[A: #12336@13] RAT| [upgrade] joiner 12336 round 13 at [29, 39] site [34, 42] cheb=5 committed=1 centerTaken=false moveReady=true facing=NORTHEAST
+[A: #3@14] RAT| SPEND round=14 robot=3 type=RAT_KING kind=SPAWN cost=40 bank=2154 at=[31, 39]
+[A: #3@14] RAT| SUCCESS: Rat King spawned a Baby Rat at [31, 39] | Remaining cheese: 2154
+[A: #12861@14] RAT| BABY_STATUS round=14 rat=12861 role=king hunter spawn=7 at=[28, 39] hp=100 raw=0 bank=2152 kingDistSq=5 lastPhase=upgrade site joining knownMine=null collectorMine=null lowCheese=true budgetDefers=0 mineSearchSkips=0 spottedMine=null
+[A: #11336@14] RAT| BABY_STATUS round=14 rat=11336 role=king hunter spawn=12 at=[32, 40] hp=100 raw=0 bank=2152 kingDistSq=18 lastPhase=upgrade site joining knownMine=null collectorMine=null lowCheese=false budgetDefers=1 mineSearchSkips=0 spottedMine=null
+[A: #12336@14] RAT| BABY_STATUS round=14 rat=12336 role=king hunter spawn=13 at=[29, 39] hp=100 raw=0 bank=2152 kingDistSq=4 lastPhase=upgrade site joining knownMine=null collectorMine=null lowCheese=false budgetDefers=0 mineSearchSkips=0 spottedMine=null
+[A: #10593@14] RAT| I'm alive
+[A: #10593@14] RAT| Baby rat 10593 is spawn #14 -> collector
+[A: #3@15] RAT| SPEND round=15 robot=3 type=RAT_KING kind=SPAWN cost=40 bank=2112 at=[29, 39]
+[A: #3@15] RAT| SUCCESS: Rat King spawned a Baby Rat at [29, 39] | Remaining cheese: 2112
+[A: #10593@15] RAT| [upgrade] joiner 10593 round 15 at [31, 35] site [34, 42] cheb=7 committed=0 centerTaken=false moveReady=true facing=NORTHEAST
+[A: #13433@15] RAT| I'm alive
+[A: #13433@15] RAT| Baby rat 13433 is spawn #15 -> collector
+[A: #3@16] RAT| SPEND round=16 robot=3 type=RAT_KING kind=SPAWN cost=40 bank=2070 at=[31, 35]
+[A: #3@16] RAT| SUCCESS: Rat King spawned a Baby Rat at [31, 35] | Remaining cheese: 2070
+[A: #13184@16] RAT| BABY_STATUS round=16 rat=13184 role=explorer spawn=3 at=[29, 40] hp=100 raw=0 bank=2068 kingDistSq=9 lastPhase=upgrade site joining knownMine=null collectorMine=null lowCheese=false budgetDefers=0 mineSearchSkips=0 spottedMine=null
+[A: #13433@16] RAT| [upgrade] joiner 13433 round 16 at [31, 39] site [34, 42] cheb=3 committed=3 centerTaken=true moveReady=true facing=NORTHEAST
+[A: #14019@16] RAT| I'm alive
+[A: #14019@16] RAT| Baby rat 14019 is spawn #16 -> collector
+[A: #13433@17] RAT| BABY_STATUS round=17 rat=13433 role=collector spawn=15 at=[32, 40] hp=100 raw=0 bank=2066 kingDistSq=18 lastPhase=upgrade site joining knownMine=null collectorMine=null lowCheese=false budgetDefers=1 mineSearchSkips=0 spottedMine=null
+[A: #14019@17] RAT| [upgrade] joiner 14019 round 17 at [29, 39] site [34, 42] cheb=5 committed=2 centerTaken=false moveReady=true facing=NORTHEAST
+[A: #10931@17] RAT| I'm alive
+[A: #10931@17] RAT| Baby rat 10931 is spawn #16 -> collector
+[A: #10931@18] RAT| [upgrade] joiner 10931 round 18 at [31, 35] site [34, 42] cheb=7 committed=0 centerTaken=false moveReady=true facing=NORTHEAST
+[A: #3@19] RAT| Round 19 | King T6 alarm OFF
+[A: #10865@19] RAT| [upgrade] joiner 10865 round 19 at [36, 40] site [34, 42] cheb=2 committed=0 centerTaken=true moveReady=true facing=SOUTHEAST
+[A: #13895@19] RAT| [upgrade] joiner 13895 round 19 at [29, 39] site [34, 42] cheb=5 committed=0 centerTaken=true moveReady=true facing=SOUTHEAST
+[A: #11578@19] RAT| [upgrade] joiner 11578 round 19 at [31, 37] site [34, 42] cheb=5 committed=0 centerTaken=true moveReady=true facing=WEST
+[A: #10931@19] RAT| BABY_STATUS round=19 rat=10931 role=collector spawn=16 at=[32, 36] hp=100 raw=0 bank=2062 kingDistSq=10 lastPhase=upgrade site joining knownMine=null collectorMine=null lowCheese=false budgetDefers=1 mineSearchSkips=0 spottedMine=null
+[A: #13184@20] RAT| [upgrade] joiner 13184 round 20 at [29, 41] site [34, 42] cheb=5 committed=2 centerTaken=true moveReady=false facing=NORTHEAST
+[A: #11217@20] RAT| [upgrade] joiner 11217 round 20 at [29, 40] site [34, 42] cheb=5 committed=0 centerTaken=true moveReady=true facing=NORTHWEST
+[A: #12050@20] RAT| [upgrade] joiner 12050 round 20 at [30, 40] site [34, 42] cheb=4 committed=0 centerTaken=true moveReady=true facing=NORTHWEST
+[A: #11550@21] RAT| [upgrade] center [34, 42] round 21: rats on ring=1, cheese=2058, canBecomeRatKing=false
+[A: #12861@21] RAT| [upgrade] joiner 12861 round 21 at [28, 40] site [34, 42] cheb=6 committed=0 centerTaken=true moveReady=true facing=NORTH
+[A: #11129@21] RAT| BABY_STATUS round=21 rat=11129 role=king hunter spawn=11 at=[31, 43] hp=100 raw=0 bank=2058 kingDistSq=40 lastPhase=upgrade site joining knownMine=null collectorMine=null lowCheese=false budgetDefers=0 mineSearchSkips=0 spottedMine=null
+[A: #11129@21] RAT| [upgrade] joiner 11129 round 21 at [31, 43] site [34, 42] cheb=3 committed=4 centerTaken=true moveReady=true facing=EAST
+[A: #3@22] RAT| KING_STATUS round=22 king=3 role=primary at=[29, 37] hp=600 bank=2058 bankChange=0 upkeepSpare=-1900 spawned=16 newSpawns=16 nextRatCost=50 spawnHold=upkeep knownMines=0 liveKings=1 doing=patrol to center
+[A: #11578@22] RAT| BABY_STATUS round=22 rat=11578 role=king hunter spawn=8 at=[31, 37] hp=100 raw=0 bank=2056 kingDistSq=4 lastPhase=upgrade site joining knownMine=null collectorMine=null lowCheese=false budgetDefers=0 mineSearchSkips=0 spottedMine=null
+[A: #12336@23] RAT| [upgrade] joiner 12336 round 23 at [30, 42] site [34, 42] cheb=4 committed=1 centerTaken=true moveReady=true facing=NORTHEAST
+[A: #11550@25] RAT| BABY_STATUS round=25 rat=11550 role=fighter (collects when no cat) spawn=4 at=[34, 42] hp=100 raw=0 bank=2050 kingDistSq=72 lastPhase=upgrade center movement knownMine=null collectorMine=null lowCheese=false budgetDefers=0 mineSearchSkips=0 spottedMine=null
+[A: #12050@25] RAT| BABY_STATUS round=25 rat=12050 role=king hunter spawn=10 at=[31, 43] hp=100 raw=0 bank=2050 kingDistSq=58 lastPhase=upgrade site joining knownMine=null collectorMine=null lowCheese=false budgetDefers=0 mineSearchSkips=0 spottedMine=null
+[A: #10593@25] RAT| [upgrade] joiner 10593 round 25 at [30, 40] site [34, 42] cheb=4 committed=0 centerTaken=true moveReady=true facing=SOUTHWEST
+[A: #14019@27] RAT| [upgrade] joiner 14019 round 27 at [29, 42] site [34, 42] cheb=5 committed=1 centerTaken=true moveReady=true facing=NORTHEAST
+[A: #13895@29] RAT| [upgrade] joiner 13895 round 29 at [34, 40] site [34, 42] cheb=2 committed=0 centerTaken=true moveReady=true facing=EAST
+[A: #11578@29] RAT| [upgrade] joiner 11578 round 29 at [28, 41] site [34, 42] cheb=6 committed=0 centerTaken=false moveReady=true facing=NORTH
+[A: #13184@30] RAT| [upgrade] joiner 13184 round 30 at [30, 43] site [34, 42] cheb=4 committed=0 centerTaken=true moveReady=true facing=NORTHWEST
+[A: #13895@30] RAT| BABY_STATUS round=30 rat=13895 role=king hunter spawn=6 at=[35, 41] hp=100 raw=0 bank=2040 kingDistSq=100 lastPhase=upgrade site joining knownMine=null collectorMine=null lowCheese=true budgetDefers=1 mineSearchSkips=0 spottedMine=null
+[A: #11217@30] RAT| [upgrade] joiner 11217 round 30 at [32, 41] site [34, 42] cheb=2 committed=1 centerTaken=true moveReady=true facing=NORTH
+[A: #12050@30] RAT| [upgrade] joiner 12050 round 30 at [30, 44] site [34, 42] cheb=4 committed=0 centerTaken=true moveReady=true facing=WEST
+[A: #11550@31] RAT| [upgrade] center [34, 42] round 31: rats on ring=1, cheese=2038, canBecomeRatKing=false
+[A: #12861@31] RAT| [upgrade] joiner 12861 round 31 at [35, 40] site [34, 42] cheb=2 committed=0 centerTaken=true moveReady=true facing=EAST
+[A: #11129@31] RAT| [upgrade] joiner 11129 round 31 at [30, 44] site [34, 42] cheb=4 committed=0 centerTaken=true moveReady=true facing=WEST
+[A: #14019@31] RAT| BABY_STATUS round=31 rat=14019 role=collector spawn=16 at=[30, 42] hp=100 raw=0 bank=2038 kingDistSq=58 lastPhase=budget defer knownMine=null collectorMine=null lowCheese=false budgetDefers=4 mineSearchSkips=0 spottedMine=null
+[A: #11550@32] RAT| [upgrade] rat 11550 round 32 becomes a rat king at [34, 42]
+[A: #11129@32] RAT| [upgrade] rat 11129 round 32 leaves site [34, 42]: every ring tile is taken or blocked
+[A: #11129@32] RAT| LOW_CHEESE on spare=-1954 (king hunters go back to collecting)
+[A: #10593@32] RAT| BABY_STATUS round=32 rat=10593 role=collector spawn=14 at=[31, 41] hp=100 raw=0 bank=1984 kingDistSq=10 lastPhase=budget defer knownMine=null collectorMine=null lowCheese=false budgetDefers=5 mineSearchSkips=0 spottedMine=null
+[A: #10593@32] RAT| [upgrade] rat 10593 round 32 leaves site [34, 42]: every ring tile is taken or blocked
+[A: #10931@32] RAT| [upgrade] joiner 10931 round 32 at [33, 39] site [34, 42] cheb=3 committed=1 centerTaken=true moveReady=true facing=NORTHEAST
+[A: #10931@32] RAT| [upgrade] rat 10931 round 32 leaves site [34, 42]: every ring tile is taken or blocked
+[A: #3@33] RAT| SPEND round=33 robot=3 type=RAT_KING kind=SPAWN cost=30 bank=1954 at=[27, 36]
+[A: #3@33] RAT| SUCCESS: Rat King spawned a Baby Rat at [27, 36] | Remaining cheese: 1954
+[A: #13184@33] RAT| [upgrade] rat 13184 round 33 leaves site [34, 42]: every ring tile is taken or blocked
+[A: #12861@33] RAT| [upgrade] rat 12861 round 33 leaves site [34, 42]: site expired before the ring filled
+[A: #11578@33] RAT| [upgrade] rat 11578 round 33 leaves site [34, 42]: site expired before the ring filled
+[A: #11578@33] RAT| Explorer 11578 found 3x3 upgrade area at [32, 38]
+[A: #12050@33] RAT| [upgrade] rat 12050 round 33 leaves site [34, 42]: site expired before the ring filled
+[A: #12050@33] RAT| Explorer 12050 found 3x3 upgrade area at [29, 40]
+[A: #12336@33] RAT| [upgrade] rat 12336 round 33 leaves site [34, 42]: site expired before the ring filled
+[A: #12336@33] RAT| Explorer 12336 found 3x3 upgrade area at [29, 40]
+[A: #12336@33] RAT| Round 33 | BabyRat #12336 high bytecodes: 14386/17500
+[A: #14019@33] RAT| [upgrade] rat 14019 round 33 leaves site [34, 42]: site expired before the ring filled
+[A: #14019@33] RAT| Explorer 14019 found 3x3 upgrade area at [28, 40]
+[A: #14019@33] RAT| Round 33 | BabyRat #14019 high bytecodes: 14802/17500
+[A: #3@34] RAT| SPEND round=34 robot=3 type=RAT_KING kind=SPAWN cost=30 bank=1920 at=[29, 36]
+[A: #3@34] RAT| SUCCESS: Rat King spawned a Baby Rat at [29, 36] | Remaining cheese: 1920
+[A: #11550@34] RAT| SPEND round=34 robot=11550 type=RAT_KING kind=SPAWN cost=40 bank=1878 at=[34, 43]
+[A: #11550@34] RAT| SUCCESS: Rat King spawned a Baby Rat at [34, 43] | Remaining cheese: 1878
+[A: #12050@34] RAT| [upgrade] rat 12050 round 34 (center) leaves site [29, 40]: site no longer valid: a cat is near
+[A: #12050@34] RAT| LOW_CHEESE on spare=-5992 (king hunters go back to collecting)
+[A: #12336@34] RAT| [upgrade] rat 12336 round 34 (center) leaves site [29, 40]: site no longer valid: a cat is near
+[A: #12336@34] RAT| LOW_CHEESE on spare=-5992 (king hunters go back to collecting)
+[A: #12398@34] RAT| I'm alive
+[A: #12398@34] RAT| Baby rat 12398 is spawn #19 -> collector
+[A: #12398@34] RAT| Round 34 | BabyRat #12398 high bytecodes: 14941/17500
+[A: #3@35] RAT| SPEND round=35 robot=3 type=RAT_KING kind=SPAWN cost=40 bank=1836 at=[27, 36]
+[A: #3@35] RAT| SUCCESS: Rat King spawned a Baby Rat at [27, 36] | Remaining cheese: 1836
+[A: #11550@35] RAT| Round 35 | King threat: CAT_DANGER | at [34, 41] | hp: 600
+[A: #11550@35] RAT| SPEND round=35 robot=11550 type=RAT_KING kind=DANGER_SPAWN cost=40 bank=1794 at=[32, 39]
+[A: #11550@35] RAT| SUCCESS: Rat King spawned a Baby Rat at [32, 39] | Remaining cheese: 1794
+[A: #11550@35] RAT| Round 35 | King T11 block spawn at [32, 39]
+[A: #11550@35] RAT| Round 35 | King turned toward threat: SOUTHWEST (CAT_DANGER)
+[A: #11550@35] RAT| Round 35 | King T6 alarm ON (CAT) hp=600 at [34, 41]
+[A: #12050@35] RAT| [upgrade] joiner 12050 round 35 at [28, 41] site [32, 38] cheb=4 committed=0 centerTaken=true moveReady=true facing=SOUTHWEST
+[A: #12336@35] RAT| [upgrade] joiner 12336 round 35 at [29, 42] site [32, 38] cheb=4 committed=0 centerTaken=true moveReady=true facing=NORTHWEST
+[A: #14019@35] RAT| [upgrade] rat 14019 round 35 (center) leaves site [28, 40]: another site was published: [32, 38]
+[A: #12398@35] RAT| [upgrade] joiner 12398 round 35 at [28, 37] site [32, 38] cheb=4 committed=2 centerTaken=false moveReady=true facing=NORTHEAST
+[A: #13693@35] RAT| I'm alive
+[A: #13693@35] RAT| Baby rat 13693 is spawn #21 -> collector
+[A: #13693@35] RAT| [upgrade] joiner 13693 round 35 at [29, 36] site [32, 38] cheb=3 committed=0 centerTaken=false moveReady=true facing=SOUTH
+[A: #13561@35] RAT| I'm alive
+[A: #13561@35] RAT| Baby rat 13561 is spawn #21 -> collector
+[A: #13561@35] RAT| [upgrade] joiner 13561 round 35 at [34, 43] site [32, 38] cheb=5 committed=1 centerTaken=false moveReady=true facing=SOUTH
+[A: #3@36] RAT| SPEND round=36 robot=3 type=RAT_KING kind=SPAWN cost=40 bank=1752 at=[29, 36]
+[A: #3@36] RAT| SUCCESS: Rat King spawned a Baby Rat at [29, 36] | Remaining cheese: 1752
+[A: #11550@36] RAT| Round 36 | Spawn blocked | Cheese: 1750 | Spawn cost: 50 | Reserve: 1600
+[A: #14019@36] RAT| [upgrade] joiner 14019 round 36 at [29, 42] site [32, 38] cheb=4 committed=1 centerTaken=true moveReady=true facing=EAST
+[A: #10918@36] RAT| I'm alive
+[A: #10918@36] RAT| Baby rat 10918 is spawn #22 -> collector
+[A: #10918@36] RAT| [upgrade] joiner 10918 round 36 at [27, 36] site [32, 38] cheb=5 committed=0 centerTaken=false moveReady=true facing=SOUTH
+[A: #11403@36] RAT| I'm alive
+[A: #11403@36] RAT| Baby rat 11403 is spawn #22 -> collector
+[A: #11550@37] RAT| Round 37 | Spawn blocked | Cheese: 1746 | Spawn cost: 50 | Reserve: 1600
+[A: #13398@37] RAT| I'm alive
+[A: #13398@37] RAT| Baby rat 13398 is spawn #22 -> collector
+[A: #13398@37] RAT| [upgrade] joiner 13398 round 37 at [29, 36] site [32, 38] cheb=3 committed=0 centerTaken=false moveReady=true facing=SOUTH
+[A: #11550@38] RAT| Round 38 | Spawn blocked | Cheese: 1742 | Spawn cost: 50 | Reserve: 1600
+[A: #11578@38] RAT| [upgrade] center [32, 38] round 38: rats on ring=0, cheese=1740, canBecomeRatKing=false
+[A: #11550@39] RAT| Round 39 | Spawn blocked | Cheese: 1738 | Spawn cost: 50 | Reserve: 1600
+[A: #12861@39] RAT| BABY_STATUS round=39 rat=12861 role=king hunter spawn=7 at=[36, 37] hp=100 raw=0 bank=1736 kingDistSq=26 lastPhase=upgrade site joining knownMine=null collectorMine=null lowCheese=true budgetDefers=0 mineSearchSkips=0 spottedMine=null
+[A: #12336@39] RAT| BABY_STATUS round=39 rat=12336 role=king hunter spawn=13 at=[28, 41] hp=100 raw=0 bank=1736 kingDistSq=50 lastPhase=upgrade site joining knownMine=null collectorMine=null lowCheese=true budgetDefers=2 mineSearchSkips=0 spottedMine=null
+[A: #13561@39] RAT| BABY_STATUS round=39 rat=13561 role=collector spawn=21 at=[33, 41] hp=100 raw=0 bank=1736 kingDistSq=5 lastPhase=upgrade site joining knownMine=null collectorMine=null lowCheese=false budgetDefers=0 mineSearchSkips=0 spottedMine=null
+[A: #11550@40] RAT| Round 40 | King threat: CAT_DANGER | at [35, 42] | hp: 600
+[A: #11550@40] RAT| Round 40 | Spawn blocked | Cheese: 1734 | Spawn cost: 50 | Reserve: 1600
+[A: #13184@41] RAT| BABY_STATUS round=41 rat=13184 role=explorer spawn=3 at=[24, 38] hp=100 raw=0 bank=1730 kingDistSq=40 lastPhase=mine exploration knownMine=null collectorMine=null lowCheese=false budgetDefers=0 mineSearchSkips=0 spottedMine=null
+[A: #11550@41] RAT| Round 41 | Spawn blocked | Cheese: 1730 | Spawn cost: 50 | Reserve: 1600
+[A: #12861@41] RAT| AGG_FIGHT round=41 rat=12861 at=[37, 35] stance=neutral allies=0 enemies=1 defending=false
+[A: #12861@42] RAT| [upgrade] joiner 12861 round 42 at [38, 36] site [32, 38] cheb=6 committed=0 centerTaken=true moveReady=false facing=EAST
+[A: #13184@44] RAT| AGG_FIGHT round=44 rat=13184 at=[20, 34] stance=neutral allies=0 enemies=1 defending=false
+[A: #10931@44] RAT| BABY_STATUS round=44 rat=10931 role=collector spawn=16 at=[29, 35] hp=100 raw=0 bank=1716 kingDistSq=25 lastPhase=cat evasion knownMine=null collectorMine=null lowCheese=false budgetDefers=5 mineSearchSkips=0 spottedMine=null
+[A: #11129@45] RAT| COLLECTOR_STATUS round=45 rat=11129 location=[29, 42] carried=0 kingDistSq=50 mine=null nearestCheese=null
+[A: #12336@45] RAT| [upgrade] joiner 12336 round 45 at [28, 41] site [32, 38] cheb=4 committed=1 centerTaken=true moveReady=true facing=SOUTH
+[A: #10593@45] RAT| COLLECTOR_STATUS round=45 rat=10593 location=[26, 35] carried=0 kingDistSq=16 mine=null nearestCheese=null
+[A: #10931@45] RAT| COLLECTOR_STATUS round=45 rat=10931 location=[28, 36] carried=0 kingDistSq=29 mine=null nearestCheese=null
+[A: #11129@46] RAT| BABY_STATUS round=46 rat=11129 role=king hunter spawn=11 at=[28, 42] hp=100 raw=0 bank=1708 kingDistSq=65 lastPhase=complete knownMine=null collectorMine=null lowCheese=true budgetDefers=1 mineSearchSkips=0 spottedMine=null
+[A: #3@47] RAT| KING_STATUS round=47 king=3 role=primary at=[26, 31] hp=550 bank=1708 bankChange=-350 upkeepSpare=-6108 spawned=22 newSpawns=6 nextRatCost=50 spawnHold=upkeep knownMines=0 liveKings=2 doing=patrol to center
+[A: #11578@47] RAT| BABY_STATUS round=47 rat=11578 role=king hunter spawn=8 at=[32, 38] hp=100 raw=0 bank=1704 kingDistSq=41 lastPhase=upgrade center movement knownMine=null collectorMine=null lowCheese=false budgetDefers=0 mineSearchSkips=0 spottedMine=null
+[A: #11403@47] RAT| BABY_STATUS round=47 rat=11403 role=collector spawn=22 at=[32, 39] hp=100 raw=0 bank=1704 kingDistSq=32 lastPhase=budget defer knownMine=null collectorMine=null lowCheese=false budgetDefers=6 mineSearchSkips=0 spottedMine=null
+[A: #11578@48] RAT| [upgrade] center [32, 38] round 48: rats on ring=0, cheese=1700, canBecomeRatKing=false
+[A: #11550@50] RAT| KING_STATUS round=50 king=11550 role=secondary at=[36, 43] hp=600 bank=1694 bankChange=0 upkeepSpare=-6110 spawned=22 newSpawns=22 nextRatCost=50 spawnHold=upkeep knownMines=0 liveKings=2 doing=anchor [34, 42]
+[A: #12050@50] RAT| BABY_STATUS round=50 rat=12050 role=king hunter spawn=10 at=[29, 39] hp=100 raw=0 bank=1692 kingDistSq=65 lastPhase=budget defer knownMine=null collectorMine=null lowCheese=true budgetDefers=8 mineSearchSkips=0 spottedMine=null
+[A: #11129@50] RAT| COLLECTOR_STATUS round=50 rat=11129 location=[28, 41] carried=0 kingDistSq=68 mine=null nearestCheese=null
+[A: #10593@50] RAT| COLLECTOR_STATUS round=50 rat=10593 location=[26, 34] carried=0 kingDistSq=9 mine=null nearestCheese=null
+[A: #10931@50] RAT| COLLECTOR_STATUS round=50 rat=10931 location=[26, 39] carried=0 kingDistSq=64 mine=null nearestCheese=null
+[A: #11550@51] RAT| Round 51 | King T6 alarm OFF
+[A: #11550@52] RAT| SPEND round=52 robot=11550 type=RAT_KING kind=SPAWN cost=40 bank=1646 at=[38, 43]
+[A: #11550@52] RAT| SUCCESS: Rat King spawned a Baby Rat at [38, 43] | Remaining cheese: 1646
+[A: #12861@52] RAT| [upgrade] joiner 12861 round 52 at [37, 33] site [32, 38] cheb=5 committed=0 centerTaken=true moveReady=true facing=SOUTHWEST
+[A: #12398@52] RAT| BABY_STATUS round=52 rat=12398 role=collector spawn=19 at=[31, 38] hp=100 raw=0 bank=1644 kingDistSq=50 lastPhase=upgrade site joining knownMine=null collectorMine=null lowCheese=false budgetDefers=0 mineSearchSkips=0 spottedMine=null
+[A: #13398@52] RAT| BABY_STATUS round=52 rat=13398 role=collector spawn=22 at=[31, 39] hp=100 raw=0 bank=1644 kingDistSq=41 lastPhase=upgrade site joining knownMine=null collectorMine=null lowCheese=false budgetDefers=0 mineSearchSkips=0 spottedMine=null
+[A: #12861@53] RAT| AGG_FIGHT round=53 rat=12861 at=[37, 35] stance=neutral allies=0 enemies=1 defending=false
+[A: #11578@53] RAT| AGG_FIGHT round=53 rat=11578 at=[33, 37] stance=neutral allies=1 enemies=1 defending=false
+[A: #12050@53] RAT| [upgrade] joiner 12050 round 53 at [29, 39] site [32, 38] cheb=3 committed=4 centerTaken=true moveReady=true facing=SOUTHEAST
+[A: #12398@53] RAT| [upgrade] joiner 12398 round 53 at [30, 37] site [32, 38] cheb=2 committed=0 centerTaken=true moveReady=true facing=SOUTHWEST
+[A: #13398@53] RAT| [upgrade] joiner 13398 round 53 at [30, 40] site [32, 38] cheb=2 committed=0 centerTaken=true moveReady=true facing=NORTHWEST
+[A: #10666@53] RAT| I'm alive
+[A: #10666@53] RAT| Baby rat 10666 is spawn #23 -> collector
+[A: #10666@53] RAT| [upgrade] joiner 10666 round 53 at [38, 43] site [32, 38] cheb=6 committed=0 centerTaken=false moveReady=true facing=SOUTHWEST
+[A: #12861@54] RAT| AGG_BITE round=54 rat=12861 target=[36, 37] targetHp=100 king=false cheese=0 stance=neutral
+[A: #3@55] RAT| Round 55 | King threat: ONE_OR_TWO_RATS | at [25, 30] | hp: 550
+[A: #3@55] RAT| Round 55 | Spawn blocked | Cheese: 1636 | Spawn cost: 50 | Reserve: 1600
+[A: #3@55] RAT| Round 55 | King turned toward threat: SOUTH (ONE_OR_TWO_RATS)
+[A: #3@55] RAT| Round 55 | King T14 focus [24, 27] hp=100
+[A: #12861@55] RAT| AGG_BITE round=55 rat=12861 target=[37, 37] targetHp=90 king=false cheese=0 stance=neutral
+[A: #11129@55] RAT| COLLECTOR_STATUS round=55 rat=11129 location=[29, 42] carried=0 kingDistSq=50 mine=null nearestCheese=null
+[A: #12336@55] RAT| [upgrade] joiner 12336 round 55 at [29, 35] site [32, 38] cheb=3 committed=3 centerTaken=false moveReady=true facing=NORTHEAST
+[A: #10593@55] RAT| COLLECTOR_STATUS round=55 rat=10593 location=[23, 37] carried=0 kingDistSq=53 mine=null nearestCheese=null
+[A: #10931@55] RAT| COLLECTOR_STATUS round=55 rat=10931 location=[29, 34] carried=0 kingDistSq=32 mine=null nearestCheese=null
+[A: #3@56] RAT| Round 56 | Spawn blocked | Cheese: 1632 | Spawn cost: 50 | Reserve: 1600
+[A: #14019@56] RAT| BABY_STATUS round=56 rat=14019 role=collector spawn=16 at=[29, 40] hp=100 raw=0 bank=1628 kingDistSq=73 lastPhase=budget defer knownMine=null collectorMine=null lowCheese=false budgetDefers=23 mineSearchSkips=0 spottedMine=null
+[A: #3@57] RAT| Round 57 | King threat: RAT_SWARM | at [25, 30] | hp: 540
+[A: #3@57] RAT| Round 57 | Spawn blocked | Cheese: 1628 | Spawn cost: 50 | Reserve: 1600
+[A: #3@57] RAT| Round 57 | King bit enemy at [25, 28] | hp=100 | cheese=0
+[A: #3@57] RAT| Round 57 | King T6 alarm ON (SWARM) hp=540 at [25, 30]
+[A: #3@57] RAT| Round 57 | King T14 focus [25, 28] hp=100
+[A: #10593@57] RAT| BABY_STATUS round=57 rat=10593 role=collector spawn=14 at=[23, 35] hp=100 raw=0 bank=1624 kingDistSq=29 lastPhase=complete knownMine=null collectorMine=null lowCheese=false budgetDefers=6 mineSearchSkips=0 spottedMine=null
+[A: #13693@57] RAT| BABY_STATUS round=57 rat=13693 role=collector spawn=21 at=[31, 37] hp=100 raw=0 bank=1624 kingDistSq=72 lastPhase=upgrade site joining knownMine=null collectorMine=null lowCheese=false budgetDefers=0 mineSearchSkips=0 spottedMine=null
+[A: #10918@57] RAT| BABY_STATUS round=57 rat=10918 role=collector spawn=22 at=[29, 37] hp=100 raw=0 bank=1624 kingDistSq=65 lastPhase=budget defer knownMine=null collectorMine=null lowCheese=false budgetDefers=19 mineSearchSkips=0 spottedMine=null
+[A: #10918@57] RAT| [upgrade] joiner 10918 round 57 at [29, 37] site [32, 38] cheb=3 committed=5 centerTaken=false moveReady=true facing=NORTHEAST
+[A: #3@58] RAT| Round 58 | King threat: RAT_SWARM | at [25, 30] | hp: 530
+[A: #3@58] RAT| Round 58 | Spawn blocked | Cheese: 1624 | Spawn cost: 50 | Reserve: 1600
+[A: #3@58] RAT| Round 58 | King turned toward threat: SOUTHEAST (RAT_SWARM)
+[A: #3@58] RAT| Round 58 | King bit enemy at [26, 28] | hp=90 | cheese=0
+[A: #3@58] RAT| Round 58 | King T14 focus [26, 28] hp=90
+[A: #14019@58] RAT| [upgrade] joiner 14019 round 58 at [29, 40] site [32, 38] cheb=3 committed=6 centerTaken=false moveReady=true facing=SOUTHEAST
+[A: #13561@58] RAT| [upgrade] joiner 13561 round 58 at [32, 40] site [32, 38] cheb=2 committed=5 centerTaken=false moveReady=true facing=SOUTHWEST
+[A: #3@59] RAT| Round 59 | King threat: RAT_SWARM | at [25, 30] | hp: 510
+[A: #3@59] RAT| Round 59 | Spawn blocked | Cheese: 1620 | Spawn cost: 50 | Reserve: 1600
+[A: #3@59] RAT| Round 59 | King turned toward threat: SOUTHWEST (RAT_SWARM)
+[A: #3@59] RAT| Round 59 | King bit enemy at [26, 28] | hp=80 | cheese=0
+[A: #10666@59] RAT| BABY_STATUS round=59 rat=10666 role=collector spawn=23 at=[34, 39] hp=100 raw=0 bank=1616 kingDistSq=25 lastPhase=upgrade site joining knownMine=null collectorMine=null lowCheese=false budgetDefers=0 mineSearchSkips=0 spottedMine=null
+[A: #10666@59] RAT| [upgrade] rat 10666 round 59 takes over the center [32, 38] (no center rat arrived)
+[A: #3@60] RAT| Round 60 | King threat: RAT_SWARM | at [25, 30] | hp: 490
+[A: #3@60] RAT| Round 60 | Spawn blocked | Cheese: 1616 | Spawn cost: 40 | Reserve: 1600
+[A: #3@60] RAT| Round 60 | King turned toward threat: SOUTH (RAT_SWARM)
+[A: #3@60] RAT| Round 60 | King T14 focus [25, 27] hp=70
+[A: #11550@60] RAT| SPEND round=60 robot=11550 type=RAT_KING kind=SPAWN cost=40 bank=1574 at=[39, 43]
+[A: #11550@60] RAT| SUCCESS: Rat King spawned a Baby Rat at [39, 43] | Remaining cheese: 1574
+[A: #11129@60] RAT| COLLECTOR_STATUS round=60 rat=11129 location=[28, 42] carried=0 kingDistSq=64 mine=null nearestCheese=null
+[A: #10593@60] RAT| COLLECTOR_STATUS round=60 rat=10593 location=[21, 34] carried=0 kingDistSq=32 mine=null nearestCheese=null
+[A: #10931@60] RAT| COLLECTOR_STATUS round=60 rat=10931 location=[32, 30] carried=0 kingDistSq=49 mine=null nearestCheese=null
+[A: #3@61] RAT| Round 61 | King threat: RAT_SWARM | at [25, 30] | hp: 480
+[A: #3@61] RAT| Round 61 | Spawn blocked | Cheese: 1572 | Spawn cost: 50 | Reserve: 1600
+[A: #3@61] RAT| Round 61 | King bit enemy at [25, 28] | hp=70 | cheese=0
+[A: #3@61] RAT| Round 61 | King T14 focus [25, 28] hp=70
+[A: #10593@61] RAT| AGG_FIGHT round=61 rat=10593 at=[19, 35] stance=neutral allies=0 enemies=1 defending=false
+[A: #10666@61] RAT| [upgrade] center [32, 38] round 61: rats on ring=2, cheese=1568, canBecomeRatKing=false
+[A: #12074@61] RAT| I'm alive
+[A: #12074@61] RAT| Baby rat 12074 is spawn #24 -> collector
+[A: #12074@61] RAT| [upgrade] joiner 12074 round 61 at [39, 43] site [32, 38] cheb=7 committed=0 centerTaken=false moveReady=true facing=EAST
+[A: #3@62] RAT| Round 62 | King threat: RAT_SWARM | at [25, 30] | hp: 470
+[A: #3@62] RAT| Round 62 | Spawn blocked | Cheese: 1568 | Spawn cost: 50 | Reserve: 1600
+[A: #3@62] RAT| Round 62 | King T14 focus [24, 27] hp=60
+[A: #3@63] RAT| Round 63 | King threat: RAT_SWARM | at [25, 30] | hp: 460
+[A: #3@63] RAT| Round 63 | Spawn blocked | Cheese: 1564 | Spawn cost: 50 | Reserve: 1600
+[A: #3@63] RAT| Round 63 | King turned toward threat: SOUTHWEST (RAT_SWARM)
+[A: #3@63] RAT| Round 63 | King bit enemy at [24, 28] | hp=60 | cheese=0
+[A: #3@63] RAT| Round 63 | King T14 focus [24, 28] hp=60
+[A: #12050@63] RAT| [upgrade] joiner 12050 round 63 at [28, 40] site [32, 38] cheb=4 committed=4 centerTaken=true moveReady=true facing=EAST
+[A: #12336@63] RAT| AGG_FIGHT round=63 rat=12336 at=[33, 35] stance=neutral allies=0 enemies=1 defending=false
+[A: #10593@63] RAT| AGG_BITE round=63 rat=10593 target=[16, 36] targetHp=100 king=false cheese=0 stance=neutral
+[A: #11403@63] RAT| [upgrade] joiner 11403 round 63 at [31, 40] site [32, 38] cheb=2 committed=0 centerTaken=true moveReady=true facing=NORTHWEST
+[A: #3@64] RAT| Round 64 | King threat: RAT_SWARM | at [25, 30] | hp: 450
+[A: #3@64] RAT| Round 64 | Spawn blocked | Cheese: 1560 | Spawn cost: 50 | Reserve: 1600
+[A: #3@64] RAT| Round 64 | King T14 focus [23, 27] hp=50
+[A: #12336@64] RAT| BABY_STATUS round=64 rat=12336 role=king hunter spawn=13 at=[33, 35] hp=100 raw=0 bank=1556 kingDistSq=40 lastPhase=rat fight knownMine=null collectorMine=null lowCheese=true budgetDefers=2 mineSearchSkips=0 spottedMine=null
+[A: #13561@64] RAT| BABY_STATUS round=64 rat=13561 role=collector spawn=21 at=[32, 40] hp=100 raw=0 bank=1556 kingDistSq=10 lastPhase=budget defer knownMine=null collectorMine=null lowCheese=false budgetDefers=23 mineSearchSkips=0 spottedMine=null
+[A: #3@65] RAT| Round 65 | King threat: ONE_OR_TWO_RATS | at [25, 30] | hp: 450
+[A: #3@65] RAT| Round 65 | Spawn blocked | Cheese: 1556 | Spawn cost: 50 | Reserve: 1600
+[A: #11550@65] RAT| Round 65 | King threat: CAT_DANGER | at [35, 41] | hp: 600
+[A: #11550@65] RAT| Round 65 | Spawn blocked | Cheese: 1554 | Spawn cost: 50 | Reserve: 1600
+[A: #11550@65] RAT| Round 65 | King T6 alarm ON (CAT) hp=600 at [35, 41]
+[A: #11129@65] RAT| COLLECTOR_STATUS round=65 rat=11129 location=[31, 44] carried=0 kingDistSq=25 mine=null nearestCheese=null
+[A: #10593@65] RAT| COLLECTOR_STATUS round=65 rat=10593 location=[15, 35] carried=0 kingDistSq=125 mine=null nearestCheese=null
+[A: #10931@65] RAT| COLLECTOR_STATUS round=65 rat=10931 location=[29, 33] carried=0 kingDistSq=25 mine=null nearestCheese=null
+[A: #13398@65] RAT| COLLECTOR_STATUS round=65 rat=13398 location=[31, 38] carried=0 kingDistSq=25 mine=null nearestCheese=null
+[A: #3@66] RAT| Round 66 | King T14 focus [22, 27] hp=50
+[A: #11550@66] RAT| Round 66 | Spawn blocked | Cheese: 1550 | Spawn cost: 50 | Reserve: 1600
+[A: #11578@66] RAT| AGG_FIGHT round=66 rat=11578 at=[31, 35] stance=neutral allies=1 enemies=1 defending=false
+[A: #13398@66] RAT| [upgrade] joiner 13398 round 66 at [30, 37] site [32, 38] cheb=2 committed=0 centerTaken=true moveReady=true facing=SOUTHWEST
+[A: #11550@67] RAT| Round 67 | Spawn blocked | Cheese: 1546 | Spawn cost: 50 | Reserve: 1600
+[A: #3@68] RAT| Round 68 | King T14 focus [23, 26] hp=100
+[A: #11550@68] RAT| Round 68 | Spawn blocked | Cheese: 1542 | Spawn cost: 50 | Reserve: 1600
+[A: #3@69] RAT| Round 69 | King T14 focus [24, 26] hp=100
+[A: #11550@69] RAT| Round 69 | Spawn blocked | Cheese: 1538 | Spawn cost: 50 | Reserve: 1600
+[A: #11578@69] RAT| [upgrade] rat 11578 round 69 (center) leaves site [32, 38]: site no longer valid: a cat is near
+[A: #11578@69] RAT| LOW_CHEESE on spare=-6192 (king hunters go back to collecting)
+[A: #10931@69] RAT| BABY_STATUS round=69 rat=10931 role=collector spawn=16 at=[25, 37] hp=100 raw=0 bank=1536 kingDistSq=49 lastPhase=complete knownMine=null collectorMine=null lowCheese=false budgetDefers=5 mineSearchSkips=0 spottedMine=null
+[A: #3@70] RAT| Round 70 | King threat: ONE_OR_TWO_RATS | at [25, 30] | hp: 450
+[A: #3@70] RAT| Round 70 | Spawn blocked | Cheese: 1536 | Spawn cost: 50 | Reserve: 1600
+[A: #3@70] RAT| Round 70 | King turned toward threat: SOUTH (ONE_OR_TWO_RATS)
+[A: #3@70] RAT| Round 70 | King T14 focus [25, 26] hp=100
+[A: #11550@70] RAT| Round 70 | King threat: CAT_DANGER | at [36, 42] | hp: 600
+[A: #11550@70] RAT| Round 70 | Spawn blocked | Cheese: 1534 | Spawn cost: 50 | Reserve: 1600
+[A: #11578@70] RAT| [upgrade] joiner 11578 round 70 at [31, 33] site [32, 38] cheb=5 committed=0 centerTaken=true moveReady=true facing=SOUTHWEST
+[A: #11129@70] RAT| COLLECTOR_STATUS round=70 rat=11129 location=[32, 44] carried=0 kingDistSq=20 mine=null nearestCheese=null
+[A: #10931@70] RAT| COLLECTOR_STATUS round=70 rat=10931 location=[25, 36] carried=0 kingDistSq=36 mine=null nearestCheese=null
+[A: #3@71] RAT| Round 71 | Spawn blocked | Cheese: 1532 | Spawn cost: 50 | Reserve: 1600
+[A: #11550@71] RAT| Round 71 | Spawn blocked | Cheese: 1530 | Spawn cost: 50 | Reserve: 1600
+[A: #11129@71] RAT| BABY_STATUS round=71 rat=11129 role=king hunter spawn=11 at=[33, 44] hp=100 raw=0 bank=1528 kingDistSq=13 lastPhase=complete knownMine=null collectorMine=null lowCheese=true budgetDefers=1 mineSearchSkips=0 spottedMine=null
+[A: #10593@71] RAT| AGG_FIGHT round=71 rat=10593 at=[13, 33] stance=neutral allies=0 enemies=1 defending=false
+[A: #10666@71] RAT| [upgrade] center [32, 38] round 71: rats on ring=2, cheese=1528, canBecomeRatKing=false
+[A: #12074@71] RAT| [upgrade] joiner 12074 round 71 at [36, 40] site [32, 38] cheb=4 committed=1 centerTaken=true moveReady=true facing=WEST
+[A: #3@72] RAT| SPEND round=72 robot=3 type=RAT_KING kind=SPAWN cost=40 bank=1488 at=[25, 32]
+[A: #3@72] RAT| SUCCESS: Rat King spawned a Baby Rat at [25, 32] | Remaining cheese: 1488
+[A: #3@72] RAT| Round 72 | King T14 focus [26, 26] hp=100
+[A: #3@72] RAT| KING_STATUS round=72 king=3 role=primary at=[25, 30] hp=450 bank=1488 bankChange=-220 upkeepSpare=-6228 spawned=25 newSpawns=3 nextRatCost=50 spawnHold=none knownMines=0 liveKings=2 doing=patrol to center
+[A: #11550@72] RAT| Round 72 | Spawn blocked | Cheese: 1486 | Spawn cost: 50 | Reserve: 1600
+[A: #11578@72] RAT| BABY_STATUS round=72 rat=11578 role=king hunter spawn=8 at=[32, 35] hp=10 raw=0 bank=1484 kingDistSq=74 lastPhase=upgrade site joining knownMine=null collectorMine=null lowCheese=true budgetDefers=0 mineSearchSkips=0 spottedMine=null
+[A: #11403@72] RAT| BABY_STATUS round=72 rat=11403 role=collector spawn=22 at=[31, 39] hp=100 raw=0 bank=1484 kingDistSq=52 lastPhase=budget defer knownMine=null collectorMine=null lowCheese=false budgetDefers=20 mineSearchSkips=0 spottedMine=null
+[A: #3@73] RAT| SPEND round=73 robot=3 type=RAT_KING kind=SPAWN cost=40 bank=1444 at=[27, 32]
+[A: #3@73] RAT| SUCCESS: Rat King spawned a Baby Rat at [27, 32] | Remaining cheese: 1444
+[A: #3@73] RAT| Round 73 | King T14 focus [27, 26] hp=100
+[A: #10229@73] RAT| I'm alive
+[A: #10229@73] RAT| Baby rat 10229 is spawn #26 -> collector
+[A: #10229@73] RAT| [upgrade] joiner 10229 round 73 at [25, 32] site [32, 38] cheb=7 committed=0 centerTaken=false moveReady=true facing=SOUTH
+[A: #11001@74] RAT| I'm alive
+[A: #11001@74] RAT| Baby rat 11001 is spawn #26 -> collector
+[A: #11001@74] RAT| BABY_STATUS round=74 rat=11001 role=collector spawn=26 at=[27, 32] hp=100 raw=0 bank=1436 kingDistSq=8 lastPhase=idle knownMine=null collectorMine=null lowCheese=false budgetDefers=0 mineSearchSkips=0 spottedMine=null
+[A: #11001@74] RAT| [upgrade] joiner 11001 round 74 at [27, 32] site [32, 38] cheb=6 committed=0 centerTaken=false moveReady=true facing=SOUTH
+[A: #3@75] RAT| Round 75 | King T14 focus [28, 26] hp=100
+[A: #11550@75] RAT| KING_STATUS round=75 king=11550 role=secondary at=[37, 43] hp=600 bank=1434 bankChange=-260 upkeepSpare=-6270 spawned=26 newSpawns=4 nextRatCost=50 spawnHold=upkeep knownMines=0 liveKings=2 doing=anchor [34, 42]
+[A: #12050@75] RAT| BABY_STATUS round=75 rat=12050 role=king hunter spawn=10 at=[29, 39] hp=100 raw=0 bank=1432 kingDistSq=80 lastPhase=budget defer knownMine=null collectorMine=null lowCheese=true budgetDefers=17 mineSearchSkips=0 spottedMine=null
+[A: #11129@75] RAT| COLLECTOR_STATUS round=75 rat=11129 location=[33, 44] carried=0 kingDistSq=17 mine=null nearestCheese=null
+[A: #10931@75] RAT| COLLECTOR_STATUS round=75 rat=10931 location=[25, 37] carried=0 kingDistSq=49 mine=null nearestCheese=null
+[A: #11578@76] RAT| AGG_FIGHT round=76 rat=11578 at=[36, 34] stance=neutral allies=0 enemies=1 defending=false
+[A: #12074@76] RAT| BABY_STATUS round=76 rat=12074 role=collector spawn=24 at=[37, 41] hp=100 raw=0 bank=1428 kingDistSq=4 lastPhase=upgrade site joining knownMine=null collectorMine=null lowCheese=false budgetDefers=0 mineSearchSkips=0 spottedMine=null
+[A: #12398@77] RAT| BABY_STATUS round=77 rat=12398 role=collector spawn=19 at=[32, 37] hp=100 raw=0 bank=1424 kingDistSq=61 lastPhase=upgrade site joining knownMine=null collectorMine=null lowCheese=false budgetDefers=0 mineSearchSkips=0 spottedMine=null
+[A: #13398@77] RAT| BABY_STATUS round=77 rat=13398 role=collector spawn=22 at=[30, 38] hp=100 raw=0 bank=1424 kingDistSq=74 lastPhase=budget defer knownMine=null collectorMine=null lowCheese=false budgetDefers=11 mineSearchSkips=0 spottedMine=null
+[A: #13398@79] RAT| [upgrade] joiner 13398 round 79 at [30, 38] site [32, 38] cheb=2 committed=2 centerTaken=true moveReady=true facing=NORTH
+[A: #11129@80] RAT| COLLECTOR_STATUS round=80 rat=11129 location=[34, 44] carried=0 kingDistSq=10 mine=null nearestCheese=null
+[A: #10931@80] RAT| COLLECTOR_STATUS round=80 rat=10931 location=[29, 34] carried=0 kingDistSq=32 mine=null nearestCheese=null
+[A: #3@81] RAT| Round 81 | King T6 alarm OFF
+[A: #14019@81] RAT| BABY_STATUS round=81 rat=14019 role=collector spawn=16 at=[29, 40] hp=100 raw=0 bank=1408 kingDistSq=73 lastPhase=budget defer knownMine=null collectorMine=null lowCheese=false budgetDefers=46 mineSearchSkips=0 spottedMine=null
+[A: #10931@81] RAT| AGG_FIGHT round=81 rat=10931 at=[31, 32] stance=neutral allies=0 enemies=2 defending=false
+[A: #12074@81] RAT| [upgrade] joiner 12074 round 81 at [36, 40] site [32, 38] cheb=4 committed=1 centerTaken=true moveReady=true facing=SOUTHWEST
+[A: #11550@82] RAT| Round 82 | King T6 alarm OFF
+[A: #13693@82] RAT| BABY_STATUS round=82 rat=13693 role=collector spawn=21 at=[31, 37] hp=100 raw=0 bank=1404 kingDistSq=72 lastPhase=upgrade site joining knownMine=null collectorMine=null lowCheese=false budgetDefers=0 mineSearchSkips=0 spottedMine=null
+[A: #10918@82] RAT| BABY_STATUS round=82 rat=10918 role=collector spawn=22 at=[29, 37] hp=100 raw=0 bank=1404 kingDistSq=65 lastPhase=budget defer knownMine=null collectorMine=null lowCheese=false budgetDefers=40 mineSearchSkips=0 spottedMine=null
+[A: #3@83] RAT| Round 83 | King threat: ONE_OR_TWO_RATS | at [25, 30] | hp: 450
+[A: #3@83] RAT| Round 83 | Spawn blocked | Cheese: 1404 | Spawn cost: 50 | Reserve: 1600
+[A: #3@83] RAT| Round 83 | King turned toward threat: EAST (ONE_OR_TWO_RATS)
+[A: #3@83] RAT| Round 83 | King T14 focus [29, 30] hp=100
+[A: #3@84] RAT| Round 84 | Spawn blocked | Cheese: 1400 | Spawn cost: 50 | Reserve: 1600
+[A: #3@84] RAT| Round 84 | King T14 focus [28, 31] hp=100
+[A: #10666@84] RAT| BABY_STATUS round=84 rat=10666 role=collector spawn=23 at=[32, 38] hp=100 raw=0 bank=1396 kingDistSq=50 lastPhase=budget defer knownMine=null collectorMine=null lowCheese=false budgetDefers=7 mineSearchSkips=0 spottedMine=null
+[A: #3@85] RAT| Round 85 | Spawn blocked | Cheese: 1396 | Spawn cost: 50 | Reserve: 1600
+[A: #3@85] RAT| Round 85 | King T14 focus [29, 28] hp=80
+[A: #11129@85] RAT| COLLECTOR_STATUS round=85 rat=11129 location=[33, 42] carried=0 kingDistSq=17 mine=null nearestCheese=null
+[A: #10931@85] RAT| AGG_BITE round=85 rat=10931 target=[28, 31] targetHp=100 king=false cheese=0 stance=retreat
+[A: #3@86] RAT| Round 86 | Spawn blocked | Cheese: 1392 | Spawn cost: 50 | Reserve: 1600
+[A: #3@86] RAT| Round 86 | King turned toward threat: NORTHEAST (ONE_OR_TWO_RATS)
+[A: #3@86] RAT| Round 86 | King T14 focus [28, 27] hp=80
+[A: #11578@86] RAT| AGG_FIGHT round=86 rat=11578 at=[29, 28] stance=neutral allies=0 enemies=1 defending=false
+[A: #3@87] RAT| Round 87 | Spawn blocked | Cheese: 1388 | Spawn cost: 50 | Reserve: 1600
+[A: #3@87] RAT| Round 87 | King turned toward threat: SOUTHEAST (ONE_OR_TWO_RATS)
+[A: #3@87] RAT| Round 87 | King bit enemy at [27, 28] | hp=80 | cheese=0
+[A: #3@87] RAT| Round 87 | King T14 focus [27, 28] hp=80
+[A: #3@88] RAT| Round 88 | King threat: RAT_SWARM | at [25, 30] | hp: 440
+[A: #3@88] RAT| Round 88 | Spawn blocked | Cheese: 1384 | Spawn cost: 40 | Reserve: 1600
+[A: #3@88] RAT| Round 88 | King turned toward threat: NORTHEAST (RAT_SWARM)
+[A: #3@88] RAT| Round 88 | King bit enemy at [27, 31] | hp=90 | cheese=0
+[A: #3@88] RAT| Round 88 | King T6 alarm ON (SWARM) hp=440 at [25, 30]
+[A: #3@88] RAT| Round 88 | King T14 focus [26, 27] hp=70
+[A: #11550@88] RAT| SPEND round=88 robot=11550 type=RAT_KING kind=SPAWN cost=40 bank=1342 at=[37, 44]
+[A: #11550@88] RAT| SUCCESS: Rat King spawned a Baby Rat at [37, 44] | Remaining cheese: 1342
+[A: #3@89] RAT| Round 89 | King threat: ONE_OR_TWO_RATS | at [25, 30] | hp: 440
+[A: #3@89] RAT| Round 89 | Spawn blocked | Cheese: 1340 | Spawn cost: 40 | Reserve: 1600
+[A: #3@89] RAT| Round 89 | King turned toward threat: SOUTHEAST (ONE_OR_TWO_RATS)
+[A: #3@89] RAT| Round 89 | King bit enemy at [26, 28] | hp=70 | cheese=0
+[A: #3@89] RAT| Round 89 | King T14 focus [26, 28] hp=70
+[A: #11550@89] RAT| SPEND round=89 robot=11550 type=RAT_KING kind=SPAWN cost=40 bank=1298 at=[39, 44]
+[A: #11550@89] RAT| SUCCESS: Rat King spawned a Baby Rat at [39, 44] | Remaining cheese: 1298
+[A: #13561@89] RAT| BABY_STATUS round=89 rat=13561 role=collector spawn=21 at=[32, 40] hp=100 raw=0 bank=1296 kingDistSq=29 lastPhase=budget defer knownMine=null collectorMine=null lowCheese=false budgetDefers=48 mineSearchSkips=0 spottedMine=null
+[A: #10597@89] RAT| I'm alive
+[A: #10597@89] RAT| Baby rat 10597 is spawn #28 -> collector
+[A: #10597@89] RAT| [upgrade] joiner 10597 round 89 at [37, 44] site [32, 38] cheb=6 committed=0 centerTaken=false moveReady=true facing=SOUTH
+[A: #3@90] RAT| Round 90 | King threat: RAT_SWARM | at [25, 30] | hp: 430
+[A: #3@90] RAT| Round 90 | Spawn blocked | Cheese: 1296 | Spawn cost: 50 | Reserve: 1600
+[A: #3@90] RAT| Round 90 | King turned toward threat: NORTHEAST (RAT_SWARM)
+[A: #3@90] RAT| Round 90 | King bit enemy at [26, 32] | hp=80 | cheese=0
+[A: #3@90] RAT| Round 90 | King T14 focus [25, 27] hp=60
+[A: #11129@90] RAT| COLLECTOR_STATUS round=90 rat=11129 location=[34, 44] carried=0 kingDistSq=13 mine=null nearestCheese=null
+[A: #13750@90] RAT| I'm alive
+[A: #13750@90] RAT| Baby rat 13750 is spawn #28 -> collector
+[A: #13750@90] RAT| [upgrade] joiner 13750 round 90 at [39, 44] site [32, 38] cheb=7 committed=0 centerTaken=false moveReady=true facing=SOUTH
+[A: #3@91] RAT| Round 91 | King threat: RAT_SWARM | at [25, 30] | hp: 420
+[A: #3@91] RAT| Round 91 | Spawn blocked | Cheese: 1292 | Spawn cost: 50 | Reserve: 1600
+[A: #3@91] RAT| Round 91 | King turned toward threat: SOUTH (RAT_SWARM)
+[A: #3@92] RAT| Round 92 | King T14 focus [24, 26] hp=60
+[A: #11129@92] RAT| [upgrade] joiner 11129 round 92 at [32, 44] site [32, 38] cheb=6 committed=0 centerTaken=false moveReady=true facing=WEST
